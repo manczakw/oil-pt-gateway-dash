@@ -1,0 +1,49 @@
+KiCad library material
+======================
+Attribution: KiCad library contributors / KiCad community.
+License: Creative Commons Attribution-ShareAlike 4.0 with the KiCad libraries
+exception, reproduced in LICENSE.md.
+
+Symbols source: https://gitlab.com/kicad/libraries/kicad-symbols
+Tag: 10.0.8
+Commit: 45efbd93be87e365a21d743daf9b8a07e6414df6
+
+Adapted source symbols:
+- Comparator:MCP6561-OT -> TLV7031QDCKRQ1
+- Connector_Generic:Conn_01x02 -> 505567-0271
+- Connector_Generic:Conn_01x06 -> 505567-0671
+- Isolator:Optocoupler_DC_PhotoNPN_AKEC -> VOMA617A-3X001T
+- Device:D_TVS -> SM8S24CA
+- Device:D_Schottky -> STPS1H100AY
+- MCU_ST_STM32G0:STM32G031G_4-6-8_Ux -> STM32G031G8U3
+  (geometry used by the STM32G031G8Ux family alias; flattened into standalone)
+- Diode:BAT54S -> BAT54S-QR (pin names clarified, SOT-323 metadata typo corrected)
+- Reference_Voltage:TL431DBZ -> TL431AQDBZRQ1
+- Device:D_Zener -> SMBJ24A-Q
+
+Changes: exact-part names, properties and metadata, datasheet URLs, footprint
+bindings, and field placement. Original symbol graphics and electrical pins
+retained. Direct file URLs are in component data.json and manifest.json.
+
+Footprints source: https://gitlab.com/kicad/libraries/kicad-footprints
+Tag: 10.0.8
+Commit: a337146e090931ad1176e20ed0b7100990fac5fa
+- Package_TO_SOT_SMD:TO-252-2
+- Package_TO_SOT_SMD:SOT-353_SC-70-5
+- Diode_SMD:D_SMA
+- Diode_SMD:D_SMB
+- Package_TO_SOT_SMD:SOT-23
+- Package_DFN_QFN:QFN-28_4x4mm_P0.5mm
+Changes: removed optional external 3D-model references; geometry retained.
+
+New work
+========
+Original symbols, custom footprints, metadata, scripts, and documentation were
+prepared for the Oil pressure gateway project in 2026 and are distributed under
+the same license and exception as this library collection.
+
+Manufacturer references
+=======================
+Datasheet and drawing URLs, inspected revisions, and file hashes are listed in
+SOURCES.json. Manufacturer PDF documents are referenced, not redistributed.
+Trademarks and manufacturer names identify the intended components.

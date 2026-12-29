@@ -1,0 +1,1360 @@
+{
+  "components/bourns-smbj24a-q/data.json": {
+    "mpn": "SMBJ24A-Q",
+    "manufacturer": "Bourns",
+    "reference": "D",
+    "lcsc": "C3715014",
+    "datasheet": "https://www.bourns.com/docs/product-datasheets/smbj-q.pdf",
+    "footprint": "D_SMB",
+    "source": "Device:D_Zener",
+    "description": "Automotive 24 V unidirectional TVS, SMB (DO-214AA); 1 K, 2 A",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Device.kicad_symdir/D_Zener.kicad_sym",
+    "pin_map": {
+      "1": "K",
+      "2": "A"
+    },
+    "symbol": "SMBJ24A-Q",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "K",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "2",
+        "pin_name": "A",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/smbj24a-q/SMBJ24A-Q.kicad_sym",
+    "footprint_file": "../../kicad-footprints/d-smb/D_SMB.kicad_mod"
+  },
+  "components/infineon-tle42502ghtsa1/data.json": {
+    "mpn": "TLE42502GHTSA1",
+    "orderable": "TLE42502GHTSA1",
+    "manufacturer": "Infineon",
+    "reference": "U",
+    "lcsc": "C976300",
+    "datasheet": "https://www.infineon.com/assets/row/public/documents/10/49/infineon-tle4250-2g-datasheet-en.pdf",
+    "footprint": "Infineon_SCT595-5_TLE4250-2G",
+    "kind": "tracker",
+    "description": "50 mA automotive voltage tracker, PG-SCT595-5; pins 2 and 5 are GND",
+    "pin_map": {
+      "3": "IN",
+      "1": "ADJ/EN",
+      "4": "OUT",
+      "2": "GND",
+      "5": "GND"
+    },
+    "device_type": "TLE4250-2G",
+    "symbol": "TLE42502GHTSA1",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "3",
+        "pin_name": "IN",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      },
+      {
+        "reference": "1",
+        "pin_name": "ADJ/EN",
+        "alternate_pin_names": [],
+        "electrical_type": "input"
+      },
+      {
+        "reference": "4",
+        "pin_name": "OUT",
+        "alternate_pin_names": [],
+        "electrical_type": "power_out"
+      },
+      {
+        "reference": "2",
+        "pin_name": "GND",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      },
+      {
+        "reference": "5",
+        "pin_name": "GND",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/tle42502ghtsa1/TLE42502GHTSA1.kicad_sym",
+    "footprint_file": "../../kicad-footprints/infineon-sct595-5-tle4250-2g/Infineon_SCT595-5_TLE4250-2G.kicad_mod"
+  },
+  "components/liown-sm8s24ca/data.json": {
+    "mpn": "SM8S24CA",
+    "manufacturer": "Liown",
+    "reference": "D",
+    "lcsc": "C2990549",
+    "datasheet": "https://www.liownsemi.com/upload/file/contents/2025/05/68244d88655e6.pdf",
+    "footprint": "Liown_SM8S_DO-218AB",
+    "source": "Device:D_TVS",
+    "description": "24 V bidirectional TVS, DO-218AB; derived land pattern, assembly review required",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Device.kicad_symdir/D_TVS.kicad_sym",
+    "symbol": "SM8S24CA",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "A1",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "2",
+        "pin_name": "A2",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/sm8s24ca/SM8S24CA.kicad_sym",
+    "footprint_file": "../../kicad-footprints/liown-sm8s-do-218ab/Liown_SM8S_DO-218AB.kicad_mod"
+  },
+  "components/molex-505567-0271/data.json": {
+    "mpn": "505567-0271",
+    "manufacturer": "Molex",
+    "reference": "J",
+    "lcsc": "C5197296",
+    "datasheet": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/505/505567/5055670471_sd.pdf",
+    "footprint": "Molex_Micro-Lock-Plus_505567-0271_1x02_P1.25mm_Horizontal",
+    "source": "Connector_Generic:Conn_01x02",
+    "description": "Micro-Lock Plus 1.25 mm, 2 circuits, right-angle SMT, black; isolated retention pads",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Connector_Generic.kicad_symdir/Conn_01x02.kicad_sym",
+    "symbol": "505567-0271",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "Pin_1",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "2",
+        "pin_name": "Pin_2",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/505567-0271/505567-0271.kicad_sym",
+    "footprint_file": "../../kicad-footprints/molex-micro-lock-plus-505567-0271-1x02-p1-25mm-horizontal/Molex_Micro-Lock-Plus_505567-0271_1x02_P1.25mm_Horizontal.kicad_mod"
+  },
+  "components/molex-505567-0671/data.json": {
+    "mpn": "505567-0671",
+    "manufacturer": "Molex",
+    "reference": "J",
+    "lcsc": "C585388",
+    "datasheet": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/505/505567/5055670471_sd.pdf",
+    "footprint": "Molex_Micro-Lock-Plus_505567-0671_1x06_P1.25mm_Horizontal",
+    "source": "Connector_Generic:Conn_01x06",
+    "description": "Micro-Lock Plus 1.25 mm, 6 circuits, right-angle SMT, black; isolated retention pads",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Connector_Generic.kicad_symdir/Conn_01x06.kicad_sym",
+    "symbol": "505567-0671",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "Pin_1",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "2",
+        "pin_name": "Pin_2",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "3",
+        "pin_name": "Pin_3",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "4",
+        "pin_name": "Pin_4",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "5",
+        "pin_name": "Pin_5",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "6",
+        "pin_name": "Pin_6",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/505567-0671/505567-0671.kicad_sym",
+    "footprint_file": "../../kicad-footprints/molex-micro-lock-plus-505567-0671-1x06-p1-25mm-horizontal/Molex_Micro-Lock-Plus_505567-0671_1x06_P1.25mm_Horizontal.kicad_mod"
+  },
+  "components/nexperia-bat54s-qr/data.json": {
+    "mpn": "BAT54S-QR",
+    "manufacturer": "Nexperia",
+    "reference": "D",
+    "lcsc": "C7507573",
+    "datasheet": "https://assets.nexperia.com/documents/data-sheet/BAT54S-Q.pdf",
+    "footprint": "SOT-23",
+    "source": "Diode:BAT54S",
+    "description": "Automotive dual series Schottky diode, SOT-23; 1 A1, 2 K2, 3 K1/A2",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Diode.kicad_symdir/BAT54S.kicad_sym",
+    "pin_map": {
+      "1": "A1",
+      "2": "K2",
+      "3": "K1/A2"
+    },
+    "symbol": "BAT54S-QR",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "A1",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "2",
+        "pin_name": "K2",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "3",
+        "pin_name": "K1/A2",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/bat54s-qr/BAT54S-QR.kicad_sym",
+    "footprint_file": "../../kicad-footprints/sot-23/SOT-23.kicad_mod"
+  },
+  "components/onsemi-ncv4274cdt33rkg/data.json": {
+    "mpn": "NCV4274CDT33RKG",
+    "manufacturer": "onsemi",
+    "reference": "U",
+    "lcsc": "C603927",
+    "datasheet": "https://www.onsemi.com/pdf/datasheet/ncv4274c-d.pdf",
+    "footprint": "TO-252-2",
+    "kind": "ldo",
+    "voltage": "3.3 V",
+    "description": "400 mA automotive fixed 3.3 V LDO, DPAK; ground tab mapped to pad 2",
+    "symbol": "NCV4274CDT33RKG",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "IN",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      },
+      {
+        "reference": "3",
+        "pin_name": "OUT",
+        "alternate_pin_names": [],
+        "electrical_type": "power_out"
+      },
+      {
+        "reference": "2",
+        "pin_name": "GND",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/ncv4274cdt33rkg/NCV4274CDT33RKG.kicad_sym",
+    "footprint_file": "../../kicad-footprints/to-252-2/TO-252-2.kicad_mod"
+  },
+  "components/onsemi-ncv4274cdt50rkg/data.json": {
+    "mpn": "NCV4274CDT50RKG",
+    "manufacturer": "onsemi",
+    "reference": "U",
+    "lcsc": "C603928",
+    "datasheet": "https://www.onsemi.com/pdf/datasheet/ncv4274c-d.pdf",
+    "footprint": "TO-252-2",
+    "kind": "ldo",
+    "voltage": "5 V",
+    "description": "400 mA automotive fixed 5 V LDO, DPAK; ground tab mapped to pad 2",
+    "symbol": "NCV4274CDT50RKG",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "IN",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      },
+      {
+        "reference": "3",
+        "pin_name": "OUT",
+        "alternate_pin_names": [],
+        "electrical_type": "power_out"
+      },
+      {
+        "reference": "2",
+        "pin_name": "GND",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/ncv4274cdt50rkg/NCV4274CDT50RKG.kicad_sym",
+    "footprint_file": "../../kicad-footprints/to-252-2/TO-252-2.kicad_mod"
+  },
+  "components/stmicroelectronics-stm32g031g8u3/data.json": {
+    "mpn": "STM32G031G8U3",
+    "manufacturer": "STMicroelectronics",
+    "reference": "U",
+    "lcsc": "C5270181",
+    "datasheet": "https://www.st.com/resource/en/datasheet/stm32g031g8.pdf",
+    "footprint": "QFN-28_4x4mm_P0.5mm",
+    "source": "MCU_ST_STM32G0:STM32G031G_4-6-8_Ux",
+    "description": "STM32G031G8U3, 64 KB Flash, 8 KB RAM, UFQFPN28, -40 to +125 C; exact orderable part",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/MCU_ST_STM32G0.kicad_symdir/STM32G031G_4-6-8_Ux.kicad_sym",
+    "pin_map": {
+      "1": "PC14",
+      "2": "PC15",
+      "3": "VDD",
+      "4": "VSS",
+      "5": "PF2",
+      "6": "PA0",
+      "7": "PA1",
+      "8": "PA2",
+      "9": "PA3",
+      "10": "PA4",
+      "11": "PA5",
+      "12": "PA6",
+      "13": "PA7",
+      "14": "PB0",
+      "15": "PB1",
+      "16": "PA8",
+      "17": "PC6",
+      "18": "PA9/PA11",
+      "19": "PA10/PA12",
+      "20": "PA13",
+      "21": "PA14",
+      "22": "PA15",
+      "23": "PB3",
+      "24": "PB4",
+      "25": "PB5",
+      "26": "PB6",
+      "27": "PB7",
+      "28": "PB8"
+    },
+    "symbol": "STM32G031G8U3",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "PC14",
+        "alternate_pin_names": [
+          "RCC_OSC32_IN",
+          "RCC_OSC_IN",
+          "TIM1_BK2"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "2",
+        "pin_name": "PC15",
+        "alternate_pin_names": [
+          "RCC_OSC32_EN",
+          "RCC_OSC32_OUT",
+          "RCC_OSC_EN"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "3",
+        "pin_name": "VDD",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      },
+      {
+        "reference": "4",
+        "pin_name": "VSS",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      },
+      {
+        "reference": "5",
+        "pin_name": "PF2",
+        "alternate_pin_names": [
+          "RCC_MCO"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "6",
+        "pin_name": "PA0",
+        "alternate_pin_names": [
+          "ADC1_IN0",
+          "LPTIM1_OUT",
+          "RTC_TAMP_IN2",
+          "SPI2_SCK",
+          "SYS_WKUP1",
+          "TIM2_CH1",
+          "TIM2_ETR",
+          "USART2_CTS",
+          "USART2_NSS"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "7",
+        "pin_name": "PA1",
+        "alternate_pin_names": [
+          "ADC1_IN1",
+          "I2C1_SMBA",
+          "I2S1_CK",
+          "SPI1_SCK",
+          "TIM2_CH2",
+          "USART2_CK",
+          "USART2_DE",
+          "USART2_RTS"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "8",
+        "pin_name": "PA2",
+        "alternate_pin_names": [
+          "ADC1_IN2",
+          "I2S1_SD",
+          "LPUART1_TX",
+          "RCC_LSCO",
+          "SPI1_MOSI",
+          "SYS_WKUP4",
+          "TIM2_CH3",
+          "USART2_TX"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "9",
+        "pin_name": "PA3",
+        "alternate_pin_names": [
+          "ADC1_IN3",
+          "LPUART1_RX",
+          "SPI2_MISO",
+          "TIM2_CH4",
+          "USART2_RX"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "10",
+        "pin_name": "PA4",
+        "alternate_pin_names": [
+          "ADC1_IN4",
+          "I2S1_WS",
+          "LPTIM2_OUT",
+          "RTC_OUT_ALARM",
+          "RTC_OUT_CALIB",
+          "RTC_TAMP_IN1",
+          "RTC_TS",
+          "SPI1_NSS",
+          "SPI2_MOSI",
+          "SYS_WKUP2",
+          "TIM14_CH1"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "11",
+        "pin_name": "PA5",
+        "alternate_pin_names": [
+          "ADC1_IN5",
+          "I2S1_CK",
+          "LPTIM2_ETR",
+          "SPI1_SCK",
+          "TIM2_CH1",
+          "TIM2_ETR"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "12",
+        "pin_name": "PA6",
+        "alternate_pin_names": [
+          "ADC1_IN6",
+          "I2S1_MCK",
+          "LPUART1_CTS",
+          "SPI1_MISO",
+          "TIM16_CH1",
+          "TIM1_BK",
+          "TIM3_CH1"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "13",
+        "pin_name": "PA7",
+        "alternate_pin_names": [
+          "ADC1_IN7",
+          "I2S1_SD",
+          "SPI1_MOSI",
+          "TIM14_CH1",
+          "TIM17_CH1",
+          "TIM1_CH1N",
+          "TIM3_CH2"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "14",
+        "pin_name": "PB0",
+        "alternate_pin_names": [
+          "ADC1_IN8",
+          "I2S1_WS",
+          "LPTIM1_OUT",
+          "SPI1_NSS",
+          "TIM1_CH2N",
+          "TIM3_CH3"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "15",
+        "pin_name": "PB1",
+        "alternate_pin_names": [
+          "ADC1_IN9",
+          "LPTIM2_IN1",
+          "LPUART1_DE",
+          "LPUART1_RTS",
+          "TIM14_CH1",
+          "TIM1_CH3N",
+          "TIM3_CH4"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "16",
+        "pin_name": "PA8",
+        "alternate_pin_names": [
+          "LPTIM2_OUT",
+          "RCC_MCO",
+          "SPI2_NSS",
+          "TIM1_CH1"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "17",
+        "pin_name": "PC6",
+        "alternate_pin_names": [
+          "TIM2_CH3",
+          "TIM3_CH1"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "18",
+        "pin_name": "PA9/PA11",
+        "alternate_pin_names": [
+          "ADC1_EXTI11 (PA11)",
+          "ADC1_IN15 (PA11)",
+          "I2C1_SCL (PA9)",
+          "I2C2_SCL (PA11)",
+          "I2S1_MCK (PA11)",
+          "PA11",
+          "PA9",
+          "RCC_MCO (PA9)",
+          "SPI1_MISO (PA11)",
+          "SPI2_MISO (PA9)",
+          "TIM1_BK2 (PA11)",
+          "TIM1_CH2 (PA9)",
+          "TIM1_CH4 (PA11)",
+          "USART1_CTS (PA11)",
+          "USART1_NSS (PA11)",
+          "USART1_TX (PA9)"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "19",
+        "pin_name": "PA10/PA12",
+        "alternate_pin_names": [
+          "ADC1_IN16 (PA12)",
+          "I2C1_SDA (PA10)",
+          "I2C2_SDA (PA12)",
+          "I2S1_SD (PA12)",
+          "I2S_CKIN (PA12)",
+          "PA10",
+          "PA12",
+          "SPI1_MOSI (PA12)",
+          "SPI2_MOSI (PA10)",
+          "TIM17_BK (PA10)",
+          "TIM1_CH3 (PA10)",
+          "TIM1_ETR (PA12)",
+          "USART1_CK (PA12)",
+          "USART1_DE (PA12)",
+          "USART1_RTS (PA12)",
+          "USART1_RX (PA10)"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "20",
+        "pin_name": "PA13",
+        "alternate_pin_names": [
+          "ADC1_IN17",
+          "IR_OUT",
+          "SYS_SWDIO"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "21",
+        "pin_name": "PA14",
+        "alternate_pin_names": [
+          "ADC1_IN18",
+          "SYS_SWCLK",
+          "USART2_TX"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "22",
+        "pin_name": "PA15",
+        "alternate_pin_names": [
+          "I2S1_WS",
+          "SPI1_NSS",
+          "TIM2_CH1",
+          "TIM2_ETR",
+          "USART2_RX"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "23",
+        "pin_name": "PB3",
+        "alternate_pin_names": [
+          "I2S1_CK",
+          "SPI1_SCK",
+          "TIM1_CH2",
+          "TIM2_CH2",
+          "USART1_CK",
+          "USART1_DE",
+          "USART1_RTS"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "24",
+        "pin_name": "PB4",
+        "alternate_pin_names": [
+          "I2S1_MCK",
+          "SPI1_MISO",
+          "TIM17_BK",
+          "TIM3_CH1",
+          "USART1_CTS",
+          "USART1_NSS"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "25",
+        "pin_name": "PB5",
+        "alternate_pin_names": [
+          "I2C1_SMBA",
+          "I2S1_SD",
+          "LPTIM1_IN1",
+          "SPI1_MOSI",
+          "SYS_WKUP6",
+          "TIM16_BK",
+          "TIM3_CH2"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "26",
+        "pin_name": "PB6",
+        "alternate_pin_names": [
+          "I2C1_SCL",
+          "LPTIM1_ETR",
+          "SPI2_MISO",
+          "TIM16_CH1N",
+          "TIM1_CH3",
+          "USART1_TX"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "27",
+        "pin_name": "PB7",
+        "alternate_pin_names": [
+          "ADC1_IN11",
+          "I2C1_SDA",
+          "LPTIM1_IN2",
+          "SPI2_MOSI",
+          "SYS_PVD_IN",
+          "TIM17_CH1N",
+          "USART1_RX"
+        ],
+        "electrical_type": "bidirectional"
+      },
+      {
+        "reference": "28",
+        "pin_name": "PB8",
+        "alternate_pin_names": [
+          "I2C1_SCL",
+          "SPI2_SCK",
+          "TIM16_CH1"
+        ],
+        "electrical_type": "bidirectional"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/stm32g031g8u3/STM32G031G8U3.kicad_sym",
+    "footprint_file": "../../kicad-footprints/qfn-28-4x4mm-p0-5mm/QFN-28_4x4mm_P0.5mm.kicad_mod"
+  },
+  "components/stmicroelectronics-stps1h100ay/data.json": {
+    "mpn": "STPS1H100AY",
+    "manufacturer": "STMicroelectronics",
+    "reference": "D",
+    "lcsc": "C181833",
+    "datasheet": "https://www.st.com/resource/en/datasheet/stps1h100-y.pdf",
+    "footprint": "D_SMA",
+    "source": "Device:D_Schottky",
+    "description": "Automotive 100 V 1 A Schottky rectifier, SMA (DO-214AC); 1 cathode, 2 anode",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Device.kicad_symdir/D_Schottky.kicad_sym",
+    "symbol": "STPS1H100AY",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "K",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "2",
+        "pin_name": "A",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/stps1h100ay/STPS1H100AY.kicad_sym",
+    "footprint_file": "../../kicad-footprints/d-sma/D_SMA.kicad_mod"
+  },
+  "components/texas-instruments-tl431aqdbzrq1/data.json": {
+    "mpn": "TL431AQDBZRQ1",
+    "manufacturer": "Texas Instruments",
+    "reference": "U",
+    "lcsc": "C97741",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/tl431-q1.pdf",
+    "footprint": "SOT-23",
+    "source": "Reference_Voltage:TL431DBZ",
+    "description": "Automotive 1% adjustable shunt regulator, DBZ SOT-23; 1 K, 2 REF, 3 A",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Reference_Voltage.kicad_symdir/TL431DBZ.kicad_sym",
+    "pin_map": {
+      "1": "K",
+      "2": "REF",
+      "3": "A"
+    },
+    "symbol": "TL431AQDBZRQ1",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "K",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "2",
+        "pin_name": "REF",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "3",
+        "pin_name": "A",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/tl431aqdbzrq1/TL431AQDBZRQ1.kicad_sym",
+    "footprint_file": "../../kicad-footprints/sot-23/SOT-23.kicad_mod"
+  },
+  "components/texas-instruments-tlv7031qdckrq1/data.json": {
+    "mpn": "TLV7031QDCKRQ1",
+    "manufacturer": "Texas Instruments",
+    "reference": "U",
+    "lcsc": "C3658630",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/tlv7031-q1.pdf",
+    "footprint": "SOT-353_SC-70-5",
+    "source": "Comparator:MCP6561-OT",
+    "description": "Automotive push-pull comparator, DCK SC70-5; exact DCK footprint binding",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Comparator.kicad_symdir/MCP6561-OT.kicad_sym",
+    "symbol": "TLV7031QDCKRQ1",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "2",
+        "pin_name": "V-",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      },
+      {
+        "reference": "5",
+        "pin_name": "V+",
+        "alternate_pin_names": [],
+        "electrical_type": "power_in"
+      },
+      {
+        "reference": "1",
+        "pin_name": "",
+        "alternate_pin_names": [],
+        "electrical_type": "output"
+      },
+      {
+        "reference": "3",
+        "pin_name": "+",
+        "alternate_pin_names": [],
+        "electrical_type": "input"
+      },
+      {
+        "reference": "4",
+        "pin_name": "-",
+        "alternate_pin_names": [],
+        "electrical_type": "input"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/tlv7031qdckrq1/TLV7031QDCKRQ1.kicad_sym",
+    "footprint_file": "../../kicad-footprints/sot-353-sc-70-5/SOT-353_SC-70-5.kicad_mod"
+  },
+  "components/vishay-voma617a-3x001t/data.json": {
+    "mpn": "VOMA617A-3X001T",
+    "manufacturer": "Vishay",
+    "reference": "U",
+    "lcsc": "C194679",
+    "datasheet": "https://www.vishay.com/docs/84433/voma617a.pdf",
+    "footprint": "Vishay_VOMA617A_SOP4",
+    "source": "Isolator:Optocoupler_DC_PhotoNPN_AKEC",
+    "description": "Automotive phototransistor optocoupler, CTR bin 3, SOP-4; 1 A, 2 K, 3 E, 4 C",
+    "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Isolator.kicad_symdir/Optocoupler_DC_PhotoNPN_AKEC.kicad_sym",
+    "symbol": "VOMA617A-3X001T",
+    "symbol_lib": "GatewayMissing",
+    "footprint_lib": "GatewayMissing",
+    "author": "Oil pressure gateway project",
+    "license": "CC-BY-SA-4.0 WITH KiCad-libraries-exception",
+    "pads": [
+      {
+        "reference": "1",
+        "pin_name": "",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "2",
+        "pin_name": "",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "3",
+        "pin_name": "",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      },
+      {
+        "reference": "4",
+        "pin_name": "",
+        "alternate_pin_names": [],
+        "electrical_type": "passive"
+      }
+    ],
+    "symbol_file": "../../kicad-symbols/voma617a-3x001t/VOMA617A-3X001T.kicad_sym",
+    "footprint_file": "../../kicad-footprints/vishay-voma617a-sop4/Vishay_VOMA617A_SOP4.kicad_mod"
+  },
+  "kicad-footprints/d-sma/data.json": {
+    "source": "https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Diode_SMD.pretty/D_SMA.kicad_mod",
+    "custom": false,
+    "notes": {
+      "change": "Optional external 3D model reference omitted; all copper/paste/mask geometry unchanged",
+      "pin_map": {
+        "1": "K (cathode, banded end)",
+        "2": "A (anode)"
+      },
+      "package": "SMA (DO-214AC), confirmed by ST datasheet DS6946 Rev 2; generic KiCad land pattern, not a copy of ST recommended lands"
+    }
+  },
+  "kicad-footprints/d-smb/data.json": {
+    "source": "https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Diode_SMD.pretty/D_SMB.kicad_mod",
+    "custom": false,
+    "notes": {
+      "change": "Optional external 3D model references removed; copper/paste/mask and other geometry unchanged"
+    }
+  },
+  "kicad-footprints/infineon-sct595-5-tle4250-2g/data.json": {
+    "source": "https://www.infineon.com/assets/row/public/documents/10/49/infineon-tle4250-2g-datasheet-en.pdf",
+    "notes": {
+      "drawing": "Rev 1.11, Fig.4 p16, REFLOW (not wave) pattern",
+      "pin_5": "offset widened 1.3 mm GND land",
+      "pin_2": "0.75 mm wide GND land",
+      "pad_depth_mm": 0.5,
+      "ground_pins": [
+        2,
+        5
+      ]
+    },
+    "body": [
+      [
+        -1.45,
+        -0.8
+      ],
+      [
+        1.45,
+        0.8
+      ]
+    ],
+    "courtyard": [
+      [
+        -1.85,
+        -1.7
+      ],
+      [
+        1.85,
+        1.7
+      ]
+    ],
+    "pads": [
+      [
+        "1",
+        -0.95,
+        1.2,
+        0.4,
+        0.5
+      ],
+      [
+        "2",
+        0,
+        1.2,
+        0.75,
+        0.5
+      ],
+      [
+        "3",
+        0.95,
+        1.2,
+        0.4,
+        0.5
+      ],
+      [
+        "4",
+        0.95,
+        -1.2,
+        0.4,
+        0.5
+      ],
+      [
+        "5",
+        -0.5,
+        -1.2,
+        1.3,
+        0.5
+      ]
+    ],
+    "custom": true
+  },
+  "kicad-footprints/liown-sm8s-do-218ab/data.json": {
+    "source": "https://www.liownsemi.com/upload/file/contents/2025/05/68244d88655e6.pdf",
+    "notes": {
+      "status": "DERIVED - not a Liown-recommended land pattern; verify against purchased part and assembler stencil process",
+      "primary": "Liown SM8S V7 p3 DO-218AB dimensional limits",
+      "comparison": "Vishay document 88387 p5 DO-218AB mounting layout used only as geometric cross-check, not as an electrical substitute",
+      "comparison_url": "https://www.vishay.com/docs/88387/sm8s.pdf",
+      "origin": "nominal 13.5 x 8.5 mm molded body center; small lead on negative X",
+      "lead_pad_mm": [
+        3.4,
+        3.6
+      ],
+      "heatsink_pad_mm": [
+        10.8,
+        11
+      ],
+      "copper_gap_mm": 2.4,
+      "paste": "9 windows 3.1 x 3.2 mm; 75.15% area of large copper land; process assumption to review",
+      "pin_map": {
+        "1": "small lead, A1",
+        "2": "large metal underside, A2"
+      },
+      "polarity": "CA is bidirectional"
+    },
+    "body": [
+      [
+        -6.75,
+        -4.25
+      ],
+      [
+        6.75,
+        4.25
+      ]
+    ],
+    "courtyard": [
+      [
+        -10.2,
+        -6
+      ],
+      [
+        7.4,
+        6
+      ]
+    ],
+    "pads": [
+      [
+        "1",
+        -8,
+        0,
+        3.4,
+        3.6
+      ],
+      [
+        "2",
+        1.5,
+        0,
+        10.8,
+        11,
+        [
+          "F.Cu",
+          "F.Mask"
+        ]
+      ]
+    ],
+    "custom": true
+  },
+  "kicad-footprints/molex-micro-lock-plus-505567-0271-1x02-p1-25mm-horizontal/data.json": {
+    "source": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/505/505567/5055670471_sd.pdf",
+    "notes": {
+      "drawing": "Molex 5055670000-SD Rev D sheets 1-2; Rev D2 official web drawing has matching layout dimensions",
+      "component_side_pin_1": "rightmost signal pad; numbering decreases in X",
+      "A_mm": 5.75,
+      "B_mm": 1.25,
+      "pitch_mm": 1.25,
+      "signal_pad_mm": [
+        0.8,
+        1.2
+      ],
+      "mount_pad_mm": [
+        1.3,
+        2.15
+      ],
+      "mount_center_y_mm": -2.295,
+      "mount_center_x_mm": [
+        -2.525,
+        2.525
+      ],
+      "retention_pads": "unnumbered solderable mechanical lands; no electrical net assumed",
+      "body_outline_mm": [
+        5.75,
+        4.2
+      ],
+      "rule_areas": "top-copper track/via/pad/pour keepouts follow nominal pattern-not-recommended areas",
+      "stencil": "Manufacturer reference: 0.15 mm stencil, 100% aperture, 1.6 mm PCB."
+    },
+    "body": [
+      [
+        -2.875,
+        -3.85
+      ],
+      [
+        2.875,
+        0.35
+      ]
+    ],
+    "courtyard": [
+      [
+        -3.875,
+        -4.95
+      ],
+      [
+        3.875,
+        1.3
+      ]
+    ],
+    "pads": [
+      [
+        "1",
+        0.625,
+        0,
+        0.8,
+        1.2
+      ],
+      [
+        "2",
+        -0.625,
+        0,
+        0.8,
+        1.2
+      ],
+      [
+        "",
+        -2.525,
+        -2.295,
+        1.3,
+        2.15
+      ],
+      [
+        "",
+        2.525,
+        -2.295,
+        1.3,
+        2.15
+      ]
+    ],
+    "custom": true
+  },
+  "kicad-footprints/molex-micro-lock-plus-505567-0671-1x06-p1-25mm-horizontal/data.json": {
+    "source": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/505/505567/5055670471_sd.pdf",
+    "notes": {
+      "drawing": "Molex 5055670000-SD Rev D sheets 1-2; Rev D2 official web drawing has matching layout dimensions",
+      "component_side_pin_1": "rightmost signal pad; numbering decreases in X",
+      "A_mm": 10.75,
+      "B_mm": 6.25,
+      "pitch_mm": 1.25,
+      "signal_pad_mm": [
+        0.8,
+        1.2
+      ],
+      "mount_pad_mm": [
+        1.3,
+        2.15
+      ],
+      "mount_center_y_mm": -2.295,
+      "mount_center_x_mm": [
+        -5.025,
+        5.025
+      ],
+      "retention_pads": "unnumbered solderable mechanical lands; no electrical net assumed",
+      "body_outline_mm": [
+        10.75,
+        4.2
+      ],
+      "rule_areas": "top-copper track/via/pad/pour keepouts follow nominal pattern-not-recommended areas",
+      "stencil": "Manufacturer reference: 0.15 mm stencil, 100% aperture, 1.6 mm PCB."
+    },
+    "body": [
+      [
+        -5.375,
+        -3.85
+      ],
+      [
+        5.375,
+        0.35
+      ]
+    ],
+    "courtyard": [
+      [
+        -6.375,
+        -4.95
+      ],
+      [
+        6.375,
+        1.3
+      ]
+    ],
+    "pads": [
+      [
+        "1",
+        3.125,
+        0,
+        0.8,
+        1.2
+      ],
+      [
+        "2",
+        1.875,
+        0,
+        0.8,
+        1.2
+      ],
+      [
+        "3",
+        0.625,
+        0,
+        0.8,
+        1.2
+      ],
+      [
+        "4",
+        -0.625,
+        0,
+        0.8,
+        1.2
+      ],
+      [
+        "5",
+        -1.875,
+        0,
+        0.8,
+        1.2
+      ],
+      [
+        "6",
+        -3.125,
+        0,
+        0.8,
+        1.2
+      ],
+      [
+        "",
+        -5.025,
+        -2.295,
+        1.3,
+        2.15
+      ],
+      [
+        "",
+        5.025,
+        -2.295,
+        1.3,
+        2.15
+      ]
+    ],
+    "custom": true
+  },
+  "kicad-footprints/qfn-28-4x4mm-p0-5mm/data.json": {
+    "source": "https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Package_DFN_QFN.pretty/QFN-28_4x4mm_P0.5mm.kicad_mod",
+    "custom": false,
+    "notes": {
+      "change": "Optional external 3D model references removed; copper/paste/mask and other geometry unchanged"
+    }
+  },
+  "kicad-footprints/sot-23/data.json": {
+    "source": "https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod",
+    "custom": false,
+    "notes": {
+      "change": "Optional external 3D model references removed; copper/paste/mask and other geometry unchanged"
+    }
+  },
+  "kicad-footprints/sot-353-sc-70-5/data.json": {
+    "source": "https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Package_TO_SOT_SMD.pretty/SOT-353_SC-70-5.kicad_mod",
+    "custom": false,
+    "notes": {
+      "change": "Optional external 3D model reference omitted; copper/paste/mask geometry unchanged",
+      "tab_mapping": "SC70-5, not SOT-23-5"
+    }
+  },
+  "kicad-footprints/to-252-2/data.json": {
+    "source": "https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Package_TO_SOT_SMD.pretty/TO-252-2.kicad_mod",
+    "custom": false,
+    "notes": {
+      "change": "Optional external 3D model reference omitted; copper/paste/mask geometry unchanged",
+      "tab_mapping": "TO-252-2 uses pad 2 for the metal tab; onsemi drawing labels this physical tab 4, electrically GND"
+    }
+  },
+  "kicad-footprints/vishay-voma617a-sop4/data.json": {
+    "source": "https://www.vishay.com/docs/84433/voma617a.pdf",
+    "notes": {
+      "drawing": "Rev 1.3 Fig.18 p7",
+      "pitch_mm": 2.54,
+      "pad_mm": [
+        1.15,
+        0.9
+      ],
+      "inner_gap_mm": 5.1,
+      "outer_span_mm": 7.4,
+      "pin_map": {
+        "1": "A",
+        "2": "K",
+        "3": "E",
+        "4": "C"
+      }
+    },
+    "body": [
+      [
+        -2.285,
+        -2.21
+      ],
+      [
+        2.285,
+        2.21
+      ]
+    ],
+    "courtyard": [
+      [
+        -3.95,
+        -2.5
+      ],
+      [
+        3.95,
+        2.5
+      ]
+    ],
+    "pads": [
+      [
+        "1",
+        -3.125,
+        -1.27,
+        1.15,
+        0.9
+      ],
+      [
+        "2",
+        -3.125,
+        1.27,
+        1.15,
+        0.9
+      ],
+      [
+        "3",
+        3.125,
+        1.27,
+        1.15,
+        0.9
+      ],
+      [
+        "4",
+        3.125,
+        -1.27,
+        1.15,
+        0.9
+      ]
+    ],
+    "custom": true
+  }
+}

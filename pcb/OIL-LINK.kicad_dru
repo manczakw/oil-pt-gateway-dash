@@ -1,0 +1,16 @@
+(version 1)
+# Functional separation for the four isolated nets at J2, D5, Q3, R5, R66 and U6.
+# ECU_contact also excludes all filled zones and vias on all copper layers.
+# The unnumbered J2 solder nail inside this area is mechanical and must stay unconnected.
+(rule "ECU contact - keep system copper out"
+  (condition "A.intersectsArea('ECU_contact') && !(A.NetName == '/ECU_SWITCH_*' || A.NetName == 'Net-(Q3-*)') && !(A.Type == 'Pad' && A.memberOfFootprint('J2') && A.Pad_Number == '' && A.NetName == '')")
+  (constraint disallow track via pad))
+
+(rule "ECU contact - keep isolated copper on top inside boundary"
+  (condition "(A.NetName == '/ECU_SWITCH_*' || A.NetName == 'Net-(Q3-*)') && (!A.existsOnLayer('F.Cu') || !A.enclosedByArea('ECU_contact'))")
+  (constraint disallow track via pad))
+
+# Board-specific guard for functional isolation. Keep ordinary spacing within the switch circuit.
+(rule "ECU contact - separation from system nets"
+  (condition "(A.NetName == '/ECU_SWITCH_*' || A.NetName == 'Net-(Q3-*)') && !(B.NetName == '/ECU_SWITCH_*' || B.NetName == 'Net-(Q3-*)')")
+  (constraint clearance (min 0.75mm)))

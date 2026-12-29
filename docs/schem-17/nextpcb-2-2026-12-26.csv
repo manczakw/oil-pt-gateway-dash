@@ -1,0 +1,60 @@
+References,Function or value,Requested manufacturer,Matched MPN,NextPCB availability,Fit on two,Overage,Buy including minimums,Unit USD,Subtotal USD
+C1,100nF / 100V capacitor,Samsung Electro-Mechanics,CL21B104KCFNNNE,In stock,2,30,32,0.02410,0.77120
+C2,22 µF 5 V regulator output capacitor,Murata,GRM21BZ71A226ME15L,In stock,2,15,17,0.30033,5.10561
+"C3,C10,C12,C13,C14,C17,C18,C21,C25,C28,C29,C32,C33,C34,C35",100nF / 50V capacitor,Samsung Electro-Mechanics,CL05B104KB54PNC,In stock,30,40,100,0.00817,0.81700
+"C4,C7",1 µF power bypass capacitors,Murata,GRM155Z71A105KE01D,In stock,4,40,44,0.04089,1.79916
+C5,1uF / 50V capacitor,Samsung Electro-Mechanics,CL21B105KBFNNNE,In stock,2,30,32,0.02311,0.73952
+C6,10 µF 3.3 V regulator output capacitor,Murata,GRM188Z71A106KA73D,In stock,2,15,17,0.10074,1.71258
+C8,100nF / 100V capacitor,Murata,GRM188R72A104KA35D,In stock,2,25,27,0.03199,0.86373
+"C9,C11,C16",470nF / 25V capacitor,Samsung Electro-Mechanics,CL10B474KA8NNNC,In stock,6,30,50,0.01226,0.61300
+"C15,C24",4.7 µF display and MCU supply capacitors,Murata,GRM188Z71A475KE15D,In stock,4,15,19,0.09826,1.86694
+C38,18 nF supervisor delay capacitor,YAGEO,CC0603JRX7R9BB183,In stock,2,30,100,0.01118,1.11800
+D1,Battery surge suppressor,Liown,5.0SMDJ24CA-Q,4-7 working days,2,3,5,0.38272,1.91360
+D2,Reverse battery diode,STMicroelectronics,STPS1H100AY,In stock,2,3,5,0.16637,0.83185
+"D3,D8,D9,D19,D21,D23,D24,D25,D26",Analog signal clamps,Nexperia,BAT54S-QR,4-7 working days,18,15,33,0.03292,1.08636
+D5,ECU contact surge suppressor,Bourns,SMBJ24A-Q,4-7 working days,2,5,10,0.07453,0.74530
+"D6,D7",Sensor harness ESD protection,Nexperia,"PESD2CAN,215",In stock,4,11,15,0.06545,0.98175
+"D10,D11,D12,D17,D18",Display and debug ESD protection,Texas Instruments,TPD2E2U06QDBZRQ1,In stock,10,10,20,0.31348,6.26960
+"D13,D14,D15,D16",Green rail indicators,Vishay,VLMTG1500-GS08,4-7 working days,8,35,43,0.27970,12.02710
+D20,Reference feed diode,Diodes Incorporated,BAV21W-7-F,In stock,2,15,17,0.10880,1.84960
+D22,Red watchdog inhibit indicator,Vishay,VLMS1500-GS08,In stock,2,35,37,0.15008,5.55296
+J1,Battery connector,Molex,5055670271,7-18 working days,2,1,3,1.39305,4.17915
+J2,Sensor and ECU connector,Molex,5055670671,7-18 working days,2,1,3,1.52840,4.58520
+J3,Display connector,Molex,5055670871,In stock,2,1,3,0.54983,1.64949
+"Q1,Q2",Optocoupler and indicator drivers,Nexperia,2N7002NXAKR,In stock,4,11,20,0.01937,0.38740
+Q3,Isolated ECU output MOSFET,Infineon,BSS159N H6327,4-7 working days,2,10,12,0.40290,4.83480
+"R1,R16,R17,R23,R25,R28,R37,R38,R42,R43,R47,R55,R59,R60,R61,R62,R63,R64,R65",Zero-ohm isolation links,UNI-ROYAL(Uniroyal Elec),0402WGF0000TCE,In stock,38,40,100,0.00091,0.09100
+"R2,R34,R40,R46,R82,R83,R84",100 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0402WGF1003TCE,In stock,14,40,100,0.00088,0.08800
+"R3,R14,R19,R24,R48,R50,R51,R52,R56,R58,R77,R81",10 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0402WGF1002TCE,In stock,24,40,100,0.00088,0.08800
+R4,4.7 kΩ temperature sensor pull-up,FOJAN,FRC2010F4701TS,In stock,2,5,10,0.01507,0.15070
+R5,680 Ω resistor,YAGEO,RC0402FR-07680RL,In stock,2,40,100,0.00243,0.24300
+"R6,R76",33 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0402WGF3302TCE,In stock,4,40,100,0.00289,0.28900
+R7,680 Ω resistor,UNI-ROYAL(Uniroyal Elec),0603WAF6800T5E,In stock,2,30,100,0.00181,0.18100
+R15,1.5 kΩ sensor eFuse divider,UNI-ROYAL(Uniroyal Elec),0402WGF1501TCE,4-6 working days,2,40,100,0.00187,0.18700
+R18,100 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0805W8F1003T5E,In stock,2,30,100,0.00326,0.32600
+R26,180 kΩ / 0.1% resistor,YAGEO,RT0603BRB07180KL,In stock,2,15,17,0.16109,2.73853
+"R27,R33",10 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E,In stock,4,30,100,0.00133,0.13300
+R32,30 kΩ / 0.1% resistor,YAGEO,RT1206BRD0730KL,In stock,2,10,12,0.07935,0.95220
+"R35,R44,R53",330 Ω resistor,UNI-ROYAL(Uniroyal Elec),0402WGF3300TCE,In stock,6,40,100,0.00096,0.09600
+"R36,R67,R68,R69,R70",33 Ω resistor,UNI-ROYAL(Uniroyal Elec),0402WGF330JTCE,In stock,10,40,100,0.00082,0.08200
+R39,Battery indicator resistor,UNI-ROYAL,CQ02WGF5603TCE,4-7 working days,2,40,42,0.00111,0.04662
+R41,3.3 V indicator resistor,YAGEO,RC0402FR-0745K3L,4-7 working days,2,40,42,0.00401,0.16842
+"R54,R57",10 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0805W8F1002T5E,In stock,4,30,100,0.00303,0.30300
+R71,1 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0402WGF1001TCE,In stock,2,40,100,0.00093,0.09300
+R72,30 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0805W8F3002T5E,In stock,2,30,100,0.00447,0.44700
+R73,20 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0805W8F2002T5E,In stock,2,30,100,0.00275,0.27500
+R74,32.4 kΩ 0.1% sensor supervisor divider,YAGEO,RT0402BRD0732K4L,4-6 working days,2,40,42,0.02941,1.23522
+R75,10 kΩ 0.1% sensor supervisor divider,YAGEO,RT0402BRD0710KL,In stock,2,40,50,0.02032,1.01600
+"R78,R85,R86,R87,R88",30 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0603WAF3002T5E,In stock,10,30,100,0.00160,0.16000
+R79,20 kΩ resistor,UNI-ROYAL(Uniroyal Elec),0402WGF2002TCE,In stock,2,40,100,0.00086,0.08600
+R80,2.10 kΩ watchdog threshold resistor,UNI-ROYAL,TC0325B2101T5F,4-7 working days,2,30,50,0.02063,1.03150
+U1,5 V regulator,onsemi,NCV4274CDT50RKG,4-7 working days,2,0,2,1.69345,3.38690
+U2,3.3 V regulator,onsemi,NCV4274CDT33RKG,4-6 working days,2,1,3,0.65599,1.96797
+U3,Sensor electronic fuse,Texas Instruments,TPS26625DRCR,4-7 working days,2,0,2,2.21218,4.42436
+U4,STM32 microcontroller,STMicroelectronics,STM32G031G8U3,4-7 working days,2,1,3,1.42963,4.28889
+U5,Quad watchdog comparator,Texas Instruments,LM2901BQDRQ1,4-7 working days,2,0,2,1.48132,2.96264
+U6,ECU isolation optocoupler,Vishay,VOMA617A-3X001T,4-6 working days,2,0,2,1.40467,2.80934
+U8,Analog multiplexer,Texas Instruments,TMUX1511PWR,3-4 working days,2,2,4,0.57577,2.30308
+U10,OLED power switch,Texas Instruments,TPS22950CQDDCRQ1,4-6 working days,2,2,4,1.10342,4.41368
+U13,2.5 V reference for temperature and watchdog,Texas Instruments,LM4040B25IDBZR,4-7 working days,2,5,7,1.75228,12.26596
+U14,Sensor supply supervisor (bench),Texas Instruments,TPS389001DSER,In stock,2,0,2,2.90917,5.81834

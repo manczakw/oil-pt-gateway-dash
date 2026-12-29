@@ -1,0 +1,55 @@
+MPN,Quantity,Manufacturer,Designators,Function,Footprint
+CL21B104KCFNNNE,4,Samsung Electro-Mechanics,"C1,C42,C43,C49",100nF / 100V capacitor,C_0805_2012Metric
+GRM21BZ71A226ME15L,1,Murata,C2,22 µF 5 V regulator output capacitor,C_0805_2012Metric
+CL05B104KB54PNC,18,Samsung Electro-Mechanics,"C3,C12,C13,C14,C18,C21,C28,C29,C32,C33,C34,C35,C39,C44,C50,C52,C53,C54",100nF / 50V capacitor,C_0402_1005Metric
+GRM155Z71A105KE01D,2,Murata,"C4,C7",1 µF power bypass capacitors,C_0402_1005Metric
+CL21B105KBFNNNE,1,Samsung Electro-Mechanics,C5,1uF / 50V capacitor,C_0805_2012Metric
+GRM188Z71A106KA73D,1,Murata,C6,10 µF 3.3 V rail capacitor,C_0603_1608Metric
+GRM188R72A104KA35D,1,Murata,C8,100nF / 100V capacitor,C_0603_1608Metric
+GRM188R71E474KA12D,3,Murata,"C9,C11,C16",470nF / 25V capacitor,C_0603_1608Metric
+GRM188Z71A475KE15D,2,Murata,"C15,C24",4.7 µF display and MCU supply capacitors,C_0603_1608Metric
+GRM31CZ72A475KE11L,3,Murata,"C40,C41,C51",4.7 µF 100 V input capacitor,C_1206_3216Metric
+GRM32ER71E226ME15L,2,Murata,"C46,C47",22 µF 25 V buck output capacitor,Murata_GRM32_1210
+5.0SMDJ24CA-Q,1,Liown,D1,Battery surge suppressor,Liown_5.0SMDJ_DO-214AB
+STPS1H100AY,1,STMicroelectronics,D2,Reverse battery diode,D_SMA
+BAV199-QR,6,Nexperia,"D3,D8,D23,D24,D25,D26",Low-leakage analog clamps,SOT-23
+SMBJ24A-Q,1,Bourns,D5,ECU contact surge suppressor,D_SMB
+"PESD2CAN,215",2,Nexperia,"D6,D7",Sensor harness ESD protection,SOT-23
+BAT54S-QR,3,Nexperia,"D9,D19,D21",Analog signal clamps,SOT-23
+TPD2E2U06QDBZRQ1,5,Texas Instruments,"D10,D11,D12,D17,D18",Display and debug ESD protection,SOT-23
+BAV21W-7-F,1,Diodes Incorporated,D20,Reference feed diode,D_SOD-123
+XL-1005SYGC,4,XINGLIGHT,"D27,D28,D29,D30",Green 0402 indicator LED,LED_0402_XINGLIGHT
+XL-1005SURC,1,XINGLIGHT,D31,Red 0402 watchdog inhibit LED,LED_0402_XINGLIGHT
+SRP4020TA-100M,1,Bourns,L1,10 µH shielded buck inductor,Bourns_SRP4020TA
+2N7002NXAKR,3,Nexperia,"Q1,Q2,Q4",Optocoupler gates and inhibit LED driver,SOT-23
+BSS159N H6327,1,Infineon,Q3,Isolated ECU output MOSFET,SOT-23
+0402WGF0000TCE,22,UNI-ROYAL(Uniroyal Elec),"R1,R16,R17,R23,R25,R28,R34,R37,R38,R43,R55,R59,R60,R64,R65,R126,R127,R128,R129,R130,R131,R134",Zero-ohm isolation links,R_0402_1005Metric
+RT0402BRD07100KL,5,YAGEO,"R2,R82,R95,R103,R124",100 kΩ 0.1% gate and enable resistor,R_0402_1005Metric
+0402WGF1002TCE,14,UNI-ROYAL(Uniroyal Elec),"R3,R19,R48,R50,R51,R52,R56,R58,R90,R91,R94,R118,R119,R123",10 kΩ resistor,R_0402_1005Metric
+FRC2010F4701TS,1,FOJAN,R4,4.7 kΩ temperature sensor pull-up,R_2010_5025Metric
+RC0402FR-07680RL,1,YAGEO,R5,680 Ω resistor,R_0402_1005Metric
+RT0402BRD0734K8L,2,YAGEO,"R6,R80",34.8 kΩ 0.1% eFuse and pressure dividers,R_0402_1005Metric
+0603WAF6800T5E,1,UNI-ROYAL(Uniroyal Elec),R7,680 Ω resistor,R_0603_1608Metric
+RT0402BRD0711K3L,2,YAGEO,"R14,R76",11.3 kΩ 0.1% watchdog pull-up and high limit,R_0402_1005Metric
+ERA-2AEB2261X,3,PANASONIC,"R15,R120,R125",2.26 kΩ 0.1% sensor eFuse and LED resistor,R_0402_1005Metric
+0805W8F1003T5E,1,UNI-ROYAL(Uniroyal Elec),R18,100 kΩ resistor,R_0805_2012Metric
+RT0402BRB0710KL,2,YAGEO,"R24,R77",10 kΩ 0.1% divider and bias resistor,R_0402_1005Metric
+RT0805BRD0784K5L,1,YAGEO,R26,84.5 kΩ 0.1% pressure A reference,R_0805_2012Metric
+RT0603BRB0710KL,2,YAGEO,"R27,R78",10 kΩ 0.1% pressure references,R_0603_1608Metric
+RT1206BRD0730KL,1,YAGEO,R32,30 kΩ / 0.1% resistor,R_1206_3216Metric
+RT0603BRD0730KL,2,YAGEO,"R33,R110",30 kΩ 0.1% watchdog resistor,R_0603_1608Metric
+0402WGF3302TCE,4,UNI-ROYAL(Uniroyal Elec),"R35,R44,R47,R53",33 kΩ resistor,R_0402_1005Metric
+0402WGF330JTCE,5,UNI-ROYAL(Uniroyal Elec),"R36,R67,R68,R69,R70",33 Ω resistor,R_0402_1005Metric
+0805W8F1002T5E,2,UNI-ROYAL(Uniroyal Elec),"R54,R57",10 kΩ resistor,R_0805_2012Metric
+0402WGF8200TCE,3,UNI-ROYAL(Uniroyal Elec),"R71,R121,R122",820 Ω reference and LED resistor,R_0402_1005Metric
+0805W8F3002T5E,1,UNI-ROYAL(Uniroyal Elec),R72,30 kΩ resistor,R_0805_2012Metric
+0805W8F2002T5E,1,UNI-ROYAL(Uniroyal Elec),R73,20 kΩ resistor,R_0805_2012Metric
+RT0603BRB071KL,2,YAGEO,"R75,R79",1 kΩ 0.1% voltage sense and pressure B reference,R_0603_1608Metric
+RP0402BRD0724K9L,1,YAGEO,R81,24.9 kΩ 0.1% divider resistor,R_0402_1005Metric
+RC0603FR-07261KL,1,YAGEO,R85,261 kΩ sensor eFuse current setting,R_0603_1608Metric
+RT0603BRD071RL,1,YAGEO,R89,1 Ω 0.1% sensor current shunt,R_0603_1608Metric
+0402WGF7502TCE,1,UNI-ROYAL,R92,75 kΩ current monitor threshold resistor,R_0402_1005Metric
+RT0402BRB0720KL,3,YAGEO,"R93,R101,R102","20 kΩ 0.1% watchdog, digital fuse and enable resistor",R_0402_1005Metric
+0805W8F1004T5E,1,UNI-ROYAL(Uniroyal Elec),R98,1 MΩ digital eFuse UVLO pull-up,R_0805_2012Metric
+RT0603BRB07180KL,1,YAGEO,R99,180 kΩ / 0.1% resistor,R_0603_1608Metric
+0402WGF1202TCE,1,UNI-ROYAL(Uniroyal Elec),R100,12 kΩ digital branch protection resistor,R_0402_1005Metric

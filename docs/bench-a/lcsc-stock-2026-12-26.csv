@@ -1,0 +1,79 @@
+Function or value,LCSC,MPN,Need for two,Buy,Immediate stock,Minimum,Pack multiple,Catalog unit USD,Cart before discounts USD,Cart after discounts USD,HS6 estimate,HS6 source,Source
+100nF / 100V capacitor,C28233,CL21B104KCFNNNE,3,10,651240,10,10,0.0124,0.12,0.00,853224,TARIC,https://www.lcsc.com/product-detail/C28233.html
+22 µF 5 V regulator output capacitor,C907991,GRM21BZ71A226ME15L,2,5,26780,5,5,0.3117,1.56,0.00,853224,TARIC,https://www.lcsc.com/product-detail/C907991.html
+100nF / 50V capacitor,C307331,CL05B104KB54PNC,32,100,5658800,100,100,0.0086,0.86,0.00,853224,TARIC,https://www.lcsc.com/product-detail/C307331.html
+1 µF power bypass capacitors,C528974,GRM155Z71A105KE01D,3,20,5960,20,20,0.0426,0.85,0.85,853224,TARIC,https://www.lcsc.com/product-detail/C528974.html
+1uF / 50V capacitor,C28323,CL21B105KBFNNNE,3,10,395300,10,10,0.0175,0.18,0.18,853224,TARIC,https://www.lcsc.com/product-detail/C28323.html
+10 µF 3.3 V regulator output capacitor,C2959727,GRM188Z71A106KA73D,1,5,71620,5,5,0.1044,0.52,0.52,853224,TARIC,https://www.lcsc.com/product-detail/C2959727.html
+100nF / 100V capacitor,C77058,GRM188R72A104KA35D,2,3,78484,1,1,0.0355,0.11,0.11,853224,TARIC,https://www.lcsc.com/product-detail/C77058.html
+470nF / 25V capacitor,C1623,CL10B474KA8NNNC,4,50,2300,50,50,0.0084,0.42,0.42,853224,TARIC,https://www.lcsc.com/product-detail/C1623.html
+4.7 µF display and MCU supply capacitors,C913474,GRM188Z71A475KE15D,2,5,40015,5,5,0.1019,0.51,0.51,853224,TARIC,https://www.lcsc.com/product-detail/C913474.html
+4.7 µF 100 V input capacitor,C2997285,GRM31CZ72A475KE11L,4,4,15313,1,1,0.4734,1.89,1.89,853224,TARIC,https://www.lcsc.com/product-detail/C2997285.html
+220 nF 100 V buck input bypass,C307542,CL21B224KCFSFNE,2,10,17780,10,10,0.0623,0.62,0.62,853224,TARIC,https://www.lcsc.com/product-detail/C307542.html
+22 µF 25 V buck output capacitor,C424136,GRM32ER71E226ME15L,2,2,548,1,1,0.5343,1.07,1.07,853224,TARIC,https://www.lcsc.com/product-detail/C424136.html
+20 pF C0G buck feed-forward capacitor,C710648,GCM1555C1H200GA16D,1,20,7480,20,20,0.03,0.60,0.60,853224,TARIC,https://www.lcsc.com/product-detail/C710648.html
+Battery surge suppressor,C18347534,5.0SMDJ24CA-Q,2,2,1261,1,1,0.3631,0.73,0.69,854110,TARIC,https://www.lcsc.com/product-detail/C18347534.html
+Reverse battery diode,C181833,STPS1H100AY,2,5,3315,5,5,0.187,0.94,0.94,854110,TARIC,https://www.lcsc.com/product-detail/C181833.html
+Low-leakage analog clamps,C7507588,BAV199-QR,12,20,36440,10,10,0.026,0.52,0.52,854110,TARIC,https://www.lcsc.com/product-detail/C7507588.html
+ECU contact surge suppressor,C3715014,SMBJ24A-Q,2,5,1085,5,5,0.2483,1.24,1.24,854110,TARIC,https://www.lcsc.com/product-detail/C3715014.html
+Sensor harness ESD protection,C75176,"PESD2CAN,215",4,5,53710,5,5,0.0726,0.36,0.36,854110,TARIC,https://www.lcsc.com/product-detail/C75176.html
+Analog signal clamps,C7507573,BAT54S-QR,4,20,23020,20,20,0.0306,0.61,0.61,854110,TARIC,https://www.lcsc.com/product-detail/C7507573.html
+Display and debug ESD protection,C488151,TPD2E2U06QDBZRQ1,5,5,4935,5,5,0.3249,1.62,1.62,854110,TARIC,https://www.lcsc.com/product-detail/C488151.html
+Reference feed diode,C155214,BAV21W-7-F,2,5,1095,5,5,0.1147,0.57,0.57,854110,TARIC,https://www.lcsc.com/product-detail/C155214.html
+2-pin Micro-Fit 3.0 side-entry power header,C587559,43045-0209,2,2,16,1,1,1.8911,3.78,3.78,853690,TARIC,https://www.lcsc.com/product-detail/C587559.html
+6-pin Micro-Fit 3.0 side-entry sensor and ECU header,C587578,43045-0609,2,2,221,1,1,1.4295,2.86,2.86,853690,TARIC,https://www.lcsc.com/product-detail/C587578.html
+7-pin side-entry display connector,C5309458,505567-0771,1,1,10,1,1,1.4038,1.40,1.40,853690,TARIC,https://www.lcsc.com/product-detail/C5309458.html
+10 µH shielded buck inductor,C189929,SRP4020TA-100M,1,1,2101,1,1,0.5897,0.59,0.59,850450,TARIC,https://www.lcsc.com/product-detail/C189929.html
+Optocoupler LED series gates,C551416,2N7002NXAKR,4,20,70880,20,20,0.0213,0.43,0.43,854129,TARIC,https://www.lcsc.com/product-detail/C551416.html
+Isolated ECU output MOSFET,C534606,BSS159N H6327,2,5,1520,5,5,0.3744,1.87,1.87,854129,TARIC,https://www.lcsc.com/product-detail/C534606.html
+Zero-ohm isolation links,C17168,0402WGF0000TCE,18,100,3977000,100,100,0.0011,0.11,0.11,853321,TARIC,https://www.lcsc.com/product-detail/C17168.html
+100 kΩ resistor,C25741,0402WGF1003TCE,5,100,6037300,100,100,0.001,0.10,0.10,853321,TARIC,https://www.lcsc.com/product-detail/C25741.html
+10 kΩ resistor,C25744,0402WGF1002TCE,16,100,13249400,100,100,0.001,0.10,0.10,853321,TARIC,https://www.lcsc.com/product-detail/C25744.html
+4.7 kΩ temperature sensor pull-up,C2999598,FRC2010F4701TS,2,50,50500,50,50,0.0159,0.80,0.70,853321,TARIC,https://www.lcsc.com/product-detail/C2999598.html
+680 Ω resistor,C137948,RC0402FR-07680RL,2,100,275900,100,100,0.0025,0.25,0.25,853321,TARIC,https://www.lcsc.com/product-detail/C137948.html
+34.8 kΩ 0.1% eFuse and pressure dividers,C852732,RT0402BRD0734K8L,4,20,9100,20,20,0.0255,0.51,0.51,853321,TARIC,https://www.lcsc.com/product-detail/C852732.html
+680 Ω resistor,C23228,0603WAF6800T5E,2,100,124900,100,100,0.0018,0.18,0.18,853321,TARIC,https://www.lcsc.com/product-detail/C23228.html
+11.3 kΩ 0.1% watchdog pull-up and high limit,C852492,RT0402BRD0711K3L,4,10,810,10,10,0.0382,0.38,0.38,853321,TARIC,https://www.lcsc.com/product-detail/C852492.html
+2.26 kΩ 0.1% sensor eFuse divider,C2074709,ERA-2AEB2261X,2,5,9025,5,5,0.0974,0.49,0.49,853321,TARIC,https://www.lcsc.com/product-detail/C2074709.html
+100 kΩ resistor,C149504,0805W8F1003T5E,1,100,1422300,100,100,0.0035,0.35,0.35,853321,TARIC,https://www.lcsc.com/product-detail/C149504.html
+10 kΩ 0.1% sensor and watchdog divider resistor,C852332,RT0402BRB0710KL,4,5,1005,5,5,0.1289,0.64,0.64,853321,TARIC,https://www.lcsc.com/product-detail/C852332.html
+84.5 kΩ 0.1% pressure A reference,C865673,RT0805BRD0784K5L,2,10,2110,10,10,0.0446,0.45,0.45,853321,TARIC,https://www.lcsc.com/product-detail/C865673.html
+10 kΩ 0.1% pressure references,C860067,RT0603BRB0710KL,4,5,93160,5,5,0.1477,0.74,0.74,853321,TARIC,https://www.lcsc.com/product-detail/C860067.html
+30 kΩ / 0.1% resistor,C706410,RT1206BRD0730KL,2,10,9620,10,10,0.0823,0.82,0.82,853321,TARIC,https://www.lcsc.com/product-detail/C706410.html
+30 kΩ 0.1% watchdog resistor,C723585,RT0603BRD0730KL,4,20,1266440,20,20,0.0293,0.59,0.59,853321,TARIC,https://www.lcsc.com/product-detail/C723585.html
+33 kΩ resistor,C25779,0402WGF3302TCE,4,100,845400,100,100,0.0031,0.31,0.31,853321,TARIC,https://www.lcsc.com/product-detail/C25779.html
+33 Ω resistor,C25105,0402WGF330JTCE,5,100,543600,100,100,0.0009,0.09,0.09,853321,TARIC,https://www.lcsc.com/product-detail/C25105.html
+10 kΩ resistor,C17414,0805W8F1002T5E,3,100,23478500,100,100,0.0032,0.32,0.32,853321,TARIC,https://www.lcsc.com/product-detail/C17414.html
+820 Ω reference bias resistor,C25135,0402WGF8200TCE,2,100,195900,100,100,0.0009,0.09,0.09,853321,TARIC,https://www.lcsc.com/product-detail/C25135.html
+30 kΩ resistor,C17621,0805W8F3002T5E,2,100,128000,100,100,0.0046,0.46,0.46,853321,TARIC,https://www.lcsc.com/product-detail/C17621.html
+20 kΩ resistor,C4328,0805W8F2002T5E,2,100,1007300,100,100,0.0029,0.29,0.29,853321,TARIC,https://www.lcsc.com/product-detail/C4328.html
+1 kΩ 0.1% voltage sense and pressure B reference,C728580,RT0603BRB071KL,4,5,1305,5,5,0.1579,0.79,0.79,853321,TARIC,https://www.lcsc.com/product-detail/C728580.html
+24.9 kΩ 0.1% divider resistor,C852664,RT0402BRD0724K9L,3,20,9660,20,20,0.0265,0.53,0.53,853321,TARIC,https://www.lcsc.com/product-detail/C852664.html
+261 kΩ sensor eFuse current setting,C273794,RC0603FR-07261KL,2,100,32800,100,100,0.0024,0.24,0.24,853321,TARIC,https://www.lcsc.com/product-detail/C273794.html
+1 Ω 0.1% sensor current shunt,C861215,RT0603BRD071RL,2,20,10540,20,20,0.0352,0.70,0.70,853321,TARIC,https://www.lcsc.com/product-detail/C861215.html
+75 kΩ current monitor threshold resistor,C25798,0402WGF7502TCE,2,100,164700,100,100,0.0011,0.11,0.11,853321,TARIC,https://www.lcsc.com/product-detail/C25798.html
+20 kΩ 0.1% watchdog resistor,C705625,RT0402BRB0720KL,2,5,7565,5,5,0.1733,0.87,0.87,853321,TARIC,https://www.lcsc.com/product-detail/C705625.html
+100 kΩ 0.1% buck feedback and enable resistor,C852472,RT0402BRD07100KL,2,50,813150,50,50,0.02,1.00,1.00,853321,TARIC,https://www.lcsc.com/product-detail/C852472.html
+1 MΩ digital eFuse UVLO pull-up,C17514,0805W8F1004T5E,1,100,589900,100,100,0.0028,0.28,0.28,853321,TARIC,https://www.lcsc.com/product-detail/C17514.html
+180 kΩ / 0.1% resistor,C860161,RT0603BRB07180KL,1,5,7715,5,5,0.175,0.88,0.88,853321,TARIC,https://www.lcsc.com/product-detail/C860161.html
+12 kΩ digital branch protection resistor,C25752,0402WGF1202TCE,1,100,578100,100,100,0.0009,0.09,0.09,853321,TARIC,https://www.lcsc.com/product-detail/C25752.html
+20 kΩ resistor,C25765,0402WGF2002TCE,2,100,2042400,100,100,0.0009,0.09,0.09,853321,TARIC,https://www.lcsc.com/product-detail/C25765.html
+5 V 1% analog and watchdog regulator,C6719132,TPS7B8350QDCYRQ1M3,2,2,26,1,1,1.7383,3.48,3.48,854239,TARIC,https://www.lcsc.com/product-detail/C6719132.html
+3.3 V regulator,C603927,NCV4274CDT33RKG,1,1,6454,1,1,0.6095,0.61,0.61,854239,TARIC,https://www.lcsc.com/product-detail/C603927.html
+Sensor electronic fuse,C2862873,TPS26625DRCR,2,2,7490,1,1,2.0496,4.10,4.10,853630,TARIC,https://www.lcsc.com/product-detail/C2862873.html
+STM32 microcontroller,C5270181,STM32G031G8U3,1,1,1000,1,1,1.3218,1.32,1.32,854231,CN proxy,https://www.lcsc.com/product-detail/C5270181.html
+Quad watchdog comparator,C22427715,LM2901BQDRQ1,2,2,89,1,1,1.3683,2.74,2.74,854233,TARIC,https://www.lcsc.com/product-detail/C22427715.html
+ECU isolation optocoupler,C194679,VOMA617A-3X001T,2,2,1756,1,1,1.2934,2.59,2.59,854149,TARIC,https://www.lcsc.com/product-detail/C194679.html
+Analog multiplexer,C2866750,TMUX1511PWR,1,1,21823,1,1,0.5343,0.53,0.53,854239,TARIC,https://www.lcsc.com/product-detail/C2866750.html
+OLED power switch,C17349276,TPS22950CQDDCRQ1,1,1,4356,1,1,1.0223,1.02,1.02,853650,TARIC,https://www.lcsc.com/product-detail/C17349276.html
+2.5 V automotive reference for temperature and watchdog,C2157745,LM4050QAEM3-2.5/NOPB,2,2,17,1,1,3.2792,6.56,6.56,854239,TARIC,https://www.lcsc.com/product-detail/C2157745.html
+Pressure B supervisor and restart delay,C556462,NCV308SNADJT1G,2,2,2322,1,1,0.5253,1.05,1.05,854239,TARIC,https://www.lcsc.com/product-detail/C556462.html
+Sensor feed current monitor,C188337,INA180A4IDBVR,2,5,17495,5,5,0.1959,0.98,0.98,854233,TARIC,https://www.lcsc.com/product-detail/C188337.html
+"5 V digital branch buck converter, 1 MHz auto PFM",C1850367,LMR36006BRNXR,1,1,888,1,1,2.2658,2.27,2.27,854239,TARIC,https://www.lcsc.com/product-detail/C1850367.html
+Digital branch electronic fuse,C1879891,TPS26624DRCR,1,1,900,1,1,4.2023,4.20,4.20,853630,TARIC,https://www.lcsc.com/product-detail/C1879891.html
+Sensor supply window monitor,C2068033,TPS3702CX50DDCR,2,2,174,1,1,2.162,4.32,4.32,854239,TARIC,https://www.lcsc.com/product-detail/C2068033.html
+2-pin Micro-Fit 3.0 power cable housing,C293523,43025-0200,2,5,26110,5,5,0.0952,0.48,0.48,392690,TARIC,https://www.lcsc.com/product-detail/C293523.html
+6-pin Micro-Fit 3.0 sensor and ECU cable housing,C293525,43025-0600,2,5,34410,5,5,0.1136,0.57,0.57,392690,TARIC,https://www.lcsc.com/product-detail/C293525.html
+Micro-Fit 3.0 female tin crimp terminals for power and sensor plugs,C259772,43030-0038,16,100,74400,100,100,0.0426,4.26,4.26,853690,TARIC,https://www.lcsc.com/product-detail/C259772.html
+7-pin Micro-Lock Plus OLED cable housing,C841213,505565-0701,1,5,2535,5,5,0.1215,0.61,0.61,392690,TARIC,https://www.lcsc.com/product-detail/C841213.html
+Micro-Lock Plus female tin crimp terminals for OLED plugs,C385112,505431-1000,7,100,77500,100,100,0.0126,1.26,1.26,853690,TARIC,https://www.lcsc.com/product-detail/C385112.html

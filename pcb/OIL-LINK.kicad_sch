@@ -1,0 +1,2407 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2a2c0725-6964-4949-b765-4108c3c91e35")
+	(paper "A3")
+	(title_block
+		(title "Oil pressure and temperature gateway")
+		(date "2026-12-28")
+		(rev "SCHEM-18")
+		(company "Oil P/T Gateway")
+		(comment 1 "Placement A   /   Bench Rev J")
+	)
+	(lib_symbols
+		(symbol "Mechanical:Fiducial"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FID"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fiducial"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fiducial Marker"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fiducial marker"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Fiducial*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fiducial_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(polyline
+		(pts
+			(xy 148.59 41.148) (xy 151.13 42.545) (xy 148.59 43.942)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "18ace585-faaa-5e97-8d59-eb8e75d2bc87")
+	)
+	(polyline
+		(pts
+			(xy 91.44 49.53) (xy 91.44 42.545) (xy 151.13 42.545)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "35abfc8f-6c65-589a-a051-94aedfb8b564")
+	)
+	(rectangle
+		(start 151.13 37.465)
+		(end 231.14 47.625)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 53 82 107 1)
+		)
+		(fill
+			(type color)
+			(color 240 245 249 1)
+		)
+		(uuid "488c941c-128a-57cd-917c-eab5a91b3706")
+	)
+	(rectangle
+		(start 295.91 51.435)
+		(end 400.05 61.595)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 104 67 182 1)
+		)
+		(fill
+			(type color)
+			(color 244 241 253 1)
+		)
+		(uuid "555ef3f5-c8a3-5b3f-b44d-d27d17d4cd26")
+	)
+	(rectangle
+		(start 19.05 44.45)
+		(end 78.74 54.61)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(fill
+			(type color)
+			(color 234 248 248 1)
+		)
+		(uuid "649b1272-8b5e-5cec-a7e3-a4b7191e1ae1")
+	)
+	(polyline
+		(pts
+			(xy 293.37 55.118) (xy 295.91 56.515) (xy 293.37 57.912)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 104 67 182 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "695db026-4564-5975-a35f-1d48dff91fdc")
+	)
+	(polyline
+		(pts
+			(xy 148.59 55.118) (xy 151.13 56.515) (xy 148.59 57.912)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "80e95490-cfd9-505c-ae70-16ed40c08cc7")
+	)
+	(rectangle
+		(start 151.13 51.435)
+		(end 231.14 61.595)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 53 82 107 1)
+		)
+		(fill
+			(type color)
+			(color 240 245 249 1)
+		)
+		(uuid "883ad6fc-bb16-53f4-b647-b1d352d991fb")
+	)
+	(polyline
+		(pts
+			(xy 293.37 41.148) (xy 295.91 42.545) (xy 293.37 43.942)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8ebf69da-e97e-595a-90d8-342f7a5b16b3")
+	)
+	(polyline
+		(pts
+			(xy 91.44 49.53) (xy 91.44 56.515) (xy 151.13 56.515)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c5effd3f-d46f-58a1-8004-c209b7736aed")
+	)
+	(rectangle
+		(start 19.05 162.56)
+		(end 95.25 236.22)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 105 133 153 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e22e36c4-3e7f-5d22-94f5-a9a794795f77")
+	)
+	(rectangle
+		(start 295.91 37.465)
+		(end 400.05 47.625)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(fill
+			(type color)
+			(color 234 248 248 1)
+		)
+		(uuid "e782836e-7f0b-5619-8789-a34d78945562")
+	)
+	(rectangle
+		(start 19.05 248.92)
+		(end 95.25 278.13)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 105 133 153 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f3be2bb0-839b-5923-b9fb-f5c5302d1298")
+	)
+	(text "Oil pressure and temperature gateway"
+		(exclude_from_sim no)
+		(at 19.05 26.67 0)
+		(effects
+			(font
+				(size 2.794 2.794)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0aa081b2-6fa1-5738-8e84-7e3467b3fbdc")
+	)
+	(text "BENCH REV J"
+		(exclude_from_sim no)
+		(at 400.95 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0e487b75-2c38-5183-999c-4221f8936097")
+	)
+	(text "SPI"
+		(exclude_from_sim no)
+		(at 262.89 53.975 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 104 67 182 1)
+			)
+		)
+		(uuid "11929d02-e108-5aa9-9f44-9ac2381758f5")
+	)
+	(text "Sensor data"
+		(exclude_from_sim no)
+		(at 261.62 26.035 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+				(color 0 119 145 1)
+			)
+			(justify left)
+		)
+		(uuid "1e17d46b-a440-5133-8c50-15f0bf721049")
+	)
+	(text "OLED"
+		(exclude_from_sim no)
+		(at 347.98 56.515 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 104 67 182 1)
+			)
+		)
+		(uuid "1e5f929c-a3f0-54dc-9bef-8c7c95d8035a")
+	)
+	(text "FALLBACK    /    98 PARTS"
+		(exclude_from_sim no)
+		(at 22.86 184.15 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+				(color 27 53 78 1)
+			)
+			(justify left)
+		)
+		(uuid "2934da29-dcd4-5939-895c-948836592ee0")
+	)
+	(text "Pressure + NTC"
+		(exclude_from_sim no)
+		(at 120.65 53.975 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 119 145 1)
+			)
+		)
+		(uuid "35cd8f52-83b6-57eb-b353-0a76a48f4414")
+	)
+	(text "04"
+		(exclude_from_sim no)
+		(at 306.07 166.37 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(bold yes)
+				(color 53 82 107 1)
+			)
+			(justify right)
+		)
+		(uuid "37cd7629-88d5-5ba9-a286-203d1af732e9")
+	)
+	(text "Bosch PST-F 1"
+		(exclude_from_sim no)
+		(at 48.895 49.53 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 119 145 1)
+			)
+		)
+		(uuid "3f354d6a-8563-51b9-9e75-4817eafc01a8")
+	)
+	(text "Supply rails"
+		(exclude_from_sim no)
+		(at 219.71 26.035 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+				(color 193 78 15 1)
+			)
+			(justify left)
+		)
+		(uuid "49ee7487-2e7e-57ef-b8df-a273db24658e")
+	)
+	(text "Sensor bias"
+		(exclude_from_sim no)
+		(at 142.24 124.46 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 53 82 107 1)
+			)
+		)
+		(uuid "4b794336-970f-512e-a63d-55f72a199827")
+	)
+	(text "Input protection"
+		(exclude_from_sim no)
+		(at 50.8 124.46 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 53 82 107 1)
+			)
+		)
+		(uuid "4c9b3a02-3a6e-541b-8e9e-485982f30261")
+	)
+	(text "Independent analog checks"
+		(exclude_from_sim no)
+		(at 345.44 124.46 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 53 82 107 1)
+			)
+		)
+		(uuid "5a4d299e-1909-5706-ac91-d63ef2a9a3ff")
+	)
+	(text "03"
+		(exclude_from_sim no)
+		(at 396.24 83.82 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(bold yes)
+				(color 53 82 107 1)
+			)
+			(justify right)
+		)
+		(uuid "65f306c4-70cf-5d5a-b64a-065169740943")
+	)
+	(text "BOTH BUILDS"
+		(exclude_from_sim no)
+		(at 191.135 44.323 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(color 27 53 78 1)
+			)
+		)
+		(uuid "66439704-2a3a-5682-83d5-9262ccdccf6f")
+	)
+	(text "01"
+		(exclude_from_sim no)
+		(at 91.44 83.82 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(bold yes)
+				(color 53 82 107 1)
+			)
+			(justify right)
+		)
+		(uuid "6d2a13d3-50ea-5990-841e-71061a28198d")
+	)
+	(text "FULL    /    168 PARTS"
+		(exclude_from_sim no)
+		(at 22.86 213.36 0)
+		(effects
+			(font
+				(size 1.62 1.62)
+				(bold yes)
+				(color 27 53 78 1)
+			)
+			(justify left)
+		)
+		(uuid "6e321bcb-46b5-589f-a489-ba34648345b9")
+	)
+	(text "5 V sensor + watchdog"
+		(exclude_from_sim no)
+		(at 22.86 191.77 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 53 82 107 1)
+			)
+			(justify left)
+		)
+		(uuid "773057fd-d67b-5ba6-9274-575011fe2245")
+	)
+	(text "SPI"
+		(exclude_from_sim no)
+		(at 302.26 26.035 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+				(color 104 67 182 1)
+			)
+			(justify left)
+		)
+		(uuid "79e1f557-bae8-5ad2-84e4-1b9c91095c9d")
+	)
+	(text "Signal scaling"
+		(exclude_from_sim no)
+		(at 270.51 204.47 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 53 82 107 1)
+			)
+		)
+		(uuid "7c371a6f-d651-5f46-b131-4ad7efb11857")
+	)
+	(text "+3.3 V    /    DIGITAL"
+		(exclude_from_sim no)
+		(at 273.05 240.03 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(bold yes)
+				(color 193 78 15 1)
+			)
+		)
+		(uuid "7d445a08-0b1f-52c6-9085-48f084486b68")
+	)
+	(text "Isolated ECU switch"
+		(exclude_from_sim no)
+		(at 347.98 42.545 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 119 145 1)
+			)
+		)
+		(uuid "849cfcb3-067d-537b-8135-1bd411e37765")
+	)
+	(text "Adds MCU and OLED"
+		(exclude_from_sim no)
+		(at 22.86 220.98 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 53 82 107 1)
+			)
+			(justify left)
+		)
+		(uuid "84c9c150-35d0-52d2-bbb6-6294545193e7")
+	)
+	(text "SCHEM-18    /    SYSTEM"
+		(exclude_from_sim no)
+		(at 19.05 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "969ba9dc-6ab1-585c-9db4-64cf914a52a3")
+	)
+	(text "MCU + ADC"
+		(exclude_from_sim no)
+		(at 191.135 54.737 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 53 82 107 1)
+			)
+		)
+		(uuid "9849ff14-1ba3-503f-822d-fce26c7c097d")
+	)
+	(text "Switch drive"
+		(exclude_from_sim no)
+		(at 262.89 40.005 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 119 145 1)
+			)
+		)
+		(uuid "9971ccd2-d222-5e87-8815-6824a406144c")
+	)
+	(text "Switched power"
+		(exclude_from_sim no)
+		(at 379.73 204.47 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 53 82 107 1)
+			)
+		)
+		(uuid "9b28a83f-803a-5be2-98c4-2e7a1127b305")
+	)
+	(text "ASSEMBLY"
+		(exclude_from_sim no)
+		(at 22.86 166.37 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+				(color 27 53 78 1)
+			)
+			(justify left)
+		)
+		(uuid "a824ccd4-d21a-570b-be77-37d40483fe40")
+	)
+	(text "Top side"
+		(exclude_from_sim no)
+		(at 22.86 259.334 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(color 53 82 107 1)
+			)
+			(justify left)
+		)
+		(uuid "b977af2f-87d0-50c8-8f79-026ebfc493b7")
+	)
+	(text "Pressure"
+		(exclude_from_sim no)
+		(at 120.65 40.005 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 119 145 1)
+			)
+		)
+		(uuid "b9892dc6-32fc-5d72-bda4-d0af32ca4f37")
+	)
+	(text "02"
+		(exclude_from_sim no)
+		(at 196.85 83.82 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(bold yes)
+				(color 53 82 107 1)
+			)
+			(justify right)
+		)
+		(uuid "d21111bd-5793-5f3c-a0a1-23ebd63a6b0b")
+	)
+	(text "analog watchdog"
+		(exclude_from_sim no)
+		(at 191.135 40.767 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 53 82 107 1)
+			)
+		)
+		(uuid "d66a0d95-60a6-50de-bf67-35366afc8940")
+	)
+	(text "+5 V    /    ANALOG"
+		(exclude_from_sim no)
+		(at 175.26 67.31 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(bold yes)
+				(color 193 78 15 1)
+			)
+		)
+		(uuid "e17b1130-0b27-514f-9d14-19d0d0d63ae3")
+	)
+	(text "FULL ONLY"
+		(exclude_from_sim no)
+		(at 191.135 58.293 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(color 27 53 78 1)
+			)
+		)
+		(uuid "e621e9b5-90d9-599f-a1c1-27de82239166")
+	)
+	(text "05"
+		(exclude_from_sim no)
+		(at 396.24 166.37 0)
+		(effects
+			(font
+				(size 1.397 1.397)
+				(bold yes)
+				(color 53 82 107 1)
+			)
+			(justify right)
+		)
+		(uuid "e9cedaf2-7e88-554a-a643-65546b513aa7")
+	)
+	(text "FIDUCIALS"
+		(exclude_from_sim no)
+		(at 22.86 254 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+				(color 27 53 78 1)
+			)
+			(justify left)
+		)
+		(uuid "fa135fc6-601b-5a71-bfbe-bede35b12b22")
+	)
+	(junction
+		(at 224.79 242.57)
+		(diameter 1.016)
+		(color 193 78 15 1)
+		(uuid "01741383-b917-54ad-9041-f5c0f495e2f0")
+	)
+	(junction
+		(at 105.41 100.33)
+		(diameter 1.016)
+		(color 193 78 15 1)
+		(uuid "2f3fdd2b-bff9-57fc-ab0f-1cae3ca56b30")
+	)
+	(junction
+		(at 226.06 134.62)
+		(diameter 1.016)
+		(color 193 78 15 1)
+		(uuid "8b30df56-24e6-5c20-a3db-c45c104dd694")
+	)
+	(junction
+		(at 219.71 140.97)
+		(diameter 1.016)
+		(color 0 119 145 1)
+		(uuid "f5002b2d-c9b4-5d0f-b3eb-fc915a909492")
+	)
+	(wire
+		(pts
+			(xy 309.88 222.25) (xy 337.82 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03944c28-4ab9-5ecb-a9d9-d005cbbef8b9")
+	)
+	(wire
+		(pts
+			(xy 200.66 113.03) (xy 267.97 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "160851da-680c-59ec-81df-3db2eca13df9")
+	)
+	(wire
+		(pts
+			(xy 95.25 116.84) (xy 107.95 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a6f4476-ca72-5e76-aa4d-ec011980ca72")
+	)
+	(wire
+		(pts
+			(xy 200.66 127) (xy 267.97 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2493696e-b6ae-5807-8e5b-a8c4e2106cb4")
+	)
+	(wire
+		(pts
+			(xy 95.25 138.43) (xy 101.6 138.43)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "26fa0081-4c82-5299-a0a2-94d58801ba89")
+	)
+	(wire
+		(pts
+			(xy 245.11 100.33) (xy 267.97 100.33)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "282598cb-87a9-5e10-b25f-d41224b38746")
+	)
+	(polyline
+		(pts
+			(xy 19.05 33.02) (xy 400.95 33.02)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "2a9f315b-5fcc-50ee-8d2b-a2de9dc57881")
+	)
+	(polyline
+		(pts
+			(xy 78.74 49.53) (xy 91.44 49.53)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "2c680d84-6180-51cf-b1c7-ee4ebf9f83a3")
+	)
+	(wire
+		(pts
+			(xy 326.39 242.57) (xy 326.39 229.87)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "35740ed1-25ec-524a-9e6a-c64b4c5f97a8")
+	)
+	(wire
+		(pts
+			(xy 105.41 100.33) (xy 105.41 71.12)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "3abe3e1c-8932-5e3a-b3da-66a27f9b3779")
+	)
+	(wire
+		(pts
+			(xy 107.95 116.84) (xy 107.95 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41a711e9-594e-53ff-87c9-9911785f04c3")
+	)
+	(polyline
+		(pts
+			(xy 271.78 92.71) (xy 396.24 92.71)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 105 133 153 1)
+		)
+		(uuid "45d24944-9148-53aa-98bf-9653ddf17625")
+	)
+	(wire
+		(pts
+			(xy 309.88 201.93) (xy 337.82 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e95dd3d-db49-5ad1-a1db-21959b8d54ba")
+	)
+	(polyline
+		(pts
+			(xy 120.65 92.71) (xy 196.85 92.71)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 105 133 153 1)
+		)
+		(uuid "51bb29cf-06aa-5170-b75c-7a1ac1eed975")
+	)
+	(wire
+		(pts
+			(xy 200.66 120.65) (xy 267.97 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "526af28c-6eff-5249-8041-83493c112b16")
+	)
+	(wire
+		(pts
+			(xy 105.41 100.33) (xy 116.84 100.33)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "54f07fc2-da0f-5204-a71d-a740ad3d2bd0")
+	)
+	(wire
+		(pts
+			(xy 224.79 242.57) (xy 326.39 242.57)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "5632214b-ef73-5424-bde6-b169fa924bd9")
+	)
+	(wire
+		(pts
+			(xy 309.88 215.9) (xy 337.82 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58b13c24-e75f-5adb-a2a9-8917eac0187a")
+	)
+	(wire
+		(pts
+			(xy 309.88 187.96) (xy 337.82 187.96)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 104 67 182 1)
+		)
+		(uuid "59f473e6-6aa3-5121-bbb4-827d5046ab13")
+	)
+	(polyline
+		(pts
+			(xy 231.14 42.545) (xy 295.91 42.545)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "5bc68020-98e0-5f49-83d1-23590944f3e5")
+	)
+	(wire
+		(pts
+			(xy 219.71 140.97) (xy 267.97 140.97)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "5c1c3a5c-666d-587a-8900-3f25c5237ff5")
+	)
+	(wire
+		(pts
+			(xy 309.88 181.61) (xy 337.82 181.61)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 104 67 182 1)
+		)
+		(uuid "5c25f176-f6cc-5a3d-9f08-d3ef24c7700c")
+	)
+	(wire
+		(pts
+			(xy 105.41 71.12) (xy 245.11 71.12)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "5f323028-4a6c-5dab-9b74-e1e8b1457027")
+	)
+	(wire
+		(pts
+			(xy 101.6 138.43) (xy 101.6 242.57)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "60cacf41-3e7e-504a-af90-08f63d117466")
+	)
+	(wire
+		(pts
+			(xy 95.25 100.33) (xy 105.41 100.33)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "6d46aab1-2a40-5ef1-809b-750caa3c2380")
+	)
+	(polyline
+		(pts
+			(xy 231.14 56.515) (xy 295.91 56.515)
+		)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 104 67 182 1)
+		)
+		(uuid "6f2aba56-630c-53f2-9b27-e9a4a1077e46")
+	)
+	(wire
+		(pts
+			(xy 226.06 134.62) (xy 267.97 134.62)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "6f5dc1b2-68e7-53e2-8a69-53e521282c31")
+	)
+	(wire
+		(pts
+			(xy 245.11 71.12) (xy 245.11 100.33)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "6fe805c9-257f-5c3f-a069-b5b6092e8911")
+	)
+	(wire
+		(pts
+			(xy 207.01 201.93) (xy 232.41 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7169fdc4-0043-570e-a9cc-ce88277a3807")
+	)
+	(polyline
+		(pts
+			(xy 236.22 173.99) (xy 306.07 173.99)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 105 133 153 1)
+		)
+		(uuid "72ddcf0b-8a16-5311-8fd6-8a7f581944a7")
+	)
+	(wire
+		(pts
+			(xy 200.66 134.62) (xy 226.06 134.62)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "738d98ac-840e-5da7-8c0c-3cffd42113ac")
+	)
+	(wire
+		(pts
+			(xy 226.06 181.61) (xy 232.41 181.61)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "73d1a62d-b7bb-5631-b502-9ce343fab759")
+	)
+	(wire
+		(pts
+			(xy 200.66 140.97) (xy 219.71 140.97)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "80c591b7-e174-54b7-b030-d4b3b13e0939")
+	)
+	(wire
+		(pts
+			(xy 107.95 215.9) (xy 232.41 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84cd1ef1-2232-548d-a7b5-9b3233236df2")
+	)
+	(wire
+		(pts
+			(xy 309.88 195.58) (xy 337.82 195.58)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 104 67 182 1)
+		)
+		(uuid "86f10c35-bec3-5a44-892d-f949b5c37972")
+	)
+	(polyline
+		(pts
+			(xy 251.46 26.035) (xy 259.08 26.035)
+		)
+		(stroke
+			(width 0.53)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "882bfbd0-a7e2-5c20-abdb-33dbdc7f8ccf")
+	)
+	(polyline
+		(pts
+			(xy 22.86 92.71) (xy 91.44 92.71)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 105 133 153 1)
+		)
+		(uuid "8d32d1e8-c8d5-518c-97bc-d7befae2e9af")
+	)
+	(wire
+		(pts
+			(xy 101.6 242.57) (xy 224.79 242.57)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "8dc9f70b-1a92-5d4a-ab18-62ee28a15c8d")
+	)
+	(wire
+		(pts
+			(xy 213.36 146.05) (xy 213.36 195.58)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "92240f14-ee7e-56db-8af7-283b98aa8feb")
+	)
+	(wire
+		(pts
+			(xy 213.36 195.58) (xy 232.41 195.58)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "93ee9860-7573-512b-bf14-1f1554d733b2")
+	)
+	(wire
+		(pts
+			(xy 309.88 208.28) (xy 337.82 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "940c6242-7cc9-5ee0-8d25-f7f6bf17e9b1")
+	)
+	(wire
+		(pts
+			(xy 219.71 187.96) (xy 232.41 187.96)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "997dd370-bfcc-587c-a6d3-ce8395b1fc17")
+	)
+	(polyline
+		(pts
+			(xy 341.63 173.99) (xy 396.24 173.99)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 105 133 153 1)
+		)
+		(uuid "99a6c182-a6ca-5e35-9717-70973300b631")
+	)
+	(wire
+		(pts
+			(xy 224.79 229.87) (xy 232.41 229.87)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "9a45e320-eb27-541f-bf8a-102ce9c69c9c")
+	)
+	(polyline
+		(pts
+			(xy 292.1 26.035) (xy 299.72 26.035)
+		)
+		(stroke
+			(width 0.53)
+			(type solid)
+			(color 104 67 182 1)
+		)
+		(uuid "9cb538d0-7370-543c-81d8-45da7344efd9")
+	)
+	(wire
+		(pts
+			(xy 207.01 152.4) (xy 207.01 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d6099ca-4106-5139-bb53-b6df0c1b1833")
+	)
+	(polyline
+		(pts
+			(xy 209.55 26.035) (xy 217.17 26.035)
+		)
+		(stroke
+			(width 0.53)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "a09b2560-f6c9-59d7-8436-a5be4afc14f6")
+	)
+	(polyline
+		(pts
+			(xy 22.86 262.89) (xy 91.44 262.89)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 105 133 153 1)
+		)
+		(uuid "a51a3753-74e7-517a-957d-2bd0732ccf44")
+	)
+	(wire
+		(pts
+			(xy 200.66 146.05) (xy 213.36 146.05)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "aaa34e26-7ab5-5cce-9f37-1dec6173e949")
+	)
+	(polyline
+		(pts
+			(xy 22.86 173.99) (xy 91.44 173.99)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 105 133 153 1)
+		)
+		(uuid "b21088cc-09a0-58b5-bb82-455d16b905da")
+	)
+	(wire
+		(pts
+			(xy 219.71 140.97) (xy 219.71 187.96)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 0 119 145 1)
+		)
+		(uuid "b4d260d2-3388-5a5b-989b-67e9ad137efb")
+	)
+	(wire
+		(pts
+			(xy 200.66 208.28) (xy 232.41 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0c88ab1-8f29-54fa-8403-3dda0c769e0d")
+	)
+	(wire
+		(pts
+			(xy 200.66 152.4) (xy 207.01 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c204270b-63f4-5020-a414-eb46a3438ceb")
+	)
+	(wire
+		(pts
+			(xy 200.66 106.68) (xy 267.97 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce216f82-ff15-57ba-b103-ce91f920a7a1")
+	)
+	(wire
+		(pts
+			(xy 326.39 229.87) (xy 337.82 229.87)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "e702b14c-0ebc-5853-90e4-4086fceddb72")
+	)
+	(wire
+		(pts
+			(xy 226.06 134.62) (xy 226.06 181.61)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "ea74ab60-38b0-5083-8702-029377e030a8")
+	)
+	(wire
+		(pts
+			(xy 224.79 242.57) (xy 224.79 229.87)
+		)
+		(stroke
+			(width 0.405)
+			(type solid)
+			(color 193 78 15 1)
+		)
+		(uuid "ed5a252a-c43f-5fa3-bcf7-1070ace4be7b")
+	)
+	(polyline
+		(pts
+			(xy 22.86 203.2) (xy 91.44 203.2)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 105 133 153 1)
+		)
+		(uuid "f5fa1ed0-ac8d-518c-94cc-409bf7090502")
+	)
+	(label "SPI_DC"
+		(at 312.42 201.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0638bae0-1f6b-53fa-824b-7c5665d0c608")
+	)
+	(label "PST_F1_TEMP_NTC"
+		(at 231.14 195.58 180)
+		(effects
+			(font
+				(size 1.145 1.145)
+				(color 0 119 145 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "29b89d3e-1093-5825-85cd-167a1e99de3b")
+	)
+	(label "DISP_3V3_ENABLE"
+		(at 312.42 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4758dadf-31da-54e3-a242-d4185d496a5e")
+	)
+	(label "~{DISP_FLT}"
+		(at 312.42 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e26c4c5-3a69-5f4a-8d3d-d47870294983")
+	)
+	(label "SPI_MOSI"
+		(at 312.42 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 104 67 182 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "583ae298-79b0-55a4-81bc-10b25bb0e104")
+	)
+	(label "ECU_SWITCH_SIGNAL"
+		(at 219.71 106.68 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+			)
+			(justify left bottom)
+		)
+		(uuid "6664ded5-9c7a-5f0a-9342-71827c00b022")
+	)
+	(label "I_MON"
+		(at 219.71 120.65 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+			)
+			(justify left bottom)
+		)
+		(uuid "7286fe2b-5bbd-569c-92fc-5772c9ae81f6")
+	)
+	(label "ANALOG_CLAMP_2V5"
+		(at 219.71 127 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2cab51f-7caf-5f21-be62-5fc4dbba38ff")
+	)
+	(label "SPI_RESET"
+		(at 312.42 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab6c445d-6eb1-54d3-9cfa-c9dfbcffc0ed")
+	)
+	(label "ECU_SWITCH_RETURN"
+		(at 219.71 113.03 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+			)
+			(justify left bottom)
+		)
+		(uuid "b44db7fc-b023-51dd-876f-4d8b3293a3b5")
+	)
+	(label "SPI_SCK"
+		(at 312.42 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 104 67 182 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5aa394f-8c9b-5df9-a871-488024d6ffa8")
+	)
+	(label "~{EFUSE_FLT}"
+		(at 231.14 201.93 180)
+		(effects
+			(font
+				(size 1.145 1.145)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3503ea7-54f9-5d75-8f15-16bc1c136675")
+	)
+	(label "SPI_CS"
+		(at 312.42 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 104 67 182 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5c3943d-5b42-5bd8-9c93-f12f589aec22")
+	)
+	(label "ANALOG_CLAMP_2V5"
+		(at 200.66 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8ddc0d2-0177-5528-8ca9-9948b8de8583")
+	)
+	(label "PST_F1_PRESSURE"
+		(at 234.95 140.97 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(color 0 119 145 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc91242f-1822-504e-b537-cfea76351aff")
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 82.55 271.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "441e7256-efa1-4bb7-856c-763da8f19acf")
+		(property "Reference" "FID3"
+			(at 82.55 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 82.55 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 82.55 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 82.55 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "OIL-LINK"
+				(path "/2a2c0725-6964-4949-b765-4108c3c91e35"
+					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 31.75 271.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "75df339b-021a-4ca6-9dfd-eab7bc3bae00")
+		(property "Reference" "FID1"
+			(at 31.75 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 31.75 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 31.75 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 31.75 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "OIL-LINK"
+				(path "/2a2c0725-6964-4949-b765-4108c3c91e35"
+					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 57.15 271.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f150f315-8a99-4ae1-9e56-17c49961b8c2")
+		(property "Reference" "FID2"
+			(at 57.15 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 57.15 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 57.15 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 57.15 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "OIL-LINK"
+				(path "/2a2c0725-6964-4949-b765-4108c3c91e35"
+					(reference "FID2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 232.41 162.56)
+		(size 77.47 73.66)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 53 82 107 1)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "15b8240f-0ee8-5aa4-9dd5-bb7ccee4e125")
+		(property "Sheetname" "MCU and ADC inputs"
+			(at 236.22 168.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04-mcu-and-adc.kicad_sch"
+			(at 232.41 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" input
+			(at 232.41 229.87 180)
+			(uuid "c11f459f-546a-5fe2-bc44-68c221aecf9a")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "PST_F1_TEMP_NTC" input
+			(at 232.41 195.58 180)
+			(uuid "661a89de-1186-5c37-9c0c-187453a39dbe")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "PST_F1_PRESSURE" input
+			(at 232.41 187.96 180)
+			(uuid "ec7a8c26-e9ba-5b15-9a9c-afff74cd57b6")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "+5V_SENSOR" input
+			(at 232.41 181.61 180)
+			(uuid "8ba3fe6e-1cb7-55d2-bd26-b6c593784123")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT_PROT" input
+			(at 232.41 215.9 180)
+			(uuid "3a9f3506-2517-5641-805d-2c4fa3d7a81d")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_CLAMP_2V5" input
+			(at 232.41 208.28 180)
+			(uuid "d1407392-0bc1-55f9-9bbb-dd612924f8e1")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{EFUSE_FLT}" input
+			(at 232.41 201.93 180)
+			(uuid "832a2510-da5e-50c7-a123-5c6e86abda7a")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_CS" output
+			(at 309.88 181.61 0)
+			(uuid "0a168738-987e-54f7-ab51-48d8d3e8ba70")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_SCK" output
+			(at 309.88 187.96 0)
+			(uuid "5b98f371-29aa-5d4c-92a3-d71cd976afd8")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_MOSI" output
+			(at 309.88 195.58 0)
+			(uuid "b19e1ccb-c914-5881-a6be-3d18daff963d")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_DC" output
+			(at 309.88 201.93 0)
+			(uuid "b19ee97b-9182-596a-b5a5-c870ef2ea180")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_RESET" output
+			(at 309.88 208.28 0)
+			(uuid "66ee4213-36cb-5431-a5c4-30197aa083d4")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP_3V3_ENABLE" output
+			(at 309.88 215.9 0)
+			(uuid "7c7f4b22-6226-5065-a8e8-5e3e7897f9ce")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{DISP_FLT}" input
+			(at 309.88 222.25 0)
+			(uuid "e2dc388f-788a-52d2-974d-7526aa38c18b")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OIL-LINK"
+				(path "/2a2c0725-6964-4949-b765-4108c3c91e35"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 337.82 162.56)
+		(size 62.23 73.66)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 53 82 107 1)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7c3d1526-beb1-5905-8ea6-47f62985beb3")
+		(property "Sheetname" "SPI OLED display"
+			(at 341.63 168.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05-spi-oled.kicad_sch"
+			(at 337.82 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SPI_CS" input
+			(at 337.82 181.61 180)
+			(uuid "1dd9e472-73dd-57a3-b7f9-642a34df61f3")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_SCK" input
+			(at 337.82 187.96 180)
+			(uuid "b0a16a91-8918-5786-b5b7-9114e1b3d56c")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_MOSI" input
+			(at 337.82 195.58 180)
+			(uuid "4c3c1209-a042-5e86-9edb-b5c442850681")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_DC" input
+			(at 337.82 201.93 180)
+			(uuid "e11972b3-990c-52e0-b38c-40f3493171c0")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_RESET" input
+			(at 337.82 208.28 180)
+			(uuid "b98d019a-0c01-5451-9aa0-f64e7b87fb83")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_3V3_ENABLE" input
+			(at 337.82 215.9 180)
+			(uuid "2326a2c2-edf2-58bf-92ed-ad0c07db5a70")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{DISP_FLT}" output
+			(at 337.82 222.25 180)
+			(uuid "45cb2cb8-ce54-51df-a0e3-08ffaf3a1e06")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3V3" input
+			(at 337.82 229.87 180)
+			(uuid "2c964685-f7c2-53bb-af64-adb6557a0835")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OIL-LINK"
+				(path "/2a2c0725-6964-4949-b765-4108c3c91e35"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 80.01)
+		(size 83.82 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 53 82 107 1)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8c95620c-103a-56e4-bca4-fbafe44a32a8")
+		(property "Sheetname" "Bosch sensor and harness"
+			(at 120.65 85.852 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02-bosch-and-harness.kicad_sch"
+			(at 116.84 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 116.84 100.33 180)
+			(uuid "ea11267d-d8bf-55fc-802e-3d7ff5a49e7c")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "PST_F1_TEMP_NTC" bidirectional
+			(at 200.66 146.05 0)
+			(uuid "feca85d5-f71f-5ac9-bec5-a9b4b501d1b4")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V_SENSOR" output
+			(at 200.66 134.62 0)
+			(uuid "9aa66338-2e9e-5072-9a17-eee2c6654b31")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "ANALOG_CLAMP_2V5" output
+			(at 200.66 127 0)
+			(uuid "e1d7ba5e-fa51-56d7-9c6d-0d97d4a222e4")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_MON" output
+			(at 200.66 120.65 0)
+			(uuid "0a82d249-13c3-5b09-b1af-63adb5804041")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{EFUSE_FLT}" output
+			(at 200.66 152.4 0)
+			(uuid "5c6b3aa0-1968-5107-af6d-28a33a9cfee9")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "ECU_SWITCH_SIGNAL" passive
+			(at 200.66 106.68 0)
+			(uuid "2b536d15-0976-5ac8-afcc-f04f83d3e6d2")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "ECU_SWITCH_RETURN" passive
+			(at 200.66 113.03 0)
+			(uuid "3d049fc4-423a-5b8a-b87a-44ce38834298")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "PST_F1_PRESSURE" output
+			(at 200.66 140.97 0)
+			(uuid "337aff50-718f-5529-95e5-cce66b737ee0")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OIL-LINK"
+				(path "/2a2c0725-6964-4949-b765-4108c3c91e35"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 267.97 80.01)
+		(size 132.08 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 53 82 107 1)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c8eb3b9d-86c1-5a83-ad03-8543760a7157")
+		(property "Sheetname" "Pressure watchdog and ECU switch"
+			(at 271.78 85.852 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03-watchdog-and-ecu-switch.kicad_sch"
+			(at 267.97 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 267.97 100.33 180)
+			(uuid "caaa0b98-716b-5831-a98b-aada6dcebc9b")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "+5V_SENSOR" input
+			(at 267.97 134.62 180)
+			(uuid "c46993da-db7b-5108-b19c-8eb81077fa52")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_CLAMP_2V5" input
+			(at 267.97 127 180)
+			(uuid "8291d64e-245c-53be-af75-6d52680d056b")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_MON" input
+			(at 267.97 120.65 180)
+			(uuid "9d6f2f86-9692-5c34-9f74-cb7d4c86269f")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "PST_F1_PRESSURE" input
+			(at 267.97 140.97 180)
+			(uuid "4535a015-f4e5-5a02-8835-15437e89dc38")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "ECU_SWITCH_SIGNAL" passive
+			(at 267.97 106.68 180)
+			(uuid "7ef59ca1-9c1e-566e-8bc5-2e073bb992fc")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(pin "ECU_SWITCH_RETURN" passive
+			(at 267.97 113.03 180)
+			(uuid "5232123e-f5e5-51b1-9d39-87fd0816c9a2")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "OIL-LINK"
+				(path "/2a2c0725-6964-4949-b765-4108c3c91e35"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 80.01)
+		(size 76.2 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 53 82 107 1)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f7c48b2f-9a26-5e69-9f49-2f849ea5089e")
+		(property "Sheetname" "12 V input and regulators"
+			(at 22.86 85.852 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.286 2.286)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01-input-and-regulators.kicad_sch"
+			(at 19.05 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" output
+			(at 95.25 100.33 0)
+			(uuid "81103cba-2fc1-5901-8a3f-a6597875c0d9")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3V3" output
+			(at 95.25 138.43 0)
+			(uuid "88c7e9a3-0f76-53e1-9e4d-2a20f835e562")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBAT_PROT" output
+			(at 95.25 116.84 0)
+			(uuid "80c8da5e-8108-58bb-b156-656aac2c016b")
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OIL-LINK"
+				(path "/2a2c0725-6964-4949-b765-4108c3c91e35"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

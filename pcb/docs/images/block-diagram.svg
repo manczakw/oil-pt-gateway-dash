@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="664" viewBox="0 0 1280 664" role="img" aria-labelledby="title description">
+  <title id="title">OIL LINK power and signal paths</title>
+  <desc id="description">Both builds require 5 V analog power, 4.80–5.20 V at J2.3, more than 5.26 mA through R89 and both oil pressure checks above about 1.4 bar with the signal in range. RAW_OK must stay high and PRESS_B above 405 mV for about 20 ms. U6 and Q3 then emulate the OEM oil pressure switch on the original ECU circuit. A trip commands opening without the restart delay. FULL adds the separate 3.3 V supply, STM32 and OLED.</desc>
+  <defs>
+    <marker id="power" markerWidth="10" markerHeight="10" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 10 5 0 10Z" fill="#b65a12"/>
+    </marker>
+    <marker id="analog" markerWidth="10" markerHeight="10" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 10 5 0 10Z" fill="#08786c"/>
+    </marker>
+    <marker id="digital" markerWidth="10" markerHeight="10" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 10 5 0 10Z" fill="#365eb4"/>
+    </marker>
+    <style>
+      text { font-family: Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #142d3c }
+      .name { font-size: 22px; font-weight: bold }
+      .detail { font-size: 17px; fill: #395263 }
+      .wire { fill: none; stroke-width: 2.8 }
+      .supply { stroke: #b65a12; marker-end: url(#power) }
+      .sense { stroke: #08786c; marker-end: url(#analog) }
+      .data { stroke: #365eb4; marker-end: url(#digital) }
+      .label { font-size: 17px; font-weight: bold }
+      .condition { text-anchor: start; font-size: 17px; fill: #294858 }
+      .limit { text-anchor: end; font-size: 17px; font-weight: bold; fill: #086c62 }
+      .tag { font-size: 15px; font-weight: bold; letter-spacing: 1.5px }
+      .amber { fill: #954506 }
+      .teal { fill: #086c62 }
+      .blue { fill: #30559f }
+    </style>
+  </defs>
+  <rect width="1280" height="664" rx="14" fill="#f7f9fb"/>
+
+  <!-- The sensor current is measured upstream of U3, voltage downstream. -->
+  <g class="wire">
+    <path class="supply" d="M126 263V167"/>
+    <path class="supply" d="M126 355V452"/>
+    <path class="supply" d="M126 77V31H804V56"/>
+    <path class="supply" d="M226 121H266"/>
+    <path class="supply" d="M383 165V192"/>
+    <path class="supply" d="M383 276V313"/>
+    <path class="supply" d="M126 540V622H1023"/>
+    <path class="supply" d="M620 622V542"/>
+    <path class="supply" d="M838 622V542"/>
+    <path class="supply" d="M1164 562V542"/>
+  </g>
+  <circle cx="383" cy="296" r="5" fill="#b65a12"/>
+  <circle cx="620" cy="622" r="5" fill="#b65a12"/>
+  <circle cx="838" cy="622" r="5" fill="#b65a12"/>
+  <text class="label amber" x="379" y="58">5 V analog supply</text>
+  <text class="label amber" x="367" y="610">3.3 V digital supply</text>
+
+  <!-- The analog watchdog controls the contact. The MCU controls the display. -->
+  <g class="wire">
+    <path class="sense" d="M496 121H634"/>
+    <path class="sense" d="M388 296H708V276"/>
+    <path class="sense" d="M496 360H900V276"/>
+    <path class="sense" d="M970 166H1000"/>
+    <path stroke="#08786c" d="M1054 274V315M1204 274V315"/>
+    <path class="data" d="M383 405V497H521"/>
+    <path class="data" d="M715 497H779"/>
+    <path class="data" d="M973 497H1070"/>
+    <path class="data" d="M901 540V588H1023"/>
+  </g>
+  <text class="label teal" x="566" y="87">Current <tspan x="566" y="108">measurement</tspan></text>
+  <text class="label teal" x="563" y="282">Sensor voltage</text>
+  <text class="label teal" x="698" y="346">Oil pressure</text>
+  <text class="label blue" x="454" y="462">Pressure</text>
+  <text class="label blue" x="454" y="484">+ oil temp.</text>
+  <text class="label blue" x="1023" y="485">SPI</text>
+  <text class="label blue" x="962" y="576">Enable</text>
+
+  <g stroke-width="2">
+    <rect x="26" y="263" width="200" height="92" rx="9" fill="#fff" stroke="#718494"/>
+    <rect x="26" y="77" width="200" height="88" rx="9" fill="#fff3e5" stroke="#d28545"/>
+    <rect x="270" y="77" width="226" height="88" rx="9" fill="#fff3e5" stroke="#d28545"/>
+    <rect x="270" y="194" width="226" height="82" rx="9" fill="#fff3e5" stroke="#d28545"/>
+    <rect x="270" y="315" width="226" height="90" rx="9" fill="#fff" stroke="#718494"/>
+    <rect x="638" y="58" width="332" height="216" rx="9" fill="#e1f4ef" stroke="#218278"/>
+    <rect x="1004" y="58" width="250" height="216" rx="9" fill="#e1f4ef" stroke="#218278"/>
+    <rect x="1004" y="315" width="250" height="90" rx="9" fill="#fff" stroke="#718494"/>
+    <rect x="26" y="454" width="200" height="86" rx="9" fill="#fff3e5" stroke="#d28545"/>
+    <rect x="525" y="454" width="190" height="86" rx="9" fill="#e9efff" stroke="#5277bf"/>
+    <rect x="783" y="454" width="190" height="86" rx="9" fill="#e9efff" stroke="#5277bf"/>
+    <rect x="1074" y="454" width="180" height="86" rx="9" fill="#e9efff" stroke="#5277bf"/>
+    <rect x="1027" y="562" width="227" height="82" rx="9" fill="#fff3e5" stroke="#d28545"/>
+  </g>
+
+  <text class="name" x="126" y="303">J1 · Fused 12 V</text>
+  <text class="detail" x="126" y="330">TVS + series diode</text>
+  <text class="name amber" x="126" y="115">5 V LDO</text>
+  <text class="detail" x="126" y="142">U1 · TPS7B8350</text>
+  <text class="name amber" x="383" y="115">Current monitor</text>
+  <text class="detail" x="383" y="142">R89 shunt + U15</text>
+  <text class="name amber" x="383" y="229">Sensor eFuse</text>
+  <text class="detail" x="383" y="256">U3 · TPS26625</text>
+  <text class="name" x="383" y="354">Bosch PST-F 1</text>
+  <text class="detail" x="383" y="381">J2 · Oil sensor</text>
+
+  <text class="tag teal" x="1129" y="37">FALLBACK + FULL</text>
+  <text class="name teal" x="804" y="87">Analog watchdog</text>
+  <text class="condition" x="653" y="113">Analog rail</text>
+  <text class="limit" x="955" y="113">5 V present</text>
+  <text class="condition" x="653" y="135">J2.3 sensor supply</text>
+  <text class="limit" x="955" y="135">4.80–5.20 V</text>
+  <text class="condition" x="653" y="157">Current through R89</text>
+  <text class="limit" x="955" y="157">&gt; 5.26 mA</text>
+  <text class="condition" x="653" y="179">Oil pressure (A and B)</text>
+  <text class="limit" x="955" y="179">&gt; 1.4 bar</text>
+  <text class="condition" x="653" y="201">J2.2 at 5 V supply</text>
+  <text class="limit" x="955" y="201">1.058–4.695 V</text>
+  <path d="M653 212H955M1019 212H1239" stroke="#86bfb5" stroke-width="1.5"/>
+  <text class="detail" x="804" y="235">RAW_OK high and PRESS_B &gt; 405 mV</text>
+  <text class="label teal" x="804" y="258">Close after ≈20 ms with both valid</text>
+
+  <text class="name teal" x="1129" y="88">OEM oil pressure</text>
+  <text class="name teal" x="1129" y="114">switch emulator</text>
+  <text class="detail" x="1129" y="144">U6 · Optocoupler</text>
+  <text class="detail" x="1129" y="168">Q3 · MOSFET</text>
+  <text class="label teal" x="1129" y="198">Open on any trip</text>
+  <text class="detail" x="1054" y="236">J2.4</text>
+  <text class="detail" x="1204" y="236">J2.1</text>
+  <text class="label teal" x="1054" y="258">Signal</text>
+  <text class="label teal" x="1204" y="258">Return</text>
+  <text class="name" x="1129" y="354">Original ECU circuit</text>
+  <text class="detail" x="1129" y="381">Factory pressure switch plug</text>
+
+  <text class="tag blue" x="1164" y="435">FULL ONLY</text>
+  <text class="name amber" x="126" y="491">3.3 V buck</text>
+  <text class="detail" x="126" y="518">F2 (PTC) + U16</text>
+  <text class="name blue" x="620" y="491">ADC inputs</text>
+  <text class="detail" x="620" y="518">RC filters + U8 switch</text>
+  <text class="name blue" x="878" y="491">STM32G031</text>
+  <text class="detail" x="878" y="518">U4 · Display control</text>
+  <text class="name blue" x="1164" y="491">OLED display</text>
+  <text class="detail" x="1164" y="518">J3 · 128 × 64</text>
+  <text class="name amber" x="1141" y="597">OLED power switch</text>
+  <text class="detail" x="1141" y="624">U10 · TPS22950C-Q1</text>
+</svg>

@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "GatewaySchematic")(type "KiCad")(uri "${KIPRJMOD}/libraries/GatewaySchematic.kicad_sym")(options "")(descr "Gateway project symbols"))
+  (lib (name "Watchdog18")(type "KiCad")(uri "${KIPRJMOD}/libraries/Watchdog18.kicad_sym")(options "")(descr "SCHEM-18 protection and supervisors"))
+  (lib (name "Gateway18")(type "KiCad")(uri "${KIPRJMOD}/libraries/Gateway18.kicad_sym")(options "")(descr "SCHEM-18 passives and MCU"))
+)

@@ -1,0 +1,34 @@
+# KiCad local history, editor state and library caches
+.history/
+*.kicad_prl
+*.lck
+fp-info-cache
+.preset-import/
+
+# KiCad recovery files and automatic backups
+*-backups/
+_autosave-*
+\#auto_saved_files#
+*.kicad_*-bak
+*.sch-bak
+*.brd-bak
+*.pro-bak
+*-save.pro
+*-save.kicad_pcb
+*.bak
+*.bck
+*.tmp
+*~
+
+# Generate drawings and manufacturing packages locally.
+*.pdf
+*.zip
+
+# Keep Git recovery copies local
+*.bundle
+
+# Local Python caches and temporary spreadsheet locks
+__pycache__/
+*.py[cod]
+~$*.xls*
+.~lock.*#

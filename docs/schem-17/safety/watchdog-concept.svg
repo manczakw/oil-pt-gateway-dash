@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name detail">
+  <title id="name">Archived oil pressure options, both rejected</title>
+  <desc id="detail">The rejected vehicle option leaves the factory circuit intact. In the bench option the same pressure pin feeds two wires. The current, supply and pressure comparators all control the first transistor. An independent threshold on the second pressure wire and a delay control the other transistor. Both are required to light the isolated output.</desc>
+  <defs>
+    <marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L6 3L0 6Z" fill="#334e63"/>
+    </marker>
+    <style>
+      text{font-family:"DejaVu Sans",sans-serif;font-size:16px;fill:#182f42}
+      .label{font-size:14px;font-weight:bold;letter-spacing:1.6px}
+      .head{font-size:23px;font-weight:bold}
+      .part{font-size:17px;font-weight:bold}
+      .sub{font-size:14px;fill:#426074}
+      .path{stroke:#334e63;fill:none;stroke-width:2;stroke-linejoin:round;marker-end:url(#tip)}
+      .box{fill:#fff;stroke:#a8bac7;stroke-width:1.5}
+      .logic{fill:#e2eefc;stroke:#79a6d2;stroke-width:1.5}
+      .good{fill:#dbf3ec;stroke:#66ad98;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1200" height="700" fill="#fff"/>
+  <rect x="14" y="12" width="1172" height="168" rx="14" fill="#f1faf6"/>
+  <text x="38" y="42" class="label" style="fill:#17614d">01   REJECTED  /  ARCHIVE</text>
+  <text x="38" y="80" class="head">Two separate</text>
+  <text x="38" y="109" class="head">devices</text>
+  <text x="38" y="144" class="sub">Excluded by the installation</text>
+  <g class="good">
+    <rect x="339" y="32" width="290" height="51" rx="7"/>
+    <rect x="801" y="32" width="347" height="51" rx="7"/>
+  </g>
+  <rect x="339" y="103" width="290" height="51" rx="7" class="box"/>
+  <rect x="801" y="103" width="347" height="51" rx="7" class="box"/>
+  <g text-anchor="middle">
+    <text x="484" y="64" class="part">Original Audi switch</text>
+    <text x="974" y="64" class="part">Factory warning system</text>
+    <text x="484" y="135">Bosch pressure + temperature</text>
+    <text x="974" y="135">Gateway → OLED display</text>
+    <text x="715" y="49" class="sub">Factory wiring</text>
+    <text x="715" y="120" class="sub">Sensor cable</text>
+  </g>
+  <path class="path" d="M629 58H801"/>
+  <path class="path" d="M629 129H801"/>
+
+  <rect x="14" y="193" width="1172" height="493" rx="14" fill="#f4f7fb"/>
+  <text x="38" y="227" class="label" style="fill:#285787">02   REJECTED  /  EXTRA WIRES</text>
+  <text x="38" y="261" class="head">Two checks on one sensor</text>
+  <text x="1148" y="259" text-anchor="end" class="sub">5 V analog supply   •   No MCU input   •   Functional diagram</text>
+  <rect x="38" y="290" width="227" height="60" rx="7" class="box"/>
+  <rect x="38" y="369" width="227" height="60" rx="7" class="box"/>
+  <rect x="38" y="456" width="227" height="122" rx="7" class="box"/>
+  <g text-anchor="middle">
+    <text x="151" y="315" class="part">Bosch pin 3</text>
+    <text x="151" y="336" class="sub">Remote supply sense</text>
+    <text x="151" y="394" class="part">Sensor feed</text>
+    <text x="151" y="415" class="sub">Shunt + current amplifier</text>
+    <text x="151" y="490" class="part">Bosch pin 2</text>
+    <text x="151" y="515" class="sub">Pressure wires split</text>
+    <text x="151" y="535" class="sub">at the sensor end</text>
+  </g>
+  <path d="M265 320H345" class="path"/>
+  <path d="M265 399H345" class="path"/>
+  <path d="M265 478H345" class="path"/>
+  <path d="M265 557H345" class="path"/>
+  <text x="305" y="468" text-anchor="middle" class="sub">A</text>
+  <text x="305" y="547" text-anchor="middle" class="sub">B</text>
+  <g class="logic">
+    <rect x="345" y="290" width="257" height="60" rx="7"/>
+    <rect x="345" y="369" width="257" height="60" rx="7"/>
+    <rect x="345" y="448" width="257" height="60" rx="7"/>
+    <rect x="345" y="527" width="257" height="60" rx="7"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="473" y="315" class="part">TI TPS3702</text>
+    <text x="473" y="336" class="sub">Supply too low or high?</text>
+    <text x="473" y="394" class="part">U5D</text>
+    <text x="473" y="415" class="sub">Sensor current too low?</text>
+    <text x="473" y="473" class="part">U5A + U5B</text>
+    <text x="473" y="494" class="sub">Pressure too low or high?</text>
+    <text x="473" y="552" class="part">U5C</text>
+    <text x="473" y="573" class="sub">Separate low threshold</text>
+  </g>
+  <g fill="none" stroke="#334e63" stroke-width="2">
+    <path d="M602 320H646V557H602 M602 399H646 M602 478H646"/>
+  </g>
+  <g fill="#334e63"><circle cx="646" cy="399" r="4"/><circle cx="646" cy="478" r="4"/><circle cx="646" cy="349" r="4"/><circle cx="646" cy="515" r="4"/></g>
+  <path d="M646 349H714" class="path"/>
+  <path d="M646 515H714" class="path"/>
+  <path d="M305 557V609H828V569" class="path"/>
+  <circle cx="305" cy="557" r="4" fill="#334e63"/>
+  <text x="658" y="309" class="sub">Fault signals pull low</text>
+  <text x="621" y="602" class="sub">B via its divider</text>
+  <rect x="714" y="324" width="228" height="64" rx="7" class="box"/>
+  <rect x="714" y="475" width="228" height="94" rx="7" class="box"/>
+  <g text-anchor="middle">
+    <text x="828" y="350" class="part">Q4</text>
+    <text x="828" y="372" class="sub">Direct inhibit</text>
+    <text x="828" y="502" class="part">NCV308 → Q1</text>
+    <text x="828" y="526" class="sub">Checks B independently</text>
+    <text x="828" y="548" class="sub">Waits about 20 ms</text>
+  </g>
+  <path d="M942 356H975V409H1001" class="path"/>
+  <path d="M942 521H975V467H1001" class="path"/>
+  <rect x="1001" y="371" width="153" height="138" rx="7" class="box"/>
+  <g text-anchor="middle">
+    <text x="1077" y="403" class="part">U6 LED</text>
+    <text x="1077" y="428" class="sub">Both gates</text>
+    <text x="1077" y="448" class="sub">required</text>
+    <text x="1077" y="484" class="sub">Isolated output</text>
+  </g>
+  <rect x="38" y="631" width="1116" height="37" rx="6" fill="#ffead5"/>
+  <text x="55" y="655" style="font-size:15px;fill:#79370a">A stuck sensor or a fault at the shared splice can fool both checks. Keep this output off the factory wiring.</text>
+</svg>

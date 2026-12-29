@@ -1,0 +1,261 @@
+{
+  "format": "gateway-components-v1",
+  "official_kicad_tag": "10.0.8",
+  "symbol_count": 13,
+  "footprint_count": 11,
+  "custom_footprints": 5,
+  "parts": [
+    {
+      "mpn": "NCV4274CDT50RKG",
+      "manufacturer": "onsemi",
+      "reference": "U",
+      "lcsc": "C603928",
+      "datasheet": "https://www.onsemi.com/pdf/datasheet/ncv4274c-d.pdf",
+      "footprint": "TO-252-2",
+      "kind": "ldo",
+      "voltage": "5 V",
+      "description": "400 mA automotive fixed 5 V LDO, DPAK; ground tab mapped to pad 2",
+      "pin_map": {
+        "1": "IN",
+        "3": "OUT",
+        "2": "GND"
+      }
+    },
+    {
+      "mpn": "NCV4274CDT33RKG",
+      "manufacturer": "onsemi",
+      "reference": "U",
+      "lcsc": "C603927",
+      "datasheet": "https://www.onsemi.com/pdf/datasheet/ncv4274c-d.pdf",
+      "footprint": "TO-252-2",
+      "kind": "ldo",
+      "voltage": "3.3 V",
+      "description": "400 mA automotive fixed 3.3 V LDO, DPAK; ground tab mapped to pad 2",
+      "pin_map": {
+        "1": "IN",
+        "3": "OUT",
+        "2": "GND"
+      }
+    },
+    {
+      "mpn": "TLE42502GHTSA1",
+      "orderable": "TLE42502GHTSA1",
+      "manufacturer": "Infineon",
+      "reference": "U",
+      "lcsc": "C976300",
+      "datasheet": "https://www.infineon.com/assets/row/public/documents/10/49/infineon-tle4250-2g-datasheet-en.pdf",
+      "footprint": "Infineon_SCT595-5_TLE4250-2G",
+      "kind": "tracker",
+      "description": "50 mA automotive voltage tracker, PG-SCT595-5; pins 2 and 5 are GND",
+      "pin_map": {
+        "3": "IN",
+        "1": "ADJ/EN",
+        "4": "OUT",
+        "2": "GND",
+        "5": "GND"
+      },
+      "device_type": "TLE4250-2G"
+    },
+    {
+      "mpn": "TLV7031QDCKRQ1",
+      "manufacturer": "Texas Instruments",
+      "reference": "U",
+      "lcsc": "C3658630",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tlv7031-q1.pdf",
+      "footprint": "SOT-353_SC-70-5",
+      "source": "Comparator:MCP6561-OT",
+      "description": "Automotive push-pull comparator, DCK SC70-5; exact DCK footprint binding",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Comparator.kicad_symdir/MCP6561-OT.kicad_sym",
+      "pin_map": {
+        "2": "V-",
+        "5": "V+",
+        "1": "",
+        "3": "+",
+        "4": "-"
+      }
+    },
+    {
+      "mpn": "505567-0271",
+      "manufacturer": "Molex",
+      "reference": "J",
+      "lcsc": "C5197296",
+      "datasheet": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/505/505567/5055670471_sd.pdf",
+      "footprint": "Molex_Micro-Lock-Plus_505567-0271_1x02_P1.25mm_Horizontal",
+      "source": "Connector_Generic:Conn_01x02",
+      "description": "Micro-Lock Plus 1.25 mm, 2 circuits, right-angle SMT, black; isolated retention pads",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Connector_Generic.kicad_symdir/Conn_01x02.kicad_sym",
+      "pin_map": {
+        "1": "Pin_1",
+        "2": "Pin_2"
+      }
+    },
+    {
+      "mpn": "505567-0671",
+      "manufacturer": "Molex",
+      "reference": "J",
+      "lcsc": "C585388",
+      "datasheet": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/505/505567/5055670471_sd.pdf",
+      "footprint": "Molex_Micro-Lock-Plus_505567-0671_1x06_P1.25mm_Horizontal",
+      "source": "Connector_Generic:Conn_01x06",
+      "description": "Micro-Lock Plus 1.25 mm, 6 circuits, right-angle SMT, black; isolated retention pads",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Connector_Generic.kicad_symdir/Conn_01x06.kicad_sym",
+      "pin_map": {
+        "1": "Pin_1",
+        "2": "Pin_2",
+        "3": "Pin_3",
+        "4": "Pin_4",
+        "5": "Pin_5",
+        "6": "Pin_6"
+      }
+    },
+    {
+      "mpn": "VOMA617A-3X001T",
+      "manufacturer": "Vishay",
+      "reference": "U",
+      "lcsc": "C194679",
+      "datasheet": "https://www.vishay.com/docs/84433/voma617a.pdf",
+      "footprint": "Vishay_VOMA617A_SOP4",
+      "source": "Isolator:Optocoupler_DC_PhotoNPN_AKEC",
+      "description": "Automotive phototransistor optocoupler, CTR bin 3, SOP-4; 1 A, 2 K, 3 E, 4 C",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Isolator.kicad_symdir/Optocoupler_DC_PhotoNPN_AKEC.kicad_sym",
+      "pin_map": {
+        "1": "",
+        "2": "",
+        "3": "",
+        "4": ""
+      }
+    },
+    {
+      "mpn": "SM8S24CA",
+      "manufacturer": "Liown",
+      "reference": "D",
+      "lcsc": "C2990549",
+      "datasheet": "https://www.liownsemi.com/upload/file/contents/2025/05/68244d88655e6.pdf",
+      "footprint": "Liown_SM8S_DO-218AB",
+      "source": "Device:D_TVS",
+      "description": "24 V bidirectional TVS, DO-218AB; derived land pattern, assembly review required",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Device.kicad_symdir/D_TVS.kicad_sym",
+      "pin_map": {
+        "1": "A1",
+        "2": "A2"
+      }
+    },
+    {
+      "mpn": "STPS1H100AY",
+      "manufacturer": "STMicroelectronics",
+      "reference": "D",
+      "lcsc": "C181833",
+      "datasheet": "https://www.st.com/resource/en/datasheet/stps1h100-y.pdf",
+      "footprint": "D_SMA",
+      "source": "Device:D_Schottky",
+      "description": "Automotive 100 V 1 A Schottky rectifier, SMA (DO-214AC); 1 cathode, 2 anode",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Device.kicad_symdir/D_Schottky.kicad_sym",
+      "pin_map": {
+        "1": "K",
+        "2": "A"
+      }
+    },
+    {
+      "mpn": "STM32G031G8U3",
+      "manufacturer": "STMicroelectronics",
+      "reference": "U",
+      "lcsc": "C5270181",
+      "datasheet": "https://www.st.com/resource/en/datasheet/stm32g031g8.pdf",
+      "footprint": "QFN-28_4x4mm_P0.5mm",
+      "source": "MCU_ST_STM32G0:STM32G031G_4-6-8_Ux",
+      "description": "STM32G031G8U3, 64 KB Flash, 8 KB RAM, UFQFPN28, -40 to +125 C; exact orderable part",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/MCU_ST_STM32G0.kicad_symdir/STM32G031G_4-6-8_Ux.kicad_sym",
+      "pin_map": {
+        "1": "PC14",
+        "2": "PC15",
+        "3": "VDD",
+        "4": "VSS",
+        "5": "PF2",
+        "6": "PA0",
+        "7": "PA1",
+        "8": "PA2",
+        "9": "PA3",
+        "10": "PA4",
+        "11": "PA5",
+        "12": "PA6",
+        "13": "PA7",
+        "14": "PB0",
+        "15": "PB1",
+        "16": "PA8",
+        "17": "PC6",
+        "18": "PA9/PA11",
+        "19": "PA10/PA12",
+        "20": "PA13",
+        "21": "PA14",
+        "22": "PA15",
+        "23": "PB3",
+        "24": "PB4",
+        "25": "PB5",
+        "26": "PB6",
+        "27": "PB7",
+        "28": "PB8"
+      }
+    },
+    {
+      "mpn": "BAT54S-QR",
+      "manufacturer": "Nexperia",
+      "reference": "D",
+      "lcsc": "C7507573",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/BAT54S-Q.pdf",
+      "footprint": "SOT-23",
+      "source": "Diode:BAT54S",
+      "description": "Automotive dual series Schottky diode, SOT-23; 1 A1, 2 K2, 3 K1/A2",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Diode.kicad_symdir/BAT54S.kicad_sym",
+      "pin_map": {
+        "1": "A1",
+        "2": "K2",
+        "3": "K1/A2"
+      }
+    },
+    {
+      "mpn": "TL431AQDBZRQ1",
+      "manufacturer": "Texas Instruments",
+      "reference": "U",
+      "lcsc": "C97741",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tl431-q1.pdf",
+      "footprint": "SOT-23",
+      "source": "Reference_Voltage:TL431DBZ",
+      "description": "Automotive 1% adjustable shunt regulator, DBZ SOT-23; 1 K, 2 REF, 3 A",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Reference_Voltage.kicad_symdir/TL431DBZ.kicad_sym",
+      "pin_map": {
+        "1": "K",
+        "2": "REF",
+        "3": "A"
+      }
+    },
+    {
+      "mpn": "SMBJ24A-Q",
+      "manufacturer": "Bourns",
+      "reference": "D",
+      "lcsc": "C3715014",
+      "datasheet": "https://www.bourns.com/docs/product-datasheets/smbj-q.pdf",
+      "footprint": "D_SMB",
+      "source": "Device:D_Zener",
+      "description": "Automotive 24 V unidirectional TVS, SMB (DO-214AA); 1 K, 2 A",
+      "source_symbol_url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Device.kicad_symdir/D_Zener.kicad_sym",
+      "pin_map": {
+        "1": "K",
+        "2": "A"
+      }
+    }
+  ],
+  "sources": [
+    "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/505/505567/5055670471_sd.pdf",
+    "https://www.onsemi.com/pdf/datasheet/ncv4274c-d.pdf",
+    "https://www.infineon.com/assets/row/public/documents/10/49/infineon-tle4250-2g-datasheet-en.pdf",
+    "https://www.vishay.com/docs/84433/voma617a.pdf",
+    "https://www.liownsemi.com/upload/file/contents/2025/05/68244d88655e6.pdf",
+    "https://www.ti.com/lit/ds/symlink/tlv7031-q1.pdf",
+    "https://www.st.com/resource/en/datasheet/stps1h100-y.pdf",
+    "https://www.st.com/resource/en/datasheet/stm32g031g8.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BAT54S-Q.pdf",
+    "https://www.ti.com/lit/ds/symlink/tl431-q1.pdf",
+    "https://www.bourns.com/docs/product-datasheets/smbj-q.pdf"
+  ],
+  "notes": "Every selected core/proposed protection MPN has a dedicated standalone symbol. Bosch and Raystar excluded by request. Passives and other hardware without selected MPNs are not invented. Existing schematic/PCB unchanged."
+}

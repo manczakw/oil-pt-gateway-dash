@@ -1,0 +1,107 @@
+{
+  "documents": [
+    {
+      "document": "ncv4274c.pdf",
+      "download_url": "https://www.onsemi.com/pdf/datasheet/ncv4274c-d.pdf",
+      "inspected_revision": "onsemi NCV4274C, Rev. 5, June 2024",
+      "used_for": "Pin assignments and DPAK package",
+      "sha256": "5368e7a6b602275054b22911f3a50a60c34602249926e77b358d179257d6e2b9",
+      "redistributed": false
+    },
+    {
+      "document": "tle4250-2g.pdf",
+      "download_url": "https://www.infineon.com/assets/row/public/documents/10/49/infineon-tle4250-2g-datasheet-en.pdf",
+      "inspected_revision": "Infineon Rev. 1.11, 2025-02-12",
+      "used_for": "Pin table and Fig. 4 reflow pattern, p16",
+      "sha256": "de827fb1318b54034be56b4747f5c1e837558a93bba4718361997aebb6c097a0",
+      "redistributed": false
+    },
+    {
+      "document": "tlv7031-q1.pdf",
+      "download_url": "https://www.ti.com/lit/ds/symlink/tlv7031-q1.pdf",
+      "inspected_revision": "TI SNOSDA5D, revised February 2023",
+      "used_for": "DCK pin assignments and package designation",
+      "sha256": "28f4ea36bb9f32b444b7713d2cf605868dae6b726c5b681abfdcedf12df0d6cf",
+      "redistributed": false
+    },
+    {
+      "document": "voma617a.pdf",
+      "download_url": "https://www.vishay.com/docs/84433/voma617a.pdf",
+      "inspected_revision": "Vishay document 84433, Rev. 1.3, 07-Jan-2025",
+      "used_for": "Pin diagram and Fig. 18 recommended footprint, p7",
+      "sha256": "f8d5395e3606dac3b914514b46bceeb7a8a3fbcc001e7795c5c8eddde6143e71",
+      "redistributed": false
+    },
+    {
+      "document": "liown-sm8s.pdf",
+      "download_url": "https://www.liownsemi.com/upload/file/contents/2025/05/68244d88655e6.pdf",
+      "inspected_revision": "Liown SM8S series, V7",
+      "used_for": "DO-218AB outline limits, p3; no PCB land pattern",
+      "sha256": "ad24e9b6e4f2e96344d02176395454122732ed79a69cfddb375231879ee1b80c",
+      "redistributed": false
+    },
+    {
+      "document": "vishay-sm8s.pdf",
+      "download_url": "https://www.vishay.com/docs/88387/sm8s.pdf",
+      "inspected_revision": "Vishay document 88387",
+      "used_for": "DO-218AB mounting geometry cross-check only, p5",
+      "sha256": "27d8a830729273bb72e2d56f0fd9a8f879bb85afed529c7035f829e2fd1e8ce9",
+      "redistributed": false
+    },
+    {
+      "document": "molex-505567-mirror.pdf",
+      "download_url": "https://www.allelcoelec.com/datasheets.21/5055671073.pdf",
+      "inspected_revision": "Molex manufacturer drawing 5055670000-SD, Rev. D",
+      "used_for": "Sheets 1-2; official current Rev. D2 text also checked at manufacturer URL",
+      "sha256": "5200a7a2bb84ceabc8120fc737569f91f144c0accdc892a163e3536e1f2bdffc",
+      "redistributed": false,
+      "official_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/505/505567/5055670471_sd.pdf",
+      "revision_note": "Rev. D manufacturer drawing downloaded from distributor mirror after direct manufacturer download timed out; official Rev. D2, 2026-05-06 web text verified matching layout dimensions."
+    },
+    {
+      "document": "stps1h100-y.pdf",
+      "download_url": "https://www.st.com/resource/en/datasheet/stps1h100-y.pdf",
+      "inspected_revision": "ST DS6946 Rev 2, April 2018",
+      "used_for": "SMA package selection, anode/cathode identification and order code",
+      "inspection_method": "Official PDF viewed via web; no local PDF copy",
+      "redistributed": false
+    },
+    {
+      "document": "stm32g031g8.pdf",
+      "download_url": "https://www.st.com/resource/en/datasheet/stm32g031g8.pdf",
+      "inspected_revision": "ST DS12992 Rev 4, June 2025",
+      "used_for": "UFQFPN28 package and pin map; source family flattened",
+      "redistributed": false,
+      "inspection_method": "Official PDF viewed via web; no local PDF copy"
+    },
+    {
+      "document": "BAT54S-Q.pdf",
+      "download_url": "https://assets.nexperia.com/documents/data-sheet/BAT54S-Q.pdf",
+      "inspected_revision": "Nexperia, 8 February 2022",
+      "used_for": "SOT23 and A1/K2/K1-A2 pin table",
+      "redistributed": false,
+      "inspection_method": "Official PDF viewed via web; no local PDF copy"
+    },
+    {
+      "document": "tl431-q1.pdf",
+      "download_url": "https://www.ti.com/lit/ds/symlink/tl431-q1.pdf",
+      "inspected_revision": "TI SGLS302G, revised May 2020",
+      "used_for": "DBZ 3-pin K/REF/A table, p3",
+      "redistributed": false,
+      "sha256": "e1937a2597007ea83ab73d06cc7537f828e381a7553651f3981e86f163436b15"
+    },
+    {
+      "document": "smbj-q.pdf",
+      "download_url": "https://www.bourns.com/docs/product-datasheets/smbj-q.pdf",
+      "inspected_revision": "Bourns SMBJ-Q manufacturer PDF accessed 2026-11-08",
+      "used_for": "SMBJ24A-Q unidirectional variant, SMB package, polarity",
+      "redistributed": false,
+      "inspection_method": "Official PDF viewed via web; no local PDF copy"
+    }
+  ],
+  "kicad": {
+    "tag": "10.0.8",
+    "symbols_commit": "45efbd93be87e365a21d743daf9b8a07e6414df6",
+    "footprints_commit": "a337146e090931ad1176e20ed0b7100990fac5fa"
+  }
+}

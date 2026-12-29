@@ -1,0 +1,12 @@
+Reference,X_nm,Y_nm,Degrees,Layer,Footprint
+FID1,60725500,94875500,0.0,0,Fiducial:Fiducial_1mm_Mask2mm
+FID2,110725500,54875500,0.0,0,Fiducial:Fiducial_1mm_Mask2mm
+FID3,112725500,92875500,0.0,0,Fiducial:Fiducial_1mm_Mask2mm
+H1,53000000,52000000,-90.0,0,MountingHole:MountingHole_2.7mm_M2.5_Pad
+H2,114800000,52000000,90.0,0,MountingHole:MountingHole_2.7mm_M2.5_Pad
+H3,114800000,97000000,90.0,0,MountingHole:MountingHole_2.7mm_M2.5_Pad
+H4,53000000,97000000,-90.0,0,MountingHole:MountingHole_2.7mm_M2.5_Pad
+J1,50500000,61000000,-90.0,0,GatewaySchematic:Molex_Micro-Fit_3.0_43045-0209_2x01_P3.00mm_Horizontal
+J2,50500000,76250000,-90.0,0,GatewaySchematic:Molex_Micro-Fit_3.0_43045-0609_2x03_P3.00mm_Horizontal
+J3,114550000,76000000,-90.0,0,GatewaySchematic:Molex_Micro-Lock-Plus_505567-0771_1x07_P1.25mm_Horizontal
+J4,103690000,62237500,-90.0,0,GatewaySchematic:PinHeader_1x05_P2.54mm_Vertical_Drill1.1mm

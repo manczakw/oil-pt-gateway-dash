@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="396" viewBox="0 0 1140 396" role="img" aria-labelledby="title description">
+  <title id="title">OIL LINK dashboard firmware loop</title>
+  <desc id="description">Every 20 ms the MCU reads pressure, sensor supply, NTC voltage, protected input and internal reference four times. It normalizes pressure against the measured supply and uses the Bosch NTC curve for temperature. Displayed values normally use smoothed averages. Minimum pressure, maximum temperature and invalid inputs drive LOW, HOT and ERR. The OLED updates at 10 Hz or on urgent changes. The MCU publishes diagnostics and feeds its watchdog after a complete scan.</desc>
+  <rect width="1140" height="396" rx="14" fill="#f6f8fb"/>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 7 3.5 0 7Z" fill="#47586d"/>
+    </marker>
+  </defs>
+
+  <!-- Both converted values feed both the readout and the warning logic. -->
+  <g fill="none" stroke="#47586d" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M252 172 H276 V90 H297"/>
+    <path d="M276 172 V254 H297"/>
+    <path d="M577 172 H592 V90 H613"/>
+    <path d="M577 172 H592 V254 H613"/>
+    <path d="M858 90 H882 V172 H903"/>
+    <path d="M1011 274 V373 H138 V299"/>
+  </g>
+  <path d="M540 90 H562 V254 H540 M562 172 H577 M858 254 H882 V172" fill="none" stroke="#47586d" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#47586d">
+    <circle cx="276" cy="172" r="4"/>
+    <circle cx="562" cy="172" r="4"/>
+    <circle cx="592" cy="172" r="4"/>
+    <circle cx="882" cy="172" r="4"/>
+  </g>
+
+  <g stroke-width="2">
+    <rect x="24" y="48" width="228" height="248" rx="10" fill="#fff" stroke="#71839a"/>
+    <g fill="#e2f5f2" stroke="#248278">
+      <rect x="300" y="22" width="240" height="136" rx="10"/>
+      <rect x="300" y="186" width="240" height="136" rx="10"/>
+    </g>
+    <rect x="616" y="22" width="242" height="136" rx="10" fill="#fff" stroke="#71839a"/>
+    <rect x="616" y="186" width="242" height="136" rx="10" fill="#fff0db" stroke="#cb7622"/>
+    <rect x="906" y="70" width="210" height="204" rx="10" fill="#efebff" stroke="#7862b4"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#24354a" font-size="18">
+    <g font-weight="bold" font-size="22">
+      <text x="138" y="81">ADC scan</text>
+      <text x="420" y="55" fill="#10675f">Oil pressure</text>
+      <text x="420" y="219" fill="#10675f">Oil temperature</text>
+      <text x="737" y="55">Live readings</text>
+      <text x="737" y="219" fill="#934609">Warning checks</text>
+      <text x="1011" y="104" fill="#513b8c">SPI OLED</text>
+    </g>
+
+    <text x="138" y="109">4 rounds per scan</text>
+    <path d="M43 125 H233" stroke="#c1ccda"/>
+    <g text-anchor="start">
+      <g font-weight="bold" fill="#47586d">
+        <text x="43" y="153">IN0</text>
+        <text x="43" y="183">IN6</text>
+        <text x="43" y="213">IN2</text>
+        <text x="43" y="243">IN11</text>
+        <text x="43" y="273">IN13</text>
+      </g>
+      <text x="97" y="153">Pressure</text>
+      <text x="97" y="183">Sensor supply</text>
+      <text x="97" y="213">NTC voltage</text>
+      <text x="97" y="243">Protected input</text>
+      <text x="97" y="273">Internal ref.</text>
+    </g>
+
+    <text x="420" y="85">Pair IN0 with IN6</text>
+    <text x="420" y="110">Normalize to 5 V</text>
+    <text x="420" y="135">0.5–4.5 V → 0–10 bar</text>
+    <text x="420" y="249">2.5 V bias · 4.7 kΩ</text>
+    <text x="420" y="274">Find NTC resistance</text>
+    <text x="420" y="299">Bosch curve → °C</text>
+
+    <text x="737" y="85">Average 4 valid values</text>
+    <text x="737" y="110">Smooth the digits</text>
+    <text x="737" y="135">Skip filtering if urgent</text>
+    <g text-anchor="start">
+      <g font-weight="bold" fill="#934609">
+        <text x="631" y="249">LOW</text>
+        <text x="631" y="274">HOT</text>
+        <text x="631" y="299">ERR</text>
+      </g>
+      <text x="689" y="249">Min. ≤ 1.80 bar</text>
+      <text x="689" y="274">Max. ≥ 115 °C</text>
+      <text x="689" y="299">Invalid reading</text>
+    </g>
+
+    <text x="1011" y="134">10 Hz refresh</text>
+    <text x="1011" y="159">Immediate alerts</text>
+    <path d="M926 176 H1096" stroke="#bdb4e3"/>
+    <text x="1011" y="203" font-weight="bold" fill="#513b8c">2 Hz full flash</text>
+    <text x="1011" y="229">240 ms inverted</text>
+    <text x="1011" y="253">260 ms normal</text>
+    <text x="574" y="357" font-weight="bold">Update live diagnostics · Feed the MCU watchdog · Repeat every 20 ms</text>
+  </g>
+</svg>

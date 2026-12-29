@@ -1,0 +1,42 @@
+Alternative (choose one only),Item,Fit change per PCB,LCSC code,MPN,Package,Listed immediate stock,Minimum,Multiple,Current buy for two,Proposed buy for two,USD per piece,Two-board order change USD,Source
+Split 5 V buck before U2,60 V synchronous converter,1,C2862581,LMR36006FSCQRNXTQ1,VQFN-12(2x3),84,1,1,0,2,3.7492,7.4984,https://www.lcsc.com/product-detail/C2862581.html
+Split 5 V buck before U2,4.7 uF 100 V X7R input bank,2,C2997285,GRM31CZ72A475KE11L,1206,15625,1,1,0,4,0.4734,1.8936,https://www.lcsc.com/product-detail/C2997285.html
+Split 5 V buck before U2,220 nF 100 V X7R per VIN pair,2,C307542,CL21B224KCFSFNE,0805,17780,10,10,0,10,0.0623,0.6230,https://www.lcsc.com/product-detail/C307542.html
+Split 5 V buck before U2,22 uF 25 V X7R local output,2,C424136,GRM32ER71E226ME15L,1210,559,1,1,0,4,0.5343,2.1372,https://www.lcsc.com/product-detail/C424136.html
+Split 5 V buck before U2,1 uF 50 V X7R VCC,1,C28323,CL21B105KBFNNNE,0805,435350,10,10,10,10,0.0175,0.0000,https://www.lcsc.com/product-detail/C28323.html
+Split 5 V buck before U2,100 nF 50 V X7R bootstrap,1,C307331,CL05B104KB54PNC,0402,5712300,100,100,100,100,0.0086,0.0000,https://www.lcsc.com/product-detail/C307331.html
+Split 5 V buck before U2,100k 0.1% top feedback,1,C852472,RT0402BRD07100KL,0402,817750,50,50,0,50,0.02,1.0000,https://www.lcsc.com/product-detail/C852472.html
+Split 5 V buck before U2,20 pF C0G feed-forward,1,C710648,GCM1555C1H200GA16D,0402,7480,20,20,0,20,0.03,0.6000,https://www.lcsc.com/product-detail/C710648.html
+Split 5 V buck before U2,10 uH shielded inductor,1,C189929,SRP4020TA-100M,"SMD,4.5x4.1mm",2101,1,1,0,2,0.5897,1.1794,https://www.lcsc.com/product-detail/C189929.html
+Split 5 V buck before U2,24.9k 0.1% bottom feedback,1,C852664,RT0402BRD0724K9L,0402,9660,20,20,0,20,0.0265,0.5300,https://www.lcsc.com/product-detail/C852664.html
+Split 3.3 V buck instead of U2,60 V synchronous converter,1,C2862581,LMR36006FSCQRNXTQ1,VQFN-12(2x3),84,1,1,0,2,3.7492,7.4984,https://www.lcsc.com/product-detail/C2862581.html
+Split 3.3 V buck instead of U2,4.7 uF 100 V X7R input bank,2,C2997285,GRM31CZ72A475KE11L,1206,15625,1,1,0,4,0.4734,1.8936,https://www.lcsc.com/product-detail/C2997285.html
+Split 3.3 V buck instead of U2,220 nF 100 V X7R per VIN pair,2,C307542,CL21B224KCFSFNE,0805,17780,10,10,0,10,0.0623,0.6230,https://www.lcsc.com/product-detail/C307542.html
+Split 3.3 V buck instead of U2,22 uF 25 V X7R local output,2,C424136,GRM32ER71E226ME15L,1210,559,1,1,0,4,0.5343,2.1372,https://www.lcsc.com/product-detail/C424136.html
+Split 3.3 V buck instead of U2,1 uF 50 V X7R VCC,1,C28323,CL21B105KBFNNNE,0805,435350,10,10,10,10,0.0175,0.0000,https://www.lcsc.com/product-detail/C28323.html
+Split 3.3 V buck instead of U2,100 nF 50 V X7R bootstrap,1,C307331,CL05B104KB54PNC,0402,5712300,100,100,100,100,0.0086,0.0000,https://www.lcsc.com/product-detail/C307331.html
+Split 3.3 V buck instead of U2,100k 0.1% top feedback,1,C852472,RT0402BRD07100KL,0402,817750,50,50,0,50,0.02,1.0000,https://www.lcsc.com/product-detail/C852472.html
+Split 3.3 V buck instead of U2,20 pF C0G feed-forward,1,C710648,GCM1555C1H200GA16D,0402,7480,20,20,0,20,0.03,0.6000,https://www.lcsc.com/product-detail/C710648.html
+Split 3.3 V buck instead of U2,6.8 uH shielded inductor,1,C2041587,SRP4020TA-6R8M,"SMD,4.1x4.5mm",374,1,1,0,2,1.3101,2.6202,https://www.lcsc.com/product-detail/C2041587.html
+Split 3.3 V buck instead of U2,43.2k 0.1% bottom feedback,1,C852786,RT0402BRD0743K2L,0402,14600,50,50,0,50,0.0246,1.2300,https://www.lcsc.com/product-detail/C852786.html
+Split 3.3 V buck instead of U2,Remove U2,-1,C603927,NCV4274CDT33RKG,TO-252(DPAK),6454,1,1,2,0,0.6095,-1.2190,https://www.lcsc.com/product-detail/C603927.html
+Split 3.3 V buck instead of U2,Remove C6,-1,C2959727,GRM188Z71A106KA73D,0603,76980,5,5,5,0,0.1044,-0.5220,https://www.lcsc.com/product-detail/C2959727.html
+Common 5 V buck instead of U1,60 V synchronous converter,1,C2862581,LMR36006FSCQRNXTQ1,VQFN-12(2x3),84,1,1,0,2,3.7492,7.4984,https://www.lcsc.com/product-detail/C2862581.html
+Common 5 V buck instead of U1,4.7 uF 100 V X7R input bank,2,C2997285,GRM31CZ72A475KE11L,1206,15625,1,1,0,4,0.4734,1.8936,https://www.lcsc.com/product-detail/C2997285.html
+Common 5 V buck instead of U1,220 nF 100 V X7R per VIN pair,2,C307542,CL21B224KCFSFNE,0805,17780,10,10,0,10,0.0623,0.6230,https://www.lcsc.com/product-detail/C307542.html
+Common 5 V buck instead of U1,22 uF 25 V X7R local output,2,C424136,GRM32ER71E226ME15L,1210,559,1,1,0,4,0.5343,2.1372,https://www.lcsc.com/product-detail/C424136.html
+Common 5 V buck instead of U1,1 uF 50 V X7R VCC,1,C28323,CL21B105KBFNNNE,0805,435350,10,10,10,10,0.0175,0.0000,https://www.lcsc.com/product-detail/C28323.html
+Common 5 V buck instead of U1,100 nF 50 V X7R bootstrap,1,C307331,CL05B104KB54PNC,0402,5712300,100,100,100,100,0.0086,0.0000,https://www.lcsc.com/product-detail/C307331.html
+Common 5 V buck instead of U1,100k 0.1% top feedback,1,C852472,RT0402BRD07100KL,0402,817750,50,50,0,50,0.02,1.0000,https://www.lcsc.com/product-detail/C852472.html
+Common 5 V buck instead of U1,20 pF C0G feed-forward,1,C710648,GCM1555C1H200GA16D,0402,7480,20,20,0,20,0.03,0.6000,https://www.lcsc.com/product-detail/C710648.html
+Common 5 V buck instead of U1,10 uH shielded inductor,1,C189929,SRP4020TA-100M,"SMD,4.5x4.1mm",2101,1,1,0,2,0.5897,1.1794,https://www.lcsc.com/product-detail/C189929.html
+Common 5 V buck instead of U1,24.9k 0.1% bottom feedback,1,C852664,RT0402BRD0724K9L,0402,9660,20,20,0,20,0.0265,0.5300,https://www.lcsc.com/product-detail/C852664.html
+Common 5 V buck instead of U1,Remove U1,-1,C603928,NCV4274CDT50RKG,DPAK,51,1,1,2,0,1.5734,-3.1468,https://www.lcsc.com/product-detail/C603928.html
+Common 5 V buck instead of U1,Remove C2,-1,C907991,GRM21BZ71A226ME15L,0805,27260,5,5,5,0,0.3117,-1.5585,https://www.lcsc.com/product-detail/C907991.html
+Split 8.75 V LDO before U2,Adjustable LDO,1,C904619,NCV4276CDTADJT5G,DPAK-5,10,1,1,0,2,1.5869,3.1738,https://www.lcsc.com/product-detail/C904619.html
+Split 8.75 V LDO before U2,30k 1% top feedback,1,C22984,0603WAF3002T5E,0603,190700,100,100,100,100,0.0017,0.0000,https://www.lcsc.com/product-detail/C22984.html
+Split 8.75 V LDO before U2,12k 1% bottom feedback,1,C25752,0402WGF1202TCE,0402,594200,100,100,0,100,0.0009,0.0900,https://www.lcsc.com/product-detail/C25752.html
+Split 8.75 V LDO before U2,390 pF C0G compensation,1,C342914,CGA3E2C0G1H391JT0Y0N,0603,5560,20,20,0,20,0.0222,0.4440,https://www.lcsc.com/product-detail/C342914.html
+Split 8.75 V LDO before U2,1 uF 50 V X7R input,1,C28323,CL21B105KBFNNNE,0805,435350,10,10,10,10,0.0175,0.0000,https://www.lcsc.com/product-detail/C28323.html
+Split 8.75 V LDO before U2,100 nF 100 V X7R input,1,C28233,CL21B104KCFNNNE,0805,685280,10,10,10,10,0.0124,0.0000,https://www.lcsc.com/product-detail/C28233.html
+Split 8.75 V LDO before U2,22 uF 25 V X7R local output,1,C424136,GRM32ER71E226ME15L,1210,559,1,1,0,2,0.5343,1.0686,https://www.lcsc.com/product-detail/C424136.html

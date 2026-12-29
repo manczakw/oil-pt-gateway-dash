@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OIL LINK · OLED simulator</title>
+<style>{{style.css}}</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 2C10 6 5 10 5 14a7 7 0 0 0 14 0c0-4-5-8-7-12Z"/><path d="M8.5 14a3.5 3.5 0 0 0 2.5 3.4"/></symbol>
+  <symbol id="temp" viewBox="0 0 24 24"><path d="M9 13V5a3 3 0 0 1 6 0v8a5 5 0 1 1-6 0ZM12 10v7m6-12h2m-2 4h2"/><circle cx="12" cy="17" r="1.5"/></symbol>
+  <symbol id="warning" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8 14a2 2 0 0 1-1.7 3H4a2 2 0 0 1-1.7-3ZM12 9v4m0 3.6v.2"/></symbol>
+  <symbol id="plug" viewBox="0 0 24 24"><path d="m3 21 4-4m-1-6-1 1a5 5 0 0 0 7 7l1-1Zm12 2 1-1a5 5 0 0 0-7-7l-1 1Zm-1-6 4-4M9 14l2-2m1 5 2-2"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7Z"/></symbol>
+  <symbol id="start" viewBox="0 0 24 24"><path d="M12 2v10M6.5 5a9 9 0 1 0 11 0"/></symbol>
+  <symbol id="gauge" viewBox="0 0 24 24"><path d="M3.3 19a10 10 0 1 1 17.4 0ZM12 15l4-6M5 14h1m1-5 1 1m4-4v1m6 7h1"/><circle cx="12" cy="15" r="1"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 10h6V4m4 0v6h6m0 4h-6v6m-4 0v-6H4"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4v16l14-8Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M18 5v14M5 5l10 7-10 7Z"/></symbol>
+  <symbol id="replay" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+  <symbol id="loop" viewBox="0 0 24 24"><path d="m15 2 3 3-3 3M18 5H7a4 4 0 0 0-4 4v2m6 11-3-3 3-3m-3 3h11a4 4 0 0 0 4-4v-2"/></symbol>
+  <symbol id="guide" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5 2.24c-1.3 1-2 1.5-2 2.76m0 3v.1"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  <symbol id="adjust" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10m-18 10h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+</svg>
+<header>
+  <div class="mast">
+    <strong><svg viewBox="0 0 32 36"><path fill="currentColor" stroke="none" d="M16 0C11 9 2 14 2 22a14 14 0 1 0 28 0C30 14 21 9 16 0Z"/><path stroke="#121418" stroke-width="2.4" d="M1 22h9l3-6 4 12 3-6h11"/></svg>OIL LINK</strong>
+    <h1>OLED simulator</h1>
+    <span class="version">v0.8.1</span>
+    <button id="help"><svg><use href="#guide"/></svg>Guide</button>
+  </div>
+</header>
+<noscript>Enable JavaScript and WebAssembly to run the local simulator.</noscript>
+<p id="error" hidden>Could not start the simulator. Open the built HTML file in a browser with WebAssembly enabled.</p>
+<main>
+  <section id="viewer" aria-label="OLED display and playback">
+    <div class="stage">
+      <div class="topline">
+        <span class="run" id="state">Paused</span>
+        <div class="layouts" role="group" aria-label="Warning style">
+          <button id="edges" aria-pressed="false" title="Lower-coverage bench comparison">Edge pulse</button>
+          <button id="flash" aria-pressed="true" title="Standard dashboard with full-screen inversion">Full flash</button>
+          <button id="compare" aria-pressed="false">Compare</button>
+        </div>
+        <span class="resolution">128 × 64</span>
+        <button id="native" aria-label="Show native pixels" title="Toggle native size" aria-pressed="false">1:1</button>
+        <button id="focus" aria-label="Expand display" title="Expand display"><svg><use href="#expand"/></svg></button>
+      </div>
+      <div class="mount">
+        <figure id="baseView" hidden>
+          <div class="glass"><canvas width="128" height="64" id="oled" role="img" aria-label="Simulated oil dashboard"></canvas></div>
+          <figcaption>Edge pulse · <span id="edgeLit"></span></figcaption>
+        </figure>
+        <figure id="flashView">
+          <div class="glass"><canvas width="128" height="64" id="invertedOled" role="img" aria-label="Full flash dashboard"></canvas></div>
+          <figcaption>Full flash · <span id="flashLit"></span></figcaption>
+        </figure>
+      </div>
+      <div class="signals">
+        <span>Inputs</span>
+        <span><svg><use href="#drop"/></svg><b id="pRead"></b></span>
+        <span><svg><use href="#temp"/></svg><b id="tRead"></b></span>
+        <span><svg><use href="#bolt"/></svg><b id="vRead"></b></span>
+      </div>
+    </div>
+    <div class="player">
+      <div class="heading">
+        <h2 id="title"></h2>
+        <span id="badge" role="status"></span>
+        <span id="clock"><b id="elapsed"></b><span id="duration"></span> s</span>
+      </div>
+      <div class="track" id="track">
+        <div id="ranges"></div>
+        <input type="range" id="seek" min="0" value="0" aria-label="Scenario position">
+      </div>
+      <div class="transport">
+        <button id="reset" title="Restart (R)" aria-label="Restart"><svg><use href="#replay"/></svg></button>
+        <button id="toggle" aria-label="Play" title="Play (Space)"><svg><use href="#play"/></svg></button>
+        <button id="step" title="Pause and step 20 ms (→)" aria-label="Step forward 20 ms"><svg><use href="#next"/></svg></button>
+        <button id="jump" title="Pause on the next warning"><svg><use href="#warning"/></svg>Jump to warning</button>
+        <button id="repeat" aria-label="Loop scenario" title="Loop scenario" aria-pressed="false"><svg><use href="#loop"/></svg></button>
+        <select id="speed" aria-label="Playback speed">
+          <option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option>
+        </select>
+      </div>
+    </div>
+  </section>
+  <aside aria-label="Input mode">
+    <div class="modes">
+      <button id="presets" aria-pressed="true">Scenarios</button>
+      <button id="circuit" aria-pressed="false">Circuit</button>
+      <button id="controls" aria-pressed="false">Manual</button>
+      <button id="inspect" aria-pressed="false">Inspect</button>
+    </div>
+    <div id="scenes"></div>
+    <div id="lab" hidden>
+      <label for="experiment">Electrical test</label>
+      <select id="experiment"></select>
+      <div id="filterControls">
+        <label for="filter">C9 / C34</label>
+        <select id="filter"></select>
+        <label for="delay">Signal delay
+          <select id="delay"><option value="0">0 ms</option><option value="0.4">0.4 ms</option><option value="0.8">0.8 ms</option></select>
+        </label>
+      </div>
+      <p id="note"></p>
+      <div class="scope">
+        <label for="trace">Trace <select id="trace">
+          <option value="pressure">Pressure · bar</option>
+          <option value="temperature">Temperature · °C</option>
+          <option value="volts">ADC inputs · V</option>
+          <option value="zoom" id="zoom">Filter zoom · bar</option>
+        </select></label>
+        <canvas id="chart" role="img"></canvas>
+        <div id="legend"></div>
+        <p id="zoomNote" hidden>Time from scan start. Paired includes the 22.4 µs ADC skew. Sync assumes simultaneous sampling. Both precede rounding.</p>
+      </div>
+      <button id="event"><svg><use href="#adjust"/></svg>Inspect disturbance</button>
+    </div>
+    <div id="manual" hidden>
+      <label for="pressure">Oil pressure <output id="pSet"></output></label>
+      <input id="pressure" type="range" min="0" max="1000" step="1" value="340">
+      <label for="temperature">Oil temperature <output id="tSet"></output></label>
+      <input id="temperature" type="range" min="-400" max="1500" step="1" value="980">
+      <label for="supply">Sensor supply <output id="vSet"></output></label>
+      <input id="supply" type="range" min="4500" max="5500" step="1" value="5000">
+      <fieldset>
+        <legend>Inject faults</legend>
+        <label>Open pressure signal<input type="checkbox" value="1"></label>
+        <label>Open temperature sensor<input type="checkbox" value="2"></label>
+        <label>Sensor supply fault (PA1)<input type="checkbox" value="4"></label>
+      </fieldset>
+      <button id="defaults">Restore nominal inputs</button>
+      <p>Changes take effect on the next scan. Pause and step to inspect a transition.</p>
+    </div>
+    <div id="readings" hidden>
+      <h3>Oil pressure <span id="pressureAlert"></span></h3>
+      <dl>
+        <dt>Last IN0 / IN6</dt><dd id="pair"></dd>
+        <dt>Sensor supply</dt><dd id="excitation"></dd>
+        <dt>Signal at 5 V</dt><dd id="normalized"></dd>
+        <dt>Measured</dt><dd id="measuredP"></dd>
+        <dt>OLED</dt><dd id="shownP"></dd>
+      </dl>
+      <h3>Oil temperature <span id="temperatureAlert"></span></h3>
+      <dl>
+        <dt>Last IN2</dt><dd id="ntcCode"></dd>
+        <dt>NTC resistance</dt><dd id="ntcOhm"></dd>
+        <dt>Measured</dt><dd id="measuredT"></dd>
+        <dt>OLED</dt><dd id="shownT"></dd>
+      </dl>
+      <div class="frameAge">Input / VDDA <b id="rails"></b></div>
+      <div class="frameAge">Frame age <b id="age"></b></div>
+      <p id="reason"></p>
+    </div>
+  </aside>
+</main>
+<footer><span>Raystar 1.54″ OLED &nbsp; / &nbsp; FULL Rev J</span><span>20 px digits · Warnings flash at 2 Hz · Bench only</span></footer>
+<dialog id="guideBox" aria-labelledby="guideTitle">
+  <form method="dialog"><button aria-label="Close guide"><svg><use href="#close"/></svg></button></form>
+  <h2 id="guideTitle">Reading the display</h2>
+  <p>Both modes use 20-pixel numerals. Full flash is the regular dashboard. Edge pulse lights fewer pixels for bench tests. Compare shows the two modes on the same scan. Lit percentages count white pixels. Panel current and brightness are unmeasured. Inspect shows the latest conversion alongside the last displayed frame.</p>
+  <p>Circuit runs nine synthetic electrical tests. Inspect disturbance pauses near the event. Change the filter or signal delay to replay the same instant. The main graphs show one point per scan. Filter zoom shows a calculated 10 ms window around the scan. ADC inputs shows the last round, and gaps mark invalid readings. Click a full-length graph to seek.</p>
+  <p>The upper row shows oil pressure. The lower row shows oil temperature. Full flash reverses the entire image for 240 ms, then returns to normal for 260 ms. This repeats until the warning clears. Edge pulse lights the edges and inverts the badges on the same schedule.</p>
+  <dl>
+    <dt>LOW</dt><dd>At or below 1.80 bar. Clears after 500 ms at or above 2.00 bar. Zero at key-on gives a steady badge.</dd>
+    <dt>HOT</dt><dd>At or above 115 °C. Clears after 500 ms at or below 110 °C.</dd>
+    <dt>ERR</dt><dd>Dashes replace an invalid reading. Recovery usually needs 400 ms of valid data. A sudden temperature drop can also trigger ERR.</dd>
+  </dl>
+  <p>Amber sections on the timeline mark active warnings. Jump pauses at the start of a section. In Manual, the switches simulate disconnected wires or the supply fault pin.</p>
+  <p>Inputs show the requested sensor values. The OLED shows the firmware’s filtered and rounded readings. The warning decision uses finer resolution and can differ from the displayed digits.</p>
+  <p><kbd>Space</kbd> Play or pause &nbsp; <kbd>←</kbd> <kbd>→</kbd> Step 20 ms &nbsp; <kbd>R</kbd> Restart</p>
+  <small>Each scenario begins after display startup. Temperature changes are compressed. Physical response, brightness and the independent pressure switch are outside this model.</small>
+</dialog>
+<script>{{replay.js}}</script>
+<script>{{electrical.js}}</script>
+<script>{{app.js}}</script>
+</body>
+</html>

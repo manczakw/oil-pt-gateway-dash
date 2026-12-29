@@ -1,0 +1,69 @@
+Designators,Quantity,Function or value,Value,Manufacturer,MPN,LCSC,Footprint
+"C1,C42,C49",3,100nF / 100V capacitor,100nF / 100V,TDK,C2012X7R2A104K125AA,,GatewaySchematic:C_0805_2012Metric
+"C2,C6,C15,C24,C46,C47,C55,C56,C57",9,10 µF 10 V X7R rail capacitor,10uF / 10V,Cal-Chip Electronics,GMC21X7R106K10NT,,GatewaySchematic:C_0805_2012Metric
+"C3,C12,C13,C14,C18,C21,C28,C29,C32,C33,C34,C35,C39,C44,C52,C53,C54",17,100nF / 50V capacitor,100nF / 50V,Samsung Electro-Mechanics,CL05B104KB54PNC,C307331,GatewaySchematic:C_0402_1005Metric
+"C4,C7",2,1 µF power bypass capacitors,1uF / 10V,Cal-Chip Electronics,GMC04X7R105K10NT,,GatewaySchematic:C_0402_1005Metric
+C5,1,1uF / 50V capacitor,1uF / 50V,Cal-Chip Electronics,GMC21X7R105K50NT,,GatewaySchematic:C_0805_2012Metric
+C8,1,100nF / 100V capacitor,100nF / 100V,Murata,GRM188R72A104KA35D,C77058,GatewaySchematic:C_0603_1608Metric
+"C9,C11,C16",3,470nF / 25V capacitor,470nF / 25V,Murata,GRM188R71E474KA12D,,GatewaySchematic:C_0603_1608Metric
+"C40,C41,C51",3,4.7 µF 50 V X7R input capacitor,4.7uF / 50V,Murata,GRM31CR71H475KA12L,,GatewaySchematic:C_1206_3216Metric
+D1,1,24 V bidirectional input TVS,LSMC24CAH,Taiwan Semiconductor,LSMC24CAH,,GatewaySchematic:TVS_LSMC24CAH
+D2,1,Reverse battery diode,VS-10MQ100HM3/5AT,Vishay,VS-10MQ100HM3/5AT,,GatewaySchematic:D_SMA
+"D3,D8,D23,D24,D25,D26",6,Low-leakage analog clamps,SBAV199LT1G,onsemi,SBAV199LT1G,,GatewaySchematic:SOT-23
+D5,1,ECU contact surge suppressor,SMBJ24A-Q,Bourns,SMBJ24A-Q,C3715014,GatewaySchematic:D_SMB
+"D6,D7",2,Sensor harness ESD protection,ESDCAN01-2BLY,STMicroelectronics,ESDCAN01-2BLY,,GatewaySchematic:SOT-23
+"D9,D19,D21",3,Analog signal clamps,SBAT54SLT1G,onsemi,SBAT54SLT1G,,GatewaySchematic:SOT-23
+"D10,D11,D12,D17,D18",5,Display and debug ESD protection,PESD5V0U2BT-QR,Nexperia,PESD5V0U2BT-QR,,GatewaySchematic:SOT-23
+D20,1,Reference feed diode,BAV21W-7-F,Diodes Incorporated,BAV21W-7-F,C155214,GatewaySchematic:D_SOD-123
+"D27,D28,D29,D30",4,Green 0402 indicator LED,XL-1005SYGC,XINGLIGHT,XL-1005SYGC,C22470306,Watchdog18:LED_0402_XINGLIGHT
+D31,1,Red 0402 watchdog inhibit LED,XL-1005SURC,XINGLIGHT,XL-1005SURC,C25503345,Watchdog18:LED_0402_XINGLIGHT
+F2,1,48 V resettable buck input fuse,PTSA120648V016,Eaton,PTSA120648V016,,GatewaySchematic:Fuse_Eaton_PTSA1206
+J1,1,Power connector (omit for direct wire),43045-0209,Molex,43045-0209,C587559,GatewaySchematic:Molex_Micro-Fit_3.0_43045-0209_2x01_P3.00mm_Horizontal
+J2,1,Sensor and ECU connector (omit for direct wire),43045-0609,Molex,43045-0609,C587578,GatewaySchematic:Molex_Micro-Fit_3.0_43045-0609_2x03_P3.00mm_Horizontal
+J3,1,Display connector (omit for direct wire),505567-0771,Molex,505567-0771,C5309458,GatewaySchematic:Molex_Micro-Lock-Plus_505567-0771_1x07_P1.25mm_Horizontal
+L1,1,10 µH shielded buck inductor,10uH,Bourns,SRP4020TA-100M,C189929,GatewaySchematic:Bourns_SRP4020TA
+"Q1,Q2,Q4",3,Optocoupler gates and inhibit LED driver,2N7002NXAKR,Nexperia,2N7002NXAKR,C551416,GatewaySchematic:SOT-23
+Q3,1,Isolated ECU output MOSFET,BSS159N H6327,Infineon,BSS159NH6327XTSA2,,GatewaySchematic:SOT-23
+"R1,R16,R17,R23,R25,R28,R34,R37,R38,R43,R55,R59,R60,R64,R65,R126,R127,R128,R129,R130,R131",21,Zero-ohm isolation links,0R,YAGEO,RC0402JR-070RL,,GatewaySchematic:R_0402_1005Metric
+"R2,R82,R95,R103",4,100 kΩ 1% gate and enable resistor,100k,YAGEO,RC0402FR-07100KL,,GatewaySchematic:R_0402_1005Metric
+"R3,R19,R48,R50,R51,R52,R56,R58,R90,R91,R94",11,10 kΩ resistor,10k,YAGEO,RC0402FR-0710KL,,GatewaySchematic:R_0402_1005Metric
+R4,1,4.7 kΩ temperature sensor pull-up,4.7k,Vishay,CRCW20104K70FKEF,,GatewaySchematic:R_2010_5025Metric
+R5,1,680 Ω resistor,680R,YAGEO,RC0402FR-07680RL,C137948,GatewaySchematic:R_0402_1005Metric
+"R6,R80",2,34.8 kΩ 0.1% eFuse and pressure dividers,34.8k,YAGEO,RT0402BRD0734K8L,C852732,GatewaySchematic:R_0402_1005Metric
+R7,1,680 Ω resistor,680R,YAGEO,RC0603FR-07680RL,,GatewaySchematic:R_0603_1608Metric
+"R14,R76",2,11.3 kΩ 0.1% watchdog pull-up and high limit,11.3k,YAGEO,RT0402BRD0711K3L,C852492,GatewaySchematic:R_0402_1005Metric
+R15,1,2.26 kΩ 0.1% sensor eFuse and LED resistor,2.26k,Vishay,TNPW04022K26BEED,,GatewaySchematic:R_0402_1005Metric
+R18,1,100 kΩ resistor,100k,Vishay,CRCW0805100KFKEA,,GatewaySchematic:R_0805_2012Metric
+"R24,R77",2,10 kΩ 0.1% divider and bias resistor,10k,YAGEO,RT0402BRD0710KL,,GatewaySchematic:R_0402_1005Metric
+R26,1,84.5 kΩ 0.1% pressure A reference,84.5k,YAGEO,RT0805BRD0784K5L,C865673,GatewaySchematic:R_0805_2012Metric
+"R27,R78",2,10 kΩ 0.1% pressure references,10k,Susumu,RG1608P-103-B-T5,,GatewaySchematic:R_0603_1608Metric
+R32,1,30 kΩ / 0.1% resistor,30k / 0.1%,YAGEO,RT1206BRD0730KL,C706410,GatewaySchematic:R_1206_3216Metric
+"R33,R110",2,30 kΩ 0.1% watchdog resistor,30k,Panasonic,ERA-3AEB303V,,GatewaySchematic:R_0603_1608Metric
+"R35,R44,R47,R53",4,33 kΩ resistor,33k,YAGEO,RC0402FR-0733KL,,GatewaySchematic:R_0402_1005Metric
+"R36,R67,R68,R69,R70",5,33 Ω resistor,33R,YAGEO,RC0402FR-0733RL,,GatewaySchematic:R_0402_1005Metric
+"R54,R57",2,10 kΩ resistor,10k,YAGEO,RC0805FR-0710KL,,GatewaySchematic:R_0805_2012Metric
+R71,1,820 Ω reference and LED resistor,820R,YAGEO,RC0402FR-07820RL,,GatewaySchematic:R_0402_1005Metric
+R72,1,30 kΩ resistor,30k,YAGEO,RC0805FR-0730KL,,GatewaySchematic:R_0805_2012Metric
+R73,1,20 kΩ resistor,20k,YAGEO,RC0805FR-0720KL,,GatewaySchematic:R_0805_2012Metric
+"R75,R79",2,1 kΩ 0.1% voltage sense and pressure B reference,1k,YAGEO,RT0603BRD071KL,,GatewaySchematic:R_0603_1608Metric
+R81,1,24.9 kΩ 0.1% divider resistor,24.9k,Vishay,TNPW040224K9BEED,,GatewaySchematic:R_0402_1005Metric
+R85,1,261 kΩ sensor eFuse current setting,261k,YAGEO,RC0603FR-07261KL,C273794,GatewaySchematic:R_0603_1608Metric
+R89,1,1 Ω 0.1% sensor current shunt,1R,TE Connectivity,CPF0603B1R0E1,,GatewaySchematic:R_0603_1608Metric
+R92,1,75 kΩ current monitor threshold resistor,75k,YAGEO,RC0402FR-0775KL,,GatewaySchematic:R_0402_1005Metric
+"R93,R102",2,20 kΩ 0.1% watchdog and buck enable resistor,20k,YAGEO,RT0402BRD0720KL,,GatewaySchematic:R_0402_1005Metric
+"R118,R119,R123",3,10 kΩ resistor,10k,UNI-ROYAL(Uniroyal Elec),0402WGF1002TCE,C25744,GatewaySchematic:R_0402_1005Metric
+"R120,R125",2,2.26 kΩ 0.1% sensor eFuse and LED resistor,2.26k,PANASONIC,ERA-2AEB2261X,C2074709,GatewaySchematic:R_0402_1005Metric
+"R121,R122",2,820 Ω reference and LED resistor,820R,UNI-ROYAL(Uniroyal Elec),0402WGF8200TCE,C25135,GatewaySchematic:R_0402_1005Metric
+R124,1,100 kΩ 0.1% OPEN gate resistor,100k,YAGEO,RT0402BRD07100KL,C852472,GatewaySchematic:R_0402_1005Metric
+U1,1,5 V 1% analog and watchdog regulator,TPS7B8350QDCYRQ1M3,Texas Instruments,TPS7B8350QDCYRQ1M3,C6719132,GatewaySchematic:TI_DCY0004_SOT-223
+U3,1,Sensor electronic fuse,TPS26625DRCR,Texas Instruments,TPS26625DRCR,C2862873,GatewaySchematic:Texas_DRC0010J_VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm
+U4,1,STM32 microcontroller,STM32G031G8U3,STMicroelectronics,STM32G031G8U3,C5270181,GatewaySchematic:QFN-28_4x4mm_P0.5mm
+U5,1,Quad watchdog comparator,LM2901BQDRQ1,Texas Instruments,LM2901BQDRQ1,C22427715,GatewaySchematic:SOIC-14_3.9x8.7mm_P1.27mm
+U6,1,ECU isolation optocoupler,VOMA617A-3X001T,Vishay,VOMA617A-3X001T,C194679,GatewaySchematic:Vishay_VOMA617A_SOP4
+U8,1,Analog multiplexer,TMUX1511PWR,Texas Instruments,TMUX1511PWR,C2866750,GatewaySchematic:TSSOP-14_4.4x5mm_P0.65mm
+U10,1,OLED power switch,TPS22950CQDDCRQ1,Texas Instruments,TPS22950CQDDCRQ1,C17349276,GatewaySchematic:Texas_DDC0006A_SOT-23-6
+U13,1,Industrial 2.5 V shunt reference,LM4040C25FTA,Diodes Incorporated,LM4040C25FTA,C460607,GatewaySchematic:SOT-23
+U14,1,Pressure B supervisor and restart delay,NCV308SNADJT1G,onsemi,NCV308SNADJT1G,C556462,Watchdog18:onsemi_318G_TSOP-6
+U15,1,Sensor feed current monitor,INA180A4IDBVR,Texas Instruments,INA180A4IDBVR,C188337,GatewaySchematic:SOT-23-5_DBV
+U16,1,"Fixed 3.3 V buck converter, 1.1 MHz forced PWM",TPS560430X3FDBVR,Texas Instruments,TPS560430X3FDBVR,C2071721,Watchdog18:DBV0006A_TPS560430
+U18,1,Sensor supply window monitor,TPS3702CX50DDCR,Texas Instruments,TPS3702CX50DDCR,C2068033,GatewaySchematic:Texas_DDC0006A_SOT-23-6

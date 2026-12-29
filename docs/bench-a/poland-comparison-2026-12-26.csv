@@ -1,0 +1,79 @@
+Function or value,LCSC cross-reference,Target MPN,Need for two,DigiKey stock,DigiKey line PLN,DigiKey result,Farnell code,Farnell adjusted quantity,Farnell stock,Farnell line PLN,Farnell result
+100nF / 100V capacitor,C28233,CL21B104KCFNNNE,3,0,1.20,No stock,3013477,5,10915,2.35,In stock
+22 µF 5 V regulator output capacitor,C907991,GRM21BZ71A226ME15L,2,0,2.80,No stock,4128565,10,,16.20,Available to order
+100nF / 50V capacitor,C307331,CL05B104KB54PNC,32,984302,5.89,In stock,4748691,40,17915,6.40,In stock
+1 µF power bypass capacitors,C528974,GRM155Z71A105KE01D,3,0,1.20,No stock,4737953,10,,1.60,Available to order
+1uF / 50V capacitor,C28323,CL21B105KBFNNNE,3,0,1.68,No stock,3013482,5,,3.60,Available to order
+10 µF 3.3 V regulator output capacitor,C2959727,GRM188Z71A106KA73D,1,0,1.08,No stock,3790432,10,,5.40,Available to order
+100nF / 100V capacitor,C77058,GRM188R72A104KA35D,2,2397718,1.28,In stock,1828921,10,387903,5.00,In stock
+470nF / 25V capacitor,C1623,CL10B474KA8NNNC,4,29139,2.40,In stock,4539134,10,2030,5.20,In stock
+4.7 µF display and MCU supply capacitors,C913474,GRM188Z71A475KE15D,2,0,1.92,No stock,3582862,10,,9.50,Available to order
+4.7 µF 100 V input capacitor,C2997285,GRM31CZ72A475KE11L,4,0,13.92,No stock,4128569,5,,16.40,Available to order
+220 nF 100 V buck input bypass,C307542,CL21B224KCFSFNE,2,14,1.36,In stock,5109675,5,2245,5.30,In stock
+22 µF 25 V buck output capacitor,C424136,GRM32ER71E226ME15L,2,0,6.40,No stock,5125286,5000,5980,4400.00,In stock
+20 pF C0G buck feed-forward capacitor,C710648,GCM1555C1H200GA16D,1,119454,0.40,In stock,4792093,10,26,1.10,In stock
+Battery surge suppressor,C18347534,5.0SMDJ24CA-Q,2,0,24.02,Different manufacturer (Bourns) and no stock,2908767,2,,25.02,Different manufacturer (Bourns)
+Reverse battery diode,C181833,STPS1H100AY,2,0,4.80,No stock,2629692,5,16428,11.80,In stock
+Low-leakage analog clamps,C7507588,BAV199-QR,12,0,6.35,No stock,,,,,Multiple matches
+ECU contact surge suppressor,C3715014,SMBJ24A-Q,2,1546,5.60,In stock,2839621,5,2580,13.90,In stock
+Sensor harness ESD protection,C75176,"PESD2CAN,215",4,,,Multiple matches,,,,,Suggested alternative
+Analog signal clamps,C7507573,BAT54S-QR,4,0,2.56,No stock,,,,,Multiple matches
+Display and debug ESD protection,C488151,TPD2E2U06QDBZRQ1,5,211552,17.80,In stock,,,,,No match
+Reference feed diode,C155214,BAV21W-7-F,2,239690,2.16,In stock,1858652,5,226358,6.45,In stock
+2-pin Micro-Fit 3.0 side-entry power header,C587559,43045-0209,2,4000,23.78,In stock,9961534,2,3033,11.58,In stock
+6-pin Micro-Fit 3.0 side-entry sensor and ECU header,C587578,43045-0609,2,5586,29.62,In stock,9961550,2,3271,33.28,In stock
+7-pin side-entry display connector,C5309458,505567-0771,1,16437,5.53,In stock,4667849,10,1090,48.70,In stock
+10 µH shielded buck inductor,C189929,SRP4020TA-100M,1,35993,4.52,In stock,2434808,5,11355,14.90,In stock
+Optocoupler LED series gates,C551416,2N7002NXAKR,4,304758,2.24,In stock,3226400,5,70014,2.90,In stock
+Isolated ECU output MOSFET,C534606,BSS159N H6327,2,,,No exact match returned,,,,,Suggested alternative
+Zero-ohm isolation links,C17168,0402WGF0000TCE,18,,,No exact match returned,,,,,Suggested alternative
+100 kΩ resistor,C25741,0402WGF1003TCE,5,,,No exact match returned,,,,,Suggested alternative
+10 kΩ resistor,C25744,0402WGF1002TCE,16,,,No exact match returned,,,,,No match
+4.7 kΩ temperature sensor pull-up,C2999598,FRC2010F4701TS,2,,,No exact match returned,,,,,No match
+680 Ω resistor,C137948,RC0402FR-07680RL,2,733834,0.80,In stock,9239219,10,,0.40,Available to order
+34.8 kΩ 0.1% eFuse and pressure dividers,C852732,RT0402BRD0734K8L,4,9525,1.92,In stock,5182253,10,,4.60,Available to order
+680 Ω resistor,C23228,0603WAF6800T5E,2,,,No exact match returned,,,,,No match
+11.3 kΩ 0.1% watchdog pull-up and high limit,C852492,RT0402BRD0711K3L,4,32243,2.08,In stock,3496453,10,400,5.00,In stock
+2.26 kΩ 0.1% sensor eFuse divider,C2074709,ERA-2AEB2261X,2,0,0.88,No stock,,,,,Suggested alternative
+100 kΩ resistor,C149504,0805W8F1003T5E,1,,,No exact match returned,,,,,No match
+10 kΩ 0.1% sensor and watchdog divider resistor,C852332,RT0402BRB0710KL,4,82559,9.12,In stock,3496446,10,33386,22.00,In stock
+84.5 kΩ 0.1% pressure A reference,C865673,RT0805BRD0784K5L,2,3899,0.96,In stock,5182935,10,,4.40,Available to order
+10 kΩ 0.1% pressure references,C860067,RT0603BRB0710KL,4,1784,7.36,In stock,3496574,10,2532,19.60,In stock
+30 kΩ / 0.1% resistor,C706410,RT1206BRD0730KL,2,13839,2.08,In stock,3496768,10,7489,7.50,In stock
+30 kΩ 0.1% watchdog resistor,C723585,RT0603BRD0730KL,4,0,1.60,No stock,3496628,10,17989,4.10,In stock
+33 kΩ resistor,C25779,0402WGF3302TCE,4,,,No exact match returned,,,,,Suggested alternative
+33 Ω resistor,C25105,0402WGF330JTCE,5,,,No exact match returned,,,,,Suggested alternative
+10 kΩ resistor,C17414,0805W8F1002T5E,3,,,No exact match returned,,,,,No match
+820 Ω reference bias resistor,C25135,0402WGF8200TCE,2,,,No exact match returned,,,,,Suggested alternative
+30 kΩ resistor,C17621,0805W8F3002T5E,2,,,No exact match returned,,,,,No match
+20 kΩ resistor,C4328,0805W8F2002T5E,2,,,No exact match returned,,,,,No match
+1 kΩ 0.1% voltage sense and pressure B reference,C728580,RT0603BRB071KL,4,0,6.88,No stock,3496576,10,,16.00,Available to order
+24.9 kΩ 0.1% divider resistor,C852664,RT0402BRD0724K9L,3,0,1.44,No stock,3496485,10,6266,4.60,In stock
+261 kΩ sensor eFuse current setting,C273794,RC0603FR-07261KL,2,24666,0.80,In stock,3951004,10,,0.70,Available to order
+1 Ω 0.1% sensor current shunt,C861215,RT0603BRD071RL,2,0,1.20,No stock,3951677,10,,5.40,Available to order
+75 kΩ current monitor threshold resistor,C25798,0402WGF7502TCE,2,,,No exact match returned,,,,,Suggested alternative
+20 kΩ 0.1% watchdog resistor,C705625,RT0402BRB0720KL,2,21456,4.24,In stock,4148894,10,3747,26.50,In stock
+100 kΩ 0.1% buck feedback and enable resistor,C852472,RT0402BRD07100KL,2,189046,0.96,In stock,3496447,10,85657,4.90,In stock
+1 MΩ digital eFuse UVLO pull-up,C17514,0805W8F1004T5E,1,,,No exact match returned,,,,,No match
+180 kΩ / 0.1% resistor,C860161,RT0603BRB07180KL,1,,,Non-stock. Minimum 5000,,,,,Multiple matches
+12 kΩ digital branch protection resistor,C25752,0402WGF1202TCE,1,,,No exact match returned,,,,,Suggested alternative
+20 kΩ resistor,C25765,0402WGF2002TCE,2,,,No exact match returned,,,,,Suggested alternative
+5 V 1% analog and watchdog regulator,C6719132,TPS7B8350QDCYRQ1M3,2,1608,18.74,In stock,,,,,No match
+3.3 V regulator,C603927,NCV4274CDT33RKG,1,37350,5.37,In stock,3368449,1,3249,5.40,In stock
+Sensor electronic fuse,C2862873,TPS26625DRCR,2,8541,28.74,In stock,,,,,Multiple matches
+STM32 microcontroller,C5270181,STM32G031G8U3,1,2457,11.41,In stock,5127358,1,300,11.46,In stock
+Quad watchdog comparator,C22427715,LM2901BQDRQ1,2,801,7.28,In stock,,,,,Multiple matches
+ECU isolation optocoupler,C194679,VOMA617A-3X001T,2,8173,15.94,In stock,2856969,2,2111,14.48,In stock
+Analog multiplexer,C2866750,TMUX1511PWR,1,15497,3.36,In stock,,,,,Multiple matches
+OLED power switch,C17349276,TPS22950CQDDCRQ1,1,8870,4.76,In stock,,,,,Multiple matches
+2.5 V automotive reference for temperature and watchdog,C2157745,LM4050QAEM3-2.5/NOPB,2,0,33.72,No stock,,,,,Suggested alternative
+Pressure B supervisor and restart delay,C556462,NCV308SNADJT1G,2,8900,4.56,In stock,3613453,3000,,2700.00,Available to order
+Sensor feed current monitor,C188337,INA180A4IDBVR,2,630,4.64,In stock,,,,,Multiple matches
+"5 V digital branch buck converter, 1 MHz auto PFM",C1850367,LMR36006BRNXR,1,0,14.01,No stock,,,,,No match
+Digital branch electronic fuse,C1879891,TPS26624DRCR,1,3878,14.37,In stock,,,,,Multiple matches
+Sensor supply window monitor,C2068033,TPS3702CX50DDCR,2,4351,26.58,In stock,,,,,Multiple matches
+2-pin Micro-Fit 3.0 power cable housing,C293523,43025-0200,2,,,No exact match returned,672889,10,233043,14.10,In stock
+6-pin Micro-Fit 3.0 sensor and ECU cable housing,C293525,43025-0600,2,,,No exact match returned,672907,10,126924,18.10,In stock
+Micro-Fit 3.0 female tin crimp terminals for power and sensor plugs,C259772,43030-0038,16,,,No exact match returned,2894268,16,146452,5.28,In stock
+7-pin Micro-Lock Plus OLED cable housing,C841213,505565-0701,1,23814,1.48,In stock,3864025,10,11829,14.00,In stock
+Micro-Lock Plus female tin crimp terminals for OLED plugs,C385112,505431-1000,7,210585,2.80,In stock,2820764,7,39326,3.71,In stock

@@ -1,0 +1,182 @@
+Library provenance
+
+The notices below cover earlier imports as well as our remaining parts.
+For current references use the KiCad project and order/FULL-BOM.csv.
+See docs/parts/ at the repository root for the original source records.
+
+KiCad library material
+======================
+Attribution: KiCad library contributors / KiCad community.
+License: Creative Commons Attribution-ShareAlike 4.0 with the KiCad libraries
+exception, reproduced in LICENSE.md.
+
+Symbols source: https://gitlab.com/kicad/libraries/kicad-symbols
+Tag: 10.0.8
+Commit: 45efbd93be87e365a21d743daf9b8a07e6414df6
+
+Adapted source symbols:
+- Comparator:MCP6561-OT -> TLV7031QDCKRQ1
+- Connector_Generic:Conn_01x02 -> 505567-0271
+- Connector_Generic:Conn_01x06 -> 505567-0671
+- Isolator:Optocoupler_DC_PhotoNPN_AKEC -> VOMA617A-3X001T
+- Device:D_TVS -> SM8S24CA
+- Device:D_Schottky -> STPS1H100AY
+- MCU_ST_STM32G0:STM32G031G_4-6-8_Ux -> STM32G031G8U3
+  (geometry used by the STM32G031G8Ux family alias; flattened into standalone)
+- Diode:BAT54S -> BAT54S-QR (pin names clarified, SOT-323 metadata typo corrected)
+- Reference_Voltage:TL431DBZ -> TL431AQDBZRQ1
+- Device:D_Zener -> SMBJ24A-Q
+
+Changes: exact-part names, properties and metadata, datasheet URLs, footprint
+bindings, and field placement. Original symbol graphics and electrical pins
+retained. Direct file URLs are in component data.json and manifest.json.
+
+Footprints source: https://gitlab.com/kicad/libraries/kicad-footprints
+Tag: 10.0.8
+Commit: a337146e090931ad1176e20ed0b7100990fac5fa
+- Package_TO_SOT_SMD:TO-252-2
+- Package_TO_SOT_SMD:SOT-353_SC-70-5
+- Diode_SMD:D_SMA
+- Diode_SMD:D_SMB
+- Package_TO_SOT_SMD:SOT-23
+- Package_DFN_QFN:QFN-28_4x4mm_P0.5mm
+Changes: removed optional external 3D-model references; geometry retained.
+
+New work
+========
+Original symbols, custom footprints, metadata, scripts, and documentation were
+prepared for the Oil pressure gateway project in 2026 and are distributed under
+the same license and exception as this library collection.
+
+Manufacturer references
+=======================
+Datasheet and drawing URLs, inspected revisions, and file hashes are listed in
+SOURCES.json. Manufacturer PDF documents are referenced, not redistributed.
+Trademarks and manufacturer names identify the intended components.
+
+GatewaySchematic additions (2026-11-08)
+======================================
+Additional KiCad 10.0.8 sources: Device:R, Device:C, Device:C_Polarized,
+Transistor_FET:Q_NMOS_GSD, Connector:TestPoint and power:PWR_FLAG; metric
+resistor/capacitor footprints, KEMET D-case tantalum, TSSOP-14 and 1 mm pad.
+Modified into dedicated exact-MPN symbols with checked pin maps. MCU and
+connector graphics rearranged for readable wiring; TMUX1511 is newly drawn.
+TLV431 is adapted with its distinct REF/K pin numbering. BAT54S pin names
+are hidden for clarity. The 7-way Molex footprint extends the family
+geometry to seven circuits. This is project engineering work, not an
+official KiCad or manufacturer-endorsed library. Existing source notices
+above describe the earlier GatewayMissing package; its source metadata
+remains in that package. Datasheet URLs for additions are in the BOM.
+
+SCHEM-02: MCU, TMUX1511 and 7-pin connector symbol geometry compacted
+and arranged by circuit function. Pin numbers, names, electrical types and
+footprint bindings unchanged. No footprint geometry changed in this revision.
+
+SCHEM-03 additions: TPS26625DRCR dedicated symbol drawn from TI pin table.
+TI DRC0010J footprint adapted from KiCad 10.0.8 DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm
+with manufacturer signal lands 0.6 x 0.24 mm, EP 1.65 x 2.4 mm and paste windows.
+Panasonic EEHZC1E470P uses KiCad CP_Elec_6.3x5.8, and YAGEO dedicated symbols
+use existing KiCad resistor graphics and metric package footprints.
+No tantalum capacitor is placed in SCHEM-03. Historical source notices above
+describe earlier revisions. New symbols/derivatives retain the library license.
+
+SCHEM-04: Original generated symbol graphics restored where available.
+KEMET C1210C226K3RACTU uses original unpolarized capacitor graphics and
+KiCad 10.0.8 C_1210_3225Metric footprint. TPS22950CQDDCRQ1 symbol uses TI
+pin table; DDC0006A footprint adapts KiCad TSOT-23-6 to TI recommended lands.
+TPD6E05U06RVZR uses KiCad 10.0.8 TPD6E05U06RVZ symbol and Texas_R-PUSON-N14
+footprint. Wurth 61300511121 uses connector graphics and a generic KiCad
+1x5 2.54 mm THT footprint with manufacturer-recommended 1.10 mm drills.
+Power symbols use KiCad 10.0.8 power-library graphics. Existing library
+licenses apply to derivatives. Earlier capacitor notices are historical;
+active SCHEM-04 contains ceramic X7R only.
+
+SCHEM-05: Added dedicated Kingbright APT1608LZGCK symbol based on KiCad
+10.0.8 Device:LED, verified pin numbering against manufacturer package
+drawing. Generic KiCad LED_0603_1608Metric footprint. Four added YAGEO
+resistor MPNs use the existing resistor graphics and R_0603_1608Metric.
+Existing KiCad derivative licenses apply. Removed the U7 TL431 instance
+and obsolete reference-only symbol. Earlier revision notes are historical.
+
+SCHEM-06: U8 and BAT54S-QR redrawn by logical function with original
+manufacturer pin names/numbers and electrical types. Dedicated Kingbright
+APHHS1005LZGCK-V symbol derives from the previous LED symbol. Footprint
+uses KiCad 10.0.8 LED_0402_1005Metric as starting point with manufacturer
+recommended lands and updated courtyard/polarity marking. Existing KiCad
+derivative licenses apply; earlier revision notes are historical.
+
+SCHEM-07 library material (2026-11-23)
+======================================
+D_SOD-123, SOT-323_SC-70, R_0805_2012Metric and R_2010_5025Metric
+are KiCad library footprints from the 10.0.8 release referenced above.
+The STM32G031G8U3 footprint description now references the applicable
+package datasheet. Its geometry is unchanged. The existing KiCad library
+license and attribution apply to these footprint files.
+
+SCHEM-08 library material (2026-11-23)
+======================================
+The TPS3808G01DBVR symbol follows the TI SOT-23 pin table. The TLV7041
+open-drain symbol adapts the project's TLV7031 graphics and pin order.
+The depletion MOSFET and 2N7002NXAKR symbols adapt the project's existing
+MOSFET graphics and use manufacturer pin numbering. SOT-23-6 comes from
+KiCad library release 10.0.8. The existing KiCad library license and
+attribution apply.
+
+SCHEM-09 sourcing revision (2026-11-23)
+The 505568-0771 footprint is project-authored from the Molex
+5055680000-SD manufacturer drawing, using the series land pattern
+and seven-circuit dimensions. References and copied/derived
+symbol graphics remain under the stated project library licenses.
+
+SCHEM-10 J3 side-entry connector (2026-11-23)
+The project-authored 220098-0871 footprint follows the Molex
+2200980000-SD revision B drawing for the 8-circuit part. The
+recommended PCB hole pattern assumes 0.8 mm board thickness.
+
+SCHEM-12 comparator consolidation (2026-11-23)
+The project-authored LM2901BQDRQ1 symbol follows the TI package D pin table.
+The SOIC-14_3.9x8.7mm_P1.27mm footprint is from KiCad library release
+10.0.8 and uses the KiCad library license and attribution above.
+
+SCHEM-13 undervoltage supervisor revision (2026-11-23)
+The project-authored TPS389001QDSERQ1 symbol follows the TI pin table.
+The custom DSE0006A footprint follows TI drawing 4220552/B.
+
+SCHEM-15 battery TVS revision (2026-11-23)
+The project-authored SMC footprint follows the Liown 5.0SMDJ-Q V6 land pattern.
+The new D1 symbol reuses the project bidirectional TVS symbol.
+
+SCHEM-17 placement study (2026-12-26)
+RT0402BRD0732K4L adapts the project AT0402BRD0732K4L symbol with
+RT-series sourcing fields.
+TPS389001DSER adapts the project-authored TPS389001QDSERQ1 symbol for
+two bench prototypes. Both supervisor variants use TI DSE0006A drawing
+4220552/B. TPS389001DSET uses the project TPS389001DSER symbol with
+the small-reel order code.
+The seven-pin 505567-0771 uses the existing project connector drawing
+and footprint. Its symbol retains the KiCad library attribution above.
+
+SCHEM-17 sensor load check and Micro-Fit headers (2026-12-26)
+43045-0209 and 43045-0609 adapt the existing KiCad-derived connector
+drawings with new pins, sourcing and land assignments. Their symbols
+retain the KiCad library attribution above. The project Micro-Fit
+land patterns follow Molex sales drawing SD-43045-004, revision G8.
+The INA180A4IDBVR symbol follows the TI INA180 pinout A table. Its
+SOT-23-5_DBV footprint follows TI DBV0005A drawing 4214839/K.
+
+SCHEM-18 Rev D project library
+==============================
+The project defines the 0402 resistor and capacitor patterns using
+0.59 x 0.64 mm lands on 0.96 mm centers and a 1.85 x 0.94 mm courtyard.
+The dual ESD arrays use project block symbols. Their signal and ground
+assignments follow the Nexperia PESD2CAN and TI TPD2E2U06-Q1 datasheets
+linked in the symbols. These four definitions use the project library
+terms under New work above.
+
+SCHEM-18 Bench Rev I (2026-12-28)
+The D1 symbol reuses the project bidirectional TVS symbol. The new F2
+polyfuse symbol and both PCB footprints were drawn for this project.
+Eaton PTSA1206 dimensions and land pattern, ELX1049, page 2
+https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-ptsa1206-automotive-surface-mount-resettable-fuse-data-sheet-elx1049-en.pdf
+Taiwan Semiconductor LSMC24CAH package and land pattern, C2512, page 4
+https://services.taiwansemi.com/storage/resources/datasheet/LSMC24CAH_C2512.pdf

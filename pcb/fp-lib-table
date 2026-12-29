@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "GatewaySchematic")(type "KiCad")(uri "${KIPRJMOD}/libraries/GatewaySchematic.pretty")(options "")(descr "Gateway project footprints"))
+  (lib (name "Watchdog18")(type "KiCad")(uri "${KIPRJMOD}/libraries/Watchdog18.pretty")(options "")(descr "SCHEM-18 protection and supervisors"))
+)
